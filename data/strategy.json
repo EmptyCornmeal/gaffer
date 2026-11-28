@@ -3,7 +3,7 @@
   "league_version": "league-1.0",
   "multileague_version": "multileague-1.0",
   "chips_version": "chips-1.1",
-  "generated_at": "2026-11-28T18:38:22+00:00",
+  "generated_at": "2026-11-28T21:19:30+00:00",
   "gameweek": 13,
   "gameweeks_remaining": 26,
   "simulation": {
@@ -13,7 +13,7 @@
     "model_version": "heuristic-0.6",
     "gameweek": 13,
     "fixtures": 20,
-    "players": 498,
+    "players": 497,
     "assumptions": [
       "One uniform per attacking side: its goals, the opposing clean sheet and every conceded count are monotone reads of one draw.",
       "Every term's mean is the projection's own term, so the scenario mean IS the published expected points up to sampling error.",
@@ -204,10 +204,10 @@
         "variance_preference": 0.0
       },
       "placing": {
-        "p_first_after_gw": 0.2865,
-        "p_target_after_gw": 0.2865,
+        "p_first_after_gw": 0.277,
+        "p_target_after_gw": 0.277,
         "target_position": 1,
-        "expected_position_after_gw": 1.76,
+        "expected_position_after_gw": 1.77,
         "domain": {
           "horizon": "next_gameweek",
           "gameweek": null,
@@ -215,7 +215,7 @@
           "rivals_assumed": "rivals keep their current squads"
         },
         "simulations": 2000,
-        "ci95_halfwidth": 0.0198,
+        "ci95_halfwidth": 0.0196,
         "basis": "shared fixture scenarios",
         "available": true,
         "rival_coverage_pct": 100.0,
@@ -405,7 +405,7 @@
             "price": 7.3,
             "code": 517052,
             "team_code": 7,
-            "next_gw_xp": 4.07
+            "next_gw_xp": 4.01
           }
         },
         {
@@ -587,12 +587,12 @@
           "entry_id": 408467,
           "name": "Nat Uttley",
           "points_gap": -8.0,
-          "difference_mean": -7.66,
-          "difference_std": 12.54,
-          "p_above_after_gw": 0.258,
+          "difference_mean": -7.35,
+          "difference_std": 12.27,
+          "p_above_after_gw": 0.244,
           "p_above_ci95": [
-            0.2393,
-            0.2776
+            0.2257,
+            0.2633
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -602,13 +602,13 @@
         {
           "entry_id": 1094262,
           "name": "Kevin Colling",
-          "points_gap": 20.0,
-          "difference_mean": 21.14,
-          "difference_std": 13.39,
-          "p_above_after_gw": 0.951,
+          "points_gap": 19.0,
+          "difference_mean": 20.64,
+          "difference_std": 13.86,
+          "p_above_after_gw": 0.9395,
           "p_above_ci95": [
-            0.9406,
-            0.9596
+            0.9282,
+            0.9491
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -618,9 +618,9 @@
         {
           "entry_id": 1711764,
           "name": "Hakan Duzel",
-          "points_gap": 47.0,
-          "difference_mean": 45.14,
-          "difference_std": 11.07,
+          "points_gap": 42.0,
+          "difference_mean": 40.5,
+          "difference_std": 11.23,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -634,9 +634,9 @@
         {
           "entry_id": 8346723,
           "name": "Nat Stubbs",
-          "points_gap": 76.0,
-          "difference_mean": 77.25,
-          "difference_std": 9.52,
+          "points_gap": 75.0,
+          "difference_mean": 76.2,
+          "difference_std": 9.12,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -651,8 +651,8 @@
           "entry_id": 7419334,
           "name": "Dylan Llyr Morgan",
           "points_gap": 161.0,
-          "difference_mean": 164.18,
-          "difference_std": 11.21,
+          "difference_mean": 163.98,
+          "difference_std": 11.44,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -666,9 +666,9 @@
         {
           "entry_id": 3557534,
           "name": "Jarek Ettl",
-          "points_gap": 195.0,
-          "difference_mean": 200.71,
-          "difference_std": 13.14,
+          "points_gap": 192.0,
+          "difference_mean": 197.67,
+          "difference_std": 12.83,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -688,18 +688,18 @@
       "differential_leverage": [
         {
           "player_id": 399,
-          "leverage_points": 1.001,
-          "leverage_spread_across_rivals": 0.155,
-          "correlation_with_gap": 0.295,
-          "own_std": 3.389,
+          "leverage_points": 1.092,
+          "leverage_spread_across_rivals": 0.096,
+          "correlation_with_gap": 0.315,
+          "own_std": 3.467,
           "captained": false
         },
         {
           "player_id": 249,
-          "leverage_points": 0.838,
-          "leverage_spread_across_rivals": 0.14,
-          "correlation_with_gap": 0.259,
-          "own_std": 3.235,
+          "leverage_points": 0.939,
+          "leverage_spread_across_rivals": 0.172,
+          "correlation_with_gap": 0.289,
+          "own_std": 3.249,
           "captained": false
         }
       ],
@@ -716,14 +716,14 @@
       "target_position": 3,
       "posture": {
         "stance": "chase",
-        "reason": "60 behind with 26 GW(s) left: take differentials",
-        "variance_preference": 0.436
+        "reason": "61 behind with 26 GW(s) left: take differentials",
+        "variance_preference": 0.443
       },
       "placing": {
         "p_first_after_gw": 0.0,
-        "p_target_after_gw": 0.7085,
+        "p_target_after_gw": 0.616,
         "target_position": 3,
-        "expected_position_after_gw": 2.88,
+        "expected_position_after_gw": 3.11,
         "domain": {
           "horizon": "next_gameweek",
           "gameweek": null,
@@ -731,7 +731,7 @@
           "rivals_assumed": "rivals keep their current squads"
         },
         "simulations": 2000,
-        "ci95_halfwidth": 0.0199,
+        "ci95_halfwidth": 0.0213,
         "basis": "shared fixture scenarios",
         "available": true,
         "rival_coverage_pct": 100.0,
@@ -831,7 +831,7 @@
             "price": 7.3,
             "code": 517052,
             "team_code": 7,
-            "next_gw_xp": 4.07
+            "next_gw_xp": 4.01
           }
         },
         {
@@ -1010,15 +1010,15 @@
       },
       "rival_gaps": [
         {
-          "entry_id": 3807533,
-          "name": "James Gosling",
-          "points_gap": 5.0,
-          "difference_mean": 2.95,
-          "difference_std": 13.11,
-          "p_above_after_gw": 0.589,
+          "entry_id": 1444956,
+          "name": "Archie Anderson",
+          "points_gap": 2.0,
+          "difference_mean": -0.49,
+          "difference_std": 11.97,
+          "p_above_after_gw": 0.446,
           "p_above_ci95": [
-            0.5673,
-            0.6104
+            0.4243,
+            0.4679
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1026,15 +1026,15 @@
           "squad_inferred": false
         },
         {
-          "entry_id": 1444956,
-          "name": "Archie Anderson",
-          "points_gap": 6.0,
-          "difference_mean": 3.51,
-          "difference_std": 12.39,
-          "p_above_after_gw": 0.5915,
+          "entry_id": 3807533,
+          "name": "James Gosling",
+          "points_gap": 3.0,
+          "difference_mean": 1.02,
+          "difference_std": 13.02,
+          "p_above_after_gw": 0.5225,
           "p_above_ci95": [
-            0.5698,
-            0.6128
+            0.5006,
+            0.5443
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1044,13 +1044,13 @@
         {
           "entry_id": 3678994,
           "name": "Richard Palmer",
-          "points_gap": 32.0,
-          "difference_mean": 24.05,
-          "difference_std": 16.29,
-          "p_above_after_gw": 0.9255,
+          "points_gap": 28.0,
+          "difference_mean": 19.9,
+          "difference_std": 15.96,
+          "p_above_after_gw": 0.8885,
           "p_above_ci95": [
-            0.9132,
-            0.9362
+            0.874,
+            0.9016
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1060,13 +1060,13 @@
         {
           "entry_id": 2341315,
           "name": "Richard Appleton",
-          "points_gap": 29.0,
-          "difference_mean": 27.22,
-          "difference_std": 13.36,
-          "p_above_after_gw": 0.968,
+          "points_gap": 28.0,
+          "difference_mean": 26.43,
+          "difference_std": 13.5,
+          "p_above_after_gw": 0.973,
           "p_above_ci95": [
-            0.9593,
-            0.9749
+            0.9649,
+            0.9792
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1076,13 +1076,13 @@
         {
           "entry_id": 3846760,
           "name": "Daniel Taylor",
-          "points_gap": 33.0,
-          "difference_mean": 32.29,
-          "difference_std": 13.44,
-          "p_above_after_gw": 0.9865,
+          "points_gap": 31.0,
+          "difference_mean": 30.6,
+          "difference_std": 13.59,
+          "p_above_after_gw": 0.9815,
           "p_above_ci95": [
-            0.9804,
-            0.9907
+            0.9746,
+            0.9865
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1092,13 +1092,13 @@
         {
           "entry_id": 3671505,
           "name": "Harry Hill",
-          "points_gap": 39.0,
-          "difference_mean": 34.16,
-          "difference_std": 14.98,
-          "p_above_after_gw": 0.9855,
+          "points_gap": 37.0,
+          "difference_mean": 32.35,
+          "difference_std": 14.62,
+          "p_above_after_gw": 0.9835,
           "p_above_ci95": [
-            0.9793,
-            0.9899
+            0.9769,
+            0.9882
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1108,9 +1108,9 @@
         {
           "entry_id": 3266016,
           "name": "arran wright",
-          "points_gap": 44.0,
-          "difference_mean": 43.86,
-          "difference_std": 12.35,
+          "points_gap": 39.0,
+          "difference_mean": 38.81,
+          "difference_std": 11.86,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1125,8 +1125,8 @@
           "entry_id": 4072984,
           "name": "Daire Carragher",
           "points_gap": 42.0,
-          "difference_mean": 44.09,
-          "difference_std": 11.96,
+          "difference_mean": 44.05,
+          "difference_std": 11.84,
           "p_above_after_gw": 0.9995,
           "p_above_ci95": [
             0.9972,
@@ -1140,13 +1140,13 @@
         {
           "entry_id": 3526777,
           "name": "Mike Webber",
-          "points_gap": 50.0,
-          "difference_mean": 48.87,
-          "difference_std": 14.65,
-          "p_above_after_gw": 0.997,
+          "points_gap": 47.0,
+          "difference_mean": 46.05,
+          "difference_std": 14.26,
+          "p_above_after_gw": 0.999,
           "p_above_ci95": [
-            0.9935,
-            0.9986
+            0.9964,
+            0.9997
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1157,8 +1157,8 @@
           "entry_id": 5876996,
           "name": "Oliver Woodward",
           "points_gap": 47.0,
-          "difference_mean": 50.87,
-          "difference_std": 11.4,
+          "difference_mean": 50.63,
+          "difference_std": 11.21,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1173,8 +1173,8 @@
           "entry_id": 6118958,
           "name": "Harjinder Hayre",
           "points_gap": 49.0,
-          "difference_mean": 57.31,
-          "difference_std": 12.16,
+          "difference_mean": 57.52,
+          "difference_std": 12.23,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1188,9 +1188,9 @@
         {
           "entry_id": 392228,
           "name": "Cassidy Day",
-          "points_gap": -60.0,
-          "difference_mean": -61.88,
-          "difference_std": 12.27,
+          "points_gap": -61.0,
+          "difference_mean": -62.72,
+          "difference_std": 12.55,
           "p_above_after_gw": 0.0,
           "p_above_ci95": [
             0.0,
@@ -1204,13 +1204,13 @@
         {
           "entry_id": 4186615,
           "name": "Finlay Ashburner",
-          "points_gap": 69.0,
-          "difference_mean": 65.53,
-          "difference_std": 18.12,
-          "p_above_after_gw": 0.999,
+          "points_gap": 68.0,
+          "difference_mean": 64.78,
+          "difference_std": 17.66,
+          "p_above_after_gw": 1.0,
           "p_above_ci95": [
-            0.9964,
-            0.9997
+            0.9981,
+            1.0
           ],
           "p_above_ci95_interval_type": "monte_carlo",
           "simulations": 2000,
@@ -1220,9 +1220,9 @@
         {
           "entry_id": 2520259,
           "name": "Simon Brumfitt",
-          "points_gap": 68.0,
-          "difference_mean": 69.98,
-          "difference_std": 14.21,
+          "points_gap": 64.0,
+          "difference_mean": 66.22,
+          "difference_std": 14.15,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1236,9 +1236,9 @@
         {
           "entry_id": 7248283,
           "name": "Niamh O'Riordan-Mitchell",
-          "points_gap": 78.0,
-          "difference_mean": 71.23,
-          "difference_std": 12.92,
+          "points_gap": 77.0,
+          "difference_mean": 70.28,
+          "difference_std": 12.6,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1252,9 +1252,9 @@
         {
           "entry_id": 1232046,
           "name": "chris martyn",
-          "points_gap": 79.0,
-          "difference_mean": 80.12,
-          "difference_std": 10.75,
+          "points_gap": 78.0,
+          "difference_mean": 79.03,
+          "difference_std": 10.36,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1268,9 +1268,9 @@
         {
           "entry_id": 1506291,
           "name": "Jason Mercer",
-          "points_gap": 83.0,
-          "difference_mean": 82.01,
-          "difference_std": 15.82,
+          "points_gap": 82.0,
+          "difference_mean": 81.33,
+          "difference_std": 15.54,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1284,9 +1284,9 @@
         {
           "entry_id": 8183866,
           "name": "Matthew Sims",
-          "points_gap": 85.0,
-          "difference_mean": 84.44,
-          "difference_std": 15.5,
+          "points_gap": 83.0,
+          "difference_mean": 82.69,
+          "difference_std": 15.41,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1300,9 +1300,9 @@
         {
           "entry_id": 7905520,
           "name": "Rich Crowley",
-          "points_gap": 97.0,
-          "difference_mean": 94.54,
-          "difference_std": 10.66,
+          "points_gap": 96.0,
+          "difference_mean": 93.57,
+          "difference_std": 10.49,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1317,8 +1317,8 @@
           "entry_id": 2209432,
           "name": "Amar Sumaria",
           "points_gap": 116.0,
-          "difference_mean": 120.73,
-          "difference_std": 9.96,
+          "difference_mean": 120.31,
+          "difference_std": 10.09,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1332,9 +1332,9 @@
         {
           "entry_id": 6570312,
           "name": "Neil Griffiths",
-          "points_gap": 139.0,
-          "difference_mean": 133.69,
-          "difference_std": 17.4,
+          "points_gap": 138.0,
+          "difference_mean": 133.16,
+          "difference_std": 17.01,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1349,8 +1349,8 @@
           "entry_id": 8209075,
           "name": "Joshua Knight",
           "points_gap": 143.0,
-          "difference_mean": 144.27,
-          "difference_std": 13.26,
+          "difference_mean": 144.62,
+          "difference_std": 13.1,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1365,8 +1365,8 @@
           "entry_id": 4033143,
           "name": "Tony Anderson",
           "points_gap": 166.0,
-          "difference_mean": 178.44,
-          "difference_std": 15.42,
+          "difference_mean": 178.48,
+          "difference_std": 15.84,
           "p_above_after_gw": 1.0,
           "p_above_ci95": [
             0.9981,
@@ -1385,7 +1385,7 @@
       },
       "differential_leverage": [],
       "differs_from_neutral": true,
-      "difference_reason": "60 behind with 26 GW(s) left: take differentials. The neutral recommendation maximises expected points; this league's target (3) argues for a chase posture.",
+      "difference_reason": "61 behind with 26 GW(s) left: take differentials. The neutral recommendation maximises expected points; this league's target (3) argues for a chase posture.",
       "differentials_ranked_by": "next_gw_xp"
     }
   ],
@@ -1394,37 +1394,37 @@
     {
       "key": "captain:40",
       "label": "Captain Rogers",
-      "expected_points": 37.569,
+      "expected_points": 37.786,
       "p_target": {
         "271619": 0.3095,
-        "733241": 0.755
+        "733241": 0.656
       }
     },
     {
       "key": "captain:411",
       "label": "Captain Haaland",
-      "expected_points": 36.56,
+      "expected_points": 36.809,
       "p_target": {
-        "271619": 0.2865,
-        "733241": 0.7085
+        "271619": 0.277,
+        "733241": 0.616
       }
     },
     {
       "key": "captain:249",
       "label": "Captain Barry",
-      "expected_points": 35.468,
+      "expected_points": 35.519,
       "p_target": {
-        "271619": 0.2385,
-        "733241": 0.665
+        "271619": 0.24,
+        "733241": 0.565
       }
     },
     {
       "key": "captain:4",
       "label": "Captain Gabriel",
-      "expected_points": 35.234,
+      "expected_points": 35.33,
       "p_target": {
-        "271619": 0.2505,
-        "733241": 0.656
+        "271619": 0.2375,
+        "733241": 0.546
       }
     }
   ],
@@ -1435,10 +1435,10 @@
       {
         "key": "captain:40",
         "label": "Captain Rogers",
-        "expected_points": 37.569,
+        "expected_points": 37.786,
         "p_target": {
           "271619": 0.3095,
-          "733241": 0.755
+          "733241": 0.656
         }
       }
     ],
@@ -1454,21 +1454,21 @@
     "chips_version": "chips-1.1",
     "recommendation": "hold",
     "gameweek": null,
-    "expected_gain": 25.53,
+    "expected_gain": 25.85,
     "use_threshold": 4.0,
     "alternatives": [
       {
         "chip": "freehit",
         "gameweek": 13,
-        "expected_gain": 25.53,
+        "expected_gain": 25.85,
         "ci95": [
-          24.73,
-          26.34
+          25.07,
+          26.64
         ],
-        "baseline_points": 36.56,
-        "with_chip_points": 62.09,
+        "baseline_points": 36.81,
+        "with_chip_points": 62.66,
         "horizon_gameweeks": 1,
-        "expected_gain_per_gameweek": 25.53,
+        "expected_gain_per_gameweek": 25.85,
         "assumptions": [
           "The Free Hit squad reverts after this gameweek: the gain is one week only and no player is retained.",
           "The comparison squad is a real budget-legal solve, not the strongest XI in the game.",
@@ -1478,15 +1478,15 @@
       {
         "chip": "bboost",
         "gameweek": 13,
-        "expected_gain": 2.78,
+        "expected_gain": 2.83,
         "ci95": [
-          2.62,
-          2.94
+          2.67,
+          2.99
         ],
-        "baseline_points": 41.93,
-        "with_chip_points": 44.71,
+        "baseline_points": 42.16,
+        "with_chip_points": 44.99,
         "horizon_gameweeks": 1,
-        "expected_gain_per_gameweek": 2.78,
+        "expected_gain_per_gameweek": 2.83,
         "assumptions": [
           "Bench points are simulated under the same fixtures as the XI.",
           "Autosubs ARE modelled in the baseline: the gain is what the chip adds beyond the substitutions the rules make for free.",
@@ -1519,15 +1519,15 @@
     "candidate": {
       "chip": "freehit",
       "gameweek": 13,
-      "expected_gain": 25.53,
+      "expected_gain": 25.85,
       "ci95": [
-        24.73,
-        26.34
+        25.07,
+        26.64
       ],
-      "baseline_points": 36.56,
-      "with_chip_points": 62.09,
+      "baseline_points": 36.81,
+      "with_chip_points": 62.66,
       "horizon_gameweeks": 1,
-      "expected_gain_per_gameweek": 25.53,
+      "expected_gain_per_gameweek": 25.85,
       "assumptions": [
         "The Free Hit squad reverts after this gameweek: the gain is one week only and no player is retained.",
         "The comparison squad is a real budget-legal solve, not the strongest XI in the game.",
@@ -1714,7 +1714,7 @@
         }
       }
     },
-    "reason": "freehit projects +25.5 points in GW13, but Gaffer has not valued it in GW14-GW19, so it cannot say this is the gameweek to spend it. Published as a candidate, not a recommendation — a chip you can only play once is a WHEN decision, and the WHEN has not been assessed. expires after GW19, 7 gameweek(s) from now, and the published calendar shows NO double and NO blank anywhere in GW13-GW19. Holding for one is a bet on a fixture that does not yet exist; postponements historically create them after these chips have expired."
+    "reason": "freehit projects +25.9 points in GW13, but Gaffer has not valued it in GW14-GW19, so it cannot say this is the gameweek to spend it. Published as a candidate, not a recommendation — a chip you can only play once is a WHEN decision, and the WHEN has not been assessed. expires after GW19, 7 gameweek(s) from now, and the published calendar shows NO double and NO blank anywhere in GW13-GW19. Holding for one is a bet on a fixture that does not yet exist; postponements historically create them after these chips have expired."
   },
   "limitations": [
     "All probabilities come from 2000 shared fixture scenarios (seed 20260806); they carry simulation error of roughly 1.1 percentage points.",
