@@ -2,20 +2,20 @@
   "weekly_version": "weekly-1.0",
   "calendar": {
     "calendar_version": "calendar-1",
-    "generated_for": "2026-11-30T19:48:02.848752+00:00",
+    "generated_for": "2026-11-30T21:28:36.930075+00:00",
     "window": "idle",
     "scope": "the reader's own squad and the players in this recommendation, not the whole player list",
     "events": [
       {
         "kind": "deadline",
         "at": "2026-12-01T18:30:00+00:00",
-        "in_hours": 22.7,
+        "in_hours": 21.0,
         "passed": false,
         "certainty": "published",
         "changes": "everything: after this the squad is locked for the gameweek"
       },
       {
-        "kind": "price_change_near",
+        "kind": "price_change_due",
         "at": null,
         "player": {
           "id": 40,
@@ -24,29 +24,28 @@
           "price": 8.3
         },
         "direction": "fall",
-        "percent": -98.6,
+        "percent": -104.6,
         "projections": [
           {
             "offset": 0,
-            "projected_percent": "-114.2",
+            "projected_percent": "-113.3",
             "likelihood": -5
           },
           {
             "offset": 1,
-            "projected_percent": "-198.7",
+            "projected_percent": "-191.5",
             "likelihood": -5
           },
           {
             "offset": 2,
-            "projected_percent": "-283.2",
+            "projected_percent": "-269.7",
             "likelihood": -5
           }
         ],
-        "certainty": "99% of the way, by FPL's own figure. NOT due, and no timing is implied",
-        "threshold_is_policy": "reported from 70%, a declared presentation choice, not a fitted or published threshold",
+        "certainty": "FPL says this change is due; it does not say when",
         "in_this_move": false,
         "owned": true,
-        "changes": "Rogers may move 0.1m before the deadline"
+        "changes": "Rogers sells for 0.1m less if you wait"
       },
       {
         "kind": "price_change_due",
@@ -58,21 +57,21 @@
           "price": 6.8
         },
         "direction": "rise",
-        "percent": 116.5,
+        "percent": 121.9,
         "projections": [
           {
             "offset": 0,
-            "projected_percent": "130.7",
+            "projected_percent": "129.7",
             "likelihood": 5
           },
           {
             "offset": 1,
-            "projected_percent": "207.8",
+            "projected_percent": "199.5",
             "likelihood": 5
           },
           {
             "offset": 2,
-            "projected_percent": "284.9",
+            "projected_percent": "269.4",
             "likelihood": 5
           }
         ],
@@ -82,7 +81,7 @@
         "changes": "Tavernier's price moves 0.1m"
       },
       {
-        "kind": "price_change_near",
+        "kind": "price_change_due",
         "at": null,
         "player": {
           "id": 453,
@@ -91,29 +90,28 @@
           "price": 6.0
         },
         "direction": "rise",
-        "percent": 90.1,
+        "percent": 102.3,
         "projections": [
           {
             "offset": 0,
-            "projected_percent": "122.0",
+            "projected_percent": "120.6",
             "likelihood": 5
           },
           {
             "offset": 1,
-            "projected_percent": "295.2",
+            "projected_percent": "285.2",
             "likelihood": 5
           },
           {
             "offset": 2,
-            "projected_percent": "468.4",
+            "projected_percent": "449.8",
             "likelihood": 5
           }
         ],
-        "certainty": "90% of the way, by FPL's own figure. NOT due, and no timing is implied",
-        "threshold_is_policy": "reported from 70%, a declared presentation choice, not a fitted or published threshold",
+        "certainty": "FPL says this change is due; it does not say when",
         "in_this_move": false,
         "owned": true,
-        "changes": "Barnes may move 0.1m before the deadline"
+        "changes": "Barnes's price moves 0.1m"
       },
       {
         "kind": "price_change_near",
@@ -125,21 +123,21 @@
           "price": 5.1
         },
         "direction": "rise",
-        "percent": 81.7,
+        "percent": 82.0,
         "projections": [
           {
             "offset": 0,
-            "projected_percent": "82.4",
+            "projected_percent": "82.5",
             "likelihood": 3
           },
           {
             "offset": 1,
-            "projected_percent": "86.0",
+            "projected_percent": "86.5",
             "likelihood": 3
           },
           {
             "offset": 2,
-            "projected_percent": "89.6",
+            "projected_percent": "90.6",
             "likelihood": 3
           }
         ],
@@ -218,18 +216,18 @@
   "wait_vs_act": {
     "kind": "comparison",
     "not_an_evpi": "This does not price the information and does not compute an optimal time to act. It puts the edge beside what is pending and reports both in their own units.",
-    "verdict": "money may be at stake",
-    "reason": "Rogers is close to a price change by FPL's own figure but is not due, and no timing can be derived -- so this is a risk of waiting, not a cost of it",
-    "hours_to_deadline": 22.7,
+    "verdict": "act",
+    "reason": "waiting costs 0.1m of team value on changes FPL says are already due",
+    "hours_to_deadline": 21.0,
     "edge_points": 5.76,
     "edge_interval_type": "monte_carlo",
-    "money_cost_of_waiting_m": 0.0,
-    "detail": [],
-    "pending_price_changes": 1,
-    "near_price_changes": 3,
-    "near_at_risk_if_you_wait": [
-      "Rogers"
+    "money_cost_of_waiting_m": 0.1,
+    "detail": [
+      "Rogers is due to fall and you own him: his selling price drops 0.1m while you wait"
     ],
+    "pending_price_changes": 3,
+    "near_price_changes": 1,
+    "near_at_risk_if_you_wait": [],
     "no_exchange_rate": "Money and points are reported separately and deliberately not combined: 0.1m of team value has no fixed worth in expected points, and inventing a rate to produce one number would be a made-up precision.",
     "missing_term": "The football information -- team news, press conferences, predicted lineups -- is NOT in this comparison, and on most weeks it is the larger term. See the calendar's `does_not_cover`."
   },
@@ -245,7 +243,7 @@
         "chance_of_playing": 0,
         "news": "Suspended until 5 Dec",
         "news_added": "2026-11-28T16:30:05.673310+00:00",
-        "news_age_days": 2.1,
+        "news_age_days": 2.2,
         "matches_since_news": 0,
         "outdated_by_a_match": false
       }
@@ -314,7 +312,7 @@
     "not_a_projection": "every warning here is read off the published fixture list and the squad as it stands. Nothing is forecast."
   },
   "decision_version": "decision-1.0",
-  "generated_at": "2026-11-30T19:47:23+00:00",
+  "generated_at": "2026-11-30T21:28:07+00:00",
   "gameweek": 13,
   "horizon": 6,
   "squad_state": {
@@ -659,7 +657,7 @@
         "next_gw_xp": 2.34,
         "confidence": 0.86,
         "horizon_xp": 13.82,
-        "owned_by": 27.5,
+        "owned_by": 27.4,
         "rationale": "Rotation/bench midfielder with real underlying threat (0.59 xGI/90) and on FK #1, corners #1.",
         "tags": [
           {
@@ -803,7 +801,7 @@
         "next_gw_xp": 5.0,
         "confidence": 0.91,
         "horizon_xp": 24.77,
-        "owned_by": 23.4,
+        "owned_by": 23.5,
         "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and in form (5.7).",
         "tags": [
           {
@@ -878,7 +876,7 @@
         "next_gw_xp": 6.34,
         "confidence": 0.91,
         "horizon_xp": 29.75,
-        "owned_by": 10.3,
+        "owned_by": 10.4,
         "rationale": "Nailed midfielder with real underlying threat (0.58 xGI/90), on pens #1, FK #1 and in form (6.7).",
         "tags": [
           {
@@ -958,7 +956,7 @@
       "next_gw_xp": 6.34,
       "confidence": 0.91,
       "horizon_xp": 29.75,
-      "owned_by": 10.3,
+      "owned_by": 10.4,
       "rationale": "Nailed midfielder with real underlying threat (0.58 xGI/90), on pens #1, FK #1 and in form (6.7).",
       "tags": [
         {
@@ -1037,7 +1035,7 @@
       "next_gw_xp": 5.92,
       "confidence": 0.91,
       "horizon_xp": 35.05,
-      "owned_by": 75.6,
+      "owned_by": 75.7,
       "rationale": "Nailed forward with real underlying threat (0.79 xGI/90) and on pens #1.",
       "tags": [
         {
@@ -1263,7 +1261,7 @@
         "next_gw_xp": 5.0,
         "confidence": 0.91,
         "horizon_xp": 24.77,
-        "owned_by": 23.4,
+        "owned_by": 23.5,
         "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and in form (5.7).",
         "tags": [
           {
@@ -1413,7 +1411,7 @@
         "next_gw_xp": 4.15,
         "confidence": 0.9,
         "horizon_xp": 34.52,
-        "owned_by": 35.6,
+        "owned_by": 35.7,
         "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on FK #1, corners #1 and in form (7.0).",
         "tags": [
           {
@@ -1496,7 +1494,7 @@
         "next_gw_xp": 6.34,
         "confidence": 0.91,
         "horizon_xp": 29.75,
-        "owned_by": 10.3,
+        "owned_by": 10.4,
         "rationale": "Nailed midfielder with real underlying threat (0.58 xGI/90), on pens #1, FK #1 and in form (6.7).",
         "tags": [
           {
@@ -1654,7 +1652,7 @@
         "next_gw_xp": 4.01,
         "confidence": 0.87,
         "horizon_xp": 25.28,
-        "owned_by": 7.0,
+        "owned_by": 7.1,
         "rationale": "Nailed midfielder with on pens #1 and in form (5.0).",
         "tags": [
           {
@@ -1729,7 +1727,7 @@
         "next_gw_xp": 5.21,
         "confidence": 0.92,
         "horizon_xp": 25.22,
-        "owned_by": 53.5,
+        "owned_by": 53.4,
         "rationale": "Nailed midfielder with real underlying threat (0.43 xGI/90).",
         "tags": [
           {
@@ -1800,7 +1798,7 @@
         "next_gw_xp": 5.92,
         "confidence": 0.91,
         "horizon_xp": 35.05,
-        "owned_by": 75.6,
+        "owned_by": 75.7,
         "rationale": "Nailed forward with real underlying threat (0.79 xGI/90) and on pens #1.",
         "tags": [
           {
@@ -3766,8 +3764,8 @@
     }
   ],
   "freshness": {
-    "generated_at": "2026-11-30T19:47:23+00:00",
-    "squad_retrieved_at": "2026-11-30T19:47:53+00:00",
+    "generated_at": "2026-11-30T21:28:07+00:00",
+    "squad_retrieved_at": "2026-11-30T21:28:28+00:00",
     "bank_source": "entry_picks",
     "free_transfers_source": "derived_from_entry_history",
     "selling_price_confidence": "exact"
