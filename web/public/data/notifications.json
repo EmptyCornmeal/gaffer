@@ -1,12 +1,12 @@
 {
   "notify_version": "notify-1.0",
-  "generated_at": "2026-11-30T21:28:07+00:00",
+  "generated_at": "2026-12-01T01:29:39+00:00",
   "result": {
     "considered": 3,
     "new": 3,
     "duplicates": 0,
-    "suppressed": 0,
-    "delivered": 3,
+    "suppressed": 2,
+    "delivered": 1,
     "failed": 0,
     "dry_run": true,
     "alerts": [
@@ -18,19 +18,20 @@
         "event": 13,
         "deep_link": "#/my-team",
         "dedupe_key": "availability:df10b23cc674",
-        "created_at": "2026-11-30T21:28:38+00:00",
+        "created_at": "2026-12-01T01:30:11+00:00",
         "state": "dry_run"
       },
       {
         "kind": "deadline",
         "title": "GW13 deadline tomorrow",
-        "body": "21.0 hours left. Check your transfer, captain and bench order.",
+        "body": "17.0 hours left. Check your transfer, captain and bench order.",
         "severity": "important",
         "event": 13,
         "deep_link": "#/overview",
         "dedupe_key": "deadline:b53e6260bcf9",
-        "created_at": "2026-11-30T21:28:38+00:00",
-        "state": "dry_run"
+        "created_at": "2026-12-01T01:30:11+00:00",
+        "state": "suppressed",
+        "reason": "quiet hours (Europe/London)"
       },
       {
         "kind": "league_swing",
@@ -40,8 +41,9 @@
         "event": 13,
         "deep_link": "#/live",
         "dedupe_key": "league_swing:fe50a4cc768b",
-        "created_at": "2026-11-30T21:28:38+00:00",
-        "state": "dry_run"
+        "created_at": "2026-12-01T01:30:11+00:00",
+        "state": "suppressed",
+        "reason": "quiet hours (Europe/London)"
       }
     ],
     "errors": []
@@ -63,7 +65,8 @@
       "end": "07:30:00"
     },
     "by_state": {
-      "dry_run": 3
+      "dry_run": 1,
+      "suppressed": 2
     },
     "recent": [
       {
@@ -71,7 +74,7 @@
         "severity": "critical",
         "title": "Bogle is flagged",
         "deep_link": "#/my-team",
-        "created_at": "2026-11-30T21:28:38+00:00",
+        "created_at": "2026-12-01T01:30:11+00:00",
         "state": "dry_run",
         "event": 13
       },
@@ -80,8 +83,8 @@
         "severity": "important",
         "title": "GW13 deadline tomorrow",
         "deep_link": "#/overview",
-        "created_at": "2026-11-30T21:28:38+00:00",
-        "state": "dry_run",
+        "created_at": "2026-12-01T01:30:11+00:00",
+        "state": "suppressed",
         "event": 13
       },
       {
@@ -89,8 +92,8 @@
         "severity": "info",
         "title": "A differential is winning you the week",
         "deep_link": "#/live",
-        "created_at": "2026-11-30T21:28:38+00:00",
-        "state": "dry_run",
+        "created_at": "2026-12-01T01:30:11+00:00",
+        "state": "suppressed",
         "event": 13
       }
     ]
