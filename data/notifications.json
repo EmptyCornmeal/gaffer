@@ -1,6 +1,6 @@
 {
   "notify_version": "notify-1.0",
-  "generated_at": "2026-12-01T14:34:53+00:00",
+  "generated_at": "2026-12-01T16:15:35+00:00",
   "result": {
     "considered": 3,
     "new": 3,
@@ -11,6 +11,17 @@
     "dry_run": true,
     "alerts": [
       {
+        "kind": "deadline",
+        "title": "GW13 deadline in under 3 hours",
+        "body": "2.2 hours left. Check your transfer, captain and bench order.",
+        "severity": "critical",
+        "event": 13,
+        "deep_link": "#/overview",
+        "dedupe_key": "deadline:abacc5355e5b",
+        "created_at": "2026-12-01T16:16:00+00:00",
+        "state": "dry_run"
+      },
+      {
         "kind": "availability",
         "title": "Bogle is flagged",
         "body": "Suspended until 5 Dec (0% chance to play)",
@@ -18,18 +29,7 @@
         "event": 13,
         "deep_link": "#/my-team",
         "dedupe_key": "availability:df10b23cc674",
-        "created_at": "2026-12-01T14:35:30+00:00",
-        "state": "dry_run"
-      },
-      {
-        "kind": "deadline",
-        "title": "GW13 deadline tomorrow",
-        "body": "3.9 hours left. Check your transfer, captain and bench order.",
-        "severity": "important",
-        "event": 13,
-        "deep_link": "#/overview",
-        "dedupe_key": "deadline:b53e6260bcf9",
-        "created_at": "2026-12-01T14:35:30+00:00",
+        "created_at": "2026-12-01T16:16:00+00:00",
         "state": "dry_run"
       },
       {
@@ -40,7 +40,7 @@
         "event": 13,
         "deep_link": "#/live",
         "dedupe_key": "league_swing:fe50a4cc768b",
-        "created_at": "2026-12-01T14:35:30+00:00",
+        "created_at": "2026-12-01T16:16:00+00:00",
         "state": "dry_run"
       }
     ],
@@ -67,20 +67,20 @@
     },
     "recent": [
       {
-        "kind": "availability",
+        "kind": "deadline",
         "severity": "critical",
-        "title": "Bogle is flagged",
-        "deep_link": "#/my-team",
-        "created_at": "2026-12-01T14:35:30+00:00",
+        "title": "GW13 deadline in under 3 hours",
+        "deep_link": "#/overview",
+        "created_at": "2026-12-01T16:16:00+00:00",
         "state": "dry_run",
         "event": 13
       },
       {
-        "kind": "deadline",
-        "severity": "important",
-        "title": "GW13 deadline tomorrow",
-        "deep_link": "#/overview",
-        "created_at": "2026-12-01T14:35:30+00:00",
+        "kind": "availability",
+        "severity": "critical",
+        "title": "Bogle is flagged",
+        "deep_link": "#/my-team",
+        "created_at": "2026-12-01T16:16:00+00:00",
         "state": "dry_run",
         "event": 13
       },
@@ -89,7 +89,7 @@
         "severity": "info",
         "title": "A differential is winning you the week",
         "deep_link": "#/live",
-        "created_at": "2026-12-01T14:35:30+00:00",
+        "created_at": "2026-12-01T16:16:00+00:00",
         "state": "dry_run",
         "event": 13
       }
