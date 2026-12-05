@@ -1,15 +1,27 @@
 {
   "notify_version": "notify-1.0",
-  "generated_at": "2026-12-05T15:16:25+00:00",
+  "generated_at": "2026-12-05T16:57:01+00:00",
   "result": {
-    "considered": 0,
-    "new": 0,
+    "considered": 1,
+    "new": 1,
     "duplicates": 0,
     "suppressed": 0,
-    "delivered": 0,
+    "delivered": 1,
     "failed": 0,
     "dry_run": true,
-    "alerts": [],
+    "alerts": [
+      {
+        "kind": "league_swing",
+        "title": "A rival's differential is hurting you",
+        "body": "Egan: -8 points against your closest rival.",
+        "severity": "info",
+        "event": 15,
+        "deep_link": "#/live",
+        "dedupe_key": "league_swing:31a3e3025889",
+        "created_at": "2026-12-05T16:57:17+00:00",
+        "state": "dry_run"
+      }
+    ],
     "errors": []
   },
   "config": {
@@ -28,8 +40,20 @@
       "start": "22:30:00",
       "end": "07:30:00"
     },
-    "by_state": {},
-    "recent": []
+    "by_state": {
+      "dry_run": 1
+    },
+    "recent": [
+      {
+        "kind": "league_swing",
+        "severity": "info",
+        "title": "A rival's differential is hurting you",
+        "deep_link": "#/live",
+        "created_at": "2026-12-05T16:57:17+00:00",
+        "state": "dry_run",
+        "event": 15
+      }
+    ]
   },
   "season": "2026-27"
 }
