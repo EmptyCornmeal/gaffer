@@ -1,7 +1,7 @@
 {
-  "gw": 12,
-  "source_event": 12,
-  "projection_event": 13,
+  "gw": 14,
+  "source_event": 14,
+  "projection_event": 15,
   "status": "loaded",
   "players": [
     {
@@ -13,43 +13,43 @@
       "team_id": 1,
       "team_code": 3,
       "pos": "GKP",
-      "net_transfers": 1825,
+      "net_transfers": 49,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "down",
-        "percent": -20.9,
+        "percent": -13.6,
         "due": false,
-        "momentum": 1825,
+        "momentum": 49,
         "projections": [
           {
             "offset": 0,
-            "percent": -13.6,
-            "likelihood": -1
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 14.7,
-            "likelihood": 1
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 43.0,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 1446.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
       "price": 6.2,
-      "owned_by": 42.6,
+      "owned_by": 42.2,
       "status": "a",
       "news": "",
       "set_pieces": "",
-      "form": 3.0,
-      "ict": 23.4,
+      "form": 2.2,
+      "ict": 25.7,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -59,83 +59,63 @@
         "xa90": 0.0
       },
       "dist": {
-        "mean": 3.99,
-        "floor": 2.0,
-        "ceiling": 7.0,
-        "boom": 1.1,
-        "std": 2.4
+        "mean": 2.26,
+        "floor": 0.0,
+        "ceiling": 6.0,
+        "boom": 0.4,
+        "std": 2.41
       },
       "defcon": null,
       "xgi90": 0.0,
       "defcon90": 0.0,
-      "next_gw_xp": 3.88,
-      "horizon_xp": 25.34,
-      "xp_window": 25.34,
+      "next_gw_xp": 2.18,
+      "horizon_xp": 17.07,
+      "xp_window": 17.07,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 3.88
-        },
-        {
-          "gw": 14,
-          "xp": 3.88
-        },
-        {
           "gw": 15,
-          "xp": 3.37
+          "xp": 2.18
         },
         {
           "gw": 16,
-          "xp": 4.26
+          "xp": 2.77
         },
         {
           "gw": 17,
-          "xp": 4.97
+          "xp": 3.25
         },
         {
           "gw": 18,
-          "xp": 4.97
+          "xp": 3.25
+        },
+        {
+          "gw": 19,
+          "xp": 3.43
+        },
+        {
+          "gw": 20,
+          "xp": 2.18
         }
       ],
-      "p_start": 0.98,
+      "p_start": 0.66,
       "confidence": 0.92,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~80'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~54'"
       },
-      "rationale": "Nailed keeper with strong clean-sheet odds.",
+      "rationale": "Likely-starting keeper (rotation risk) with a soft fixture run.",
       "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
-        {
-          "label": "clean-sheet source",
-          "kind": "good"
-        },
         {
           "label": "template",
           "kind": "info"
+        },
+        {
+          "label": "soft fixtures",
+          "kind": "good"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BRE",
-          "home": false,
-          "difficulty": 3,
-          "att": 4,
-          "def": 2
-        },
-        {
-          "gw": 14,
-          "opp": "TOT",
-          "home": false,
-          "difficulty": 3,
-          "att": 4,
-          "def": 2
-        },
         {
           "gw": 15,
           "opp": "BOU",
@@ -159,22 +139,38 @@
           "difficulty": 1,
           "att": 1,
           "def": 1
+        },
+        {
+          "gw": 18,
+          "opp": "FUL",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 19,
+          "opp": "IPS",
+          "home": true,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
         }
       ],
-      "model_xp": 3.88,
-      "ep_next_xp": 3.0,
+      "model_xp": 2.18,
+      "ep_next_xp": 2.2,
       "breakdown": {
-        "appearance": 1.95,
+        "appearance": 1.32,
         "goals": 0,
         "assists": 0.0,
-        "clean_sheet": 1.53,
+        "clean_sheet": 0.73,
         "defcon": 0,
-        "bonus": 0.26,
-        "saves": 0.31,
-        "other": -0.18
+        "bonus": 0.16,
+        "saves": 0.14,
+        "other": -0.16
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.539,
+        "weak_evidence_share": 0.4741,
         "largest_weak_component": "clean_sheet",
         "largest_weak_status": "weak_or_failed"
       }
@@ -188,43 +184,43 @@
       "team_id": 1,
       "team_code": 3,
       "pos": "DEF",
-      "net_transfers": 32154,
+      "net_transfers": 143,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 68.8,
+        "percent": 2.8,
         "due": false,
-        "momentum": 32154,
+        "momentum": 143,
         "projections": [
           {
             "offset": 0,
-            "percent": 72.9,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 89.1,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 105.3,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 827.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 8.1,
-      "owned_by": 27.3,
+      "price": 8.2,
+      "owned_by": 28.0,
       "status": "a",
       "news": "",
       "set_pieces": "",
-      "form": 3.3,
-      "ict": 52.6,
+      "form": 2.4,
+      "ict": 57.7,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -234,84 +230,64 @@
         "xa90": 0.06
       },
       "dist": {
-        "mean": 4.54,
-        "floor": 2.0,
-        "ceiling": 9.0,
-        "boom": 5.6,
-        "std": 3.16
+        "mean": 2.54,
+        "floor": 0.0,
+        "ceiling": 7.0,
+        "boom": 2.8,
+        "std": 3.0
       },
       "defcon": {
-        "p_hit": 0.312,
+        "p_hit": 0.076,
         "per90": 9.1,
         "threshold": 10,
         "near_hit": true
       },
-      "xgi90": 0.14,
+      "xgi90": 0.17,
       "defcon90": 9.06,
-      "next_gw_xp": 4.65,
-      "horizon_xp": 31.0,
-      "xp_window": 31.0,
+      "next_gw_xp": 2.44,
+      "horizon_xp": 20.6,
+      "xp_window": 20.6,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 4.65
-        },
-        {
-          "gw": 14,
-          "xp": 4.65
-        },
-        {
           "gw": 15,
-          "xp": 3.95
+          "xp": 2.44
         },
         {
           "gw": 16,
-          "xp": 5.12
+          "xp": 3.25
         },
         {
           "gw": 17,
-          "xp": 6.32
+          "xp": 4.1
         },
         {
           "gw": 18,
-          "xp": 6.32
-        }
-      ],
-      "p_start": 0.98,
-      "confidence": 0.9,
-      "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~80'"
-      },
-      "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
-      "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
+          "xp": 4.1
         },
         {
-          "label": "clean-sheet source",
+          "gw": 19,
+          "xp": 4.27
+        },
+        {
+          "gw": 20,
+          "xp": 2.44
+        }
+      ],
+      "p_start": 0.64,
+      "confidence": 0.9,
+      "xmins_badge": {
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~55'"
+      },
+      "rationale": "Likely-starting defender (rotation risk) with a soft fixture run.",
+      "tags": [
+        {
+          "label": "soft fixtures",
           "kind": "good"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BRE",
-          "home": false,
-          "difficulty": 3,
-          "att": 4,
-          "def": 2
-        },
-        {
-          "gw": 14,
-          "opp": "TOT",
-          "home": false,
-          "difficulty": 3,
-          "att": 4,
-          "def": 2
-        },
         {
           "gw": 15,
           "opp": "BOU",
@@ -335,22 +311,38 @@
           "difficulty": 1,
           "att": 1,
           "def": 1
+        },
+        {
+          "gw": 18,
+          "opp": "FUL",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 19,
+          "opp": "IPS",
+          "home": true,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
         }
       ],
-      "model_xp": 4.65,
-      "ep_next_xp": 3.3,
+      "model_xp": 2.44,
+      "ep_next_xp": 2.4,
       "breakdown": {
-        "appearance": 1.91,
-        "goals": 0.58,
-        "assists": 0.09,
-        "clean_sheet": 1.47,
-        "defcon": 0.62,
-        "bonus": 0.34,
+        "appearance": 1.35,
+        "goals": 0.33,
+        "assists": 0.04,
+        "clean_sheet": 0.68,
+        "defcon": 0.15,
+        "bonus": 0.17,
         "saves": 0,
-        "other": -0.36
+        "other": -0.28
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.5196,
+        "weak_evidence_share": 0.4267,
         "largest_weak_component": "clean_sheet",
         "largest_weak_status": "weak_or_failed"
       }
@@ -364,42 +356,42 @@
       "team_id": 1,
       "team_code": 3,
       "pos": "DEF",
-      "net_transfers": -17851,
+      "net_transfers": -243,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "down",
-        "percent": -35.3,
+        "percent": -38.2,
         "due": false,
-        "momentum": -17851,
+        "momentum": -243,
         "projections": [
           {
             "offset": 0,
-            "percent": -54.8,
-            "likelihood": -3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": -130.9,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": -207.0,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": -3886.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 4.9,
-      "owned_by": 24.8,
+      "price": 4.8,
+      "owned_by": 21.3,
       "status": "a",
       "news": "",
       "set_pieces": "",
-      "form": 3.3,
+      "form": 2.0,
       "ict": 32.1,
       "last_season": {
         "season": "2025/26",
@@ -410,84 +402,68 @@
         "xa90": 0.02
       },
       "dist": {
-        "mean": 3.65,
-        "floor": 2.0,
-        "ceiling": 7.0,
-        "boom": 2.0,
-        "std": 2.7
+        "mean": 1.69,
+        "floor": 0.0,
+        "ceiling": 6.0,
+        "boom": 0.4,
+        "std": 2.26
       },
       "defcon": {
-        "p_hit": 0.045,
+        "p_hit": 0.002,
         "per90": 5.8,
         "threshold": 10,
         "near_hit": false
       },
       "xgi90": 0.07,
       "defcon90": 5.81,
-      "next_gw_xp": 3.69,
-      "horizon_xp": 24.5,
-      "xp_window": 24.5,
+      "next_gw_xp": 1.71,
+      "horizon_xp": 13.61,
+      "xp_window": 13.61,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 3.69
-        },
-        {
-          "gw": 14,
-          "xp": 3.69
-        },
-        {
           "gw": 15,
-          "xp": 3.14
+          "xp": 1.71
         },
         {
           "gw": 16,
-          "xp": 4.09
+          "xp": 2.19
         },
         {
           "gw": 17,
-          "xp": 4.94
+          "xp": 2.63
         },
         {
           "gw": 18,
-          "xp": 4.94
-        }
-      ],
-      "p_start": 0.93,
-      "confidence": 0.91,
-      "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~76'"
-      },
-      "rationale": "Nailed defender with strong clean-sheet odds.",
-      "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
+          "xp": 2.63
         },
         {
-          "label": "clean-sheet source",
+          "gw": 19,
+          "xp": 2.75
+        },
+        {
+          "gw": 20,
+          "xp": 1.71
+        }
+      ],
+      "p_start": 0.47,
+      "confidence": 0.91,
+      "xmins_badge": {
+        "label": "CAMEO?",
+        "kind": "bad",
+        "hint": "~42'"
+      },
+      "rationale": "Rotation/bench defender with a soft fixture run.",
+      "tags": [
+        {
+          "label": "rotation risk",
+          "kind": "warn"
+        },
+        {
+          "label": "soft fixtures",
           "kind": "good"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BRE",
-          "home": false,
-          "difficulty": 3,
-          "att": 4,
-          "def": 2
-        },
-        {
-          "gw": 14,
-          "opp": "TOT",
-          "home": false,
-          "difficulty": 3,
-          "att": 4,
-          "def": 2
-        },
         {
           "gw": 15,
           "opp": "BOU",
@@ -511,198 +487,38 @@
           "difficulty": 1,
           "att": 1,
           "def": 1
-        }
-      ],
-      "model_xp": 3.69,
-      "ep_next_xp": 3.3,
-      "breakdown": {
-        "appearance": 1.81,
-        "goals": 0.26,
-        "assists": 0.03,
-        "clean_sheet": 1.39,
-        "defcon": 0.09,
-        "bonus": 0.31,
-        "saves": 0,
-        "other": -0.19
-      },
-      "evidence_quality": {
-        "weak_evidence_share": 0.4853,
-        "largest_weak_component": "clean_sheet",
-        "largest_weak_status": "weak_or_failed"
-      }
-    },
-    {
-      "id": 40,
-      "code": 244850,
-      "name": "Rogers",
-      "full_name": "Morgan Rogers",
-      "team": "CHE",
-      "team_id": 6,
-      "team_code": 8,
-      "pos": "MID",
-      "net_transfers": -207070,
-      "cost_change_event": -1,
-      "price_pred": {
-        "available": true,
-        "dir": "down",
-        "percent": -4.9,
-        "due": false,
-        "momentum": -207070,
-        "projections": [
-          {
-            "offset": 0,
-            "percent": -9.6,
-            "likelihood": -1
-          },
-          {
-            "offset": 1,
-            "percent": -28.1,
-            "likelihood": -2
-          },
-          {
-            "offset": 2,
-            "percent": -46.6,
-            "likelihood": -3
-          }
-        ],
-        "locked_until": null,
-        "hourly_rate": -8175.0,
-        "calibrating": false,
-        "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
-      },
-      "price": 8.2,
-      "owned_by": 52.8,
-      "status": "a",
-      "news": "",
-      "set_pieces": "",
-      "form": 3.0,
-      "ict": 84.4,
-      "last_season": {
-        "season": "2025/26",
-        "is_prior_season": true,
-        "minutes": 3280,
-        "starts": 37,
-        "xg90": 0.19,
-        "xa90": 0.12
-      },
-      "dist": {
-        "mean": 5.23,
-        "floor": 2.0,
-        "ceiling": 11.0,
-        "boom": 12.1,
-        "std": 3.94
-      },
-      "defcon": {
-        "p_hit": 0.026,
-        "per90": 6.3,
-        "threshold": 12,
-        "near_hit": false
-      },
-      "xgi90": 0.43,
-      "defcon90": 6.31,
-      "next_gw_xp": 5.21,
-      "horizon_xp": 25.22,
-      "xp_window": 25.22,
-      "gw_xp": [
-        {
-          "gw": 13,
-          "xp": 5.21
-        },
-        {
-          "gw": 14,
-          "xp": 3.03
-        },
-        {
-          "gw": 15,
-          "xp": 2.84
-        },
-        {
-          "gw": 16,
-          "xp": 3.85
-        },
-        {
-          "gw": 17,
-          "xp": 5.14
         },
         {
           "gw": 18,
-          "xp": 5.14
-        }
-      ],
-      "p_start": 0.98,
-      "confidence": 0.92,
-      "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~81'"
-      },
-      "rationale": "Nailed midfielder with real underlying threat (0.43 xGI/90).",
-      "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
-        {
-          "label": "template",
-          "kind": "info"
-        }
-      ],
-      "fixtures": [
-        {
-          "gw": 13,
-          "opp": "CRY",
-          "home": true,
+          "opp": "FUL",
+          "home": false,
           "difficulty": 1,
           "att": 1,
           "def": 1
         },
         {
-          "gw": 14,
-          "opp": "LIV",
+          "gw": 19,
+          "opp": "IPS",
           "home": true,
-          "difficulty": 4,
-          "att": 4,
-          "def": 5
-        },
-        {
-          "gw": 15,
-          "opp": "MCI",
-          "home": false,
-          "difficulty": 5,
-          "att": 5,
-          "def": 5
-        },
-        {
-          "gw": 16,
-          "opp": "AVL",
-          "home": true,
-          "difficulty": 3,
-          "att": 3,
-          "def": 3
-        },
-        {
-          "gw": 17,
-          "opp": "COV",
-          "home": false,
-          "difficulty": 2,
+          "difficulty": 1,
           "att": 1,
-          "def": 2
+          "def": 1
         }
       ],
-      "model_xp": 5.21,
-      "ep_next_xp": 3.0,
+      "model_xp": 1.71,
+      "ep_next_xp": 2.0,
       "breakdown": {
-        "appearance": 1.88,
-        "goals": 2.09,
-        "assists": 0.66,
-        "clean_sheet": 0.45,
-        "defcon": 0.05,
-        "bonus": 0.3,
+        "appearance": 1.06,
+        "goals": 0.1,
+        "assists": 0.01,
+        "clean_sheet": 0.51,
+        "defcon": 0.0,
+        "bonus": 0.15,
         "saves": 0,
-        "other": -0.22
+        "other": -0.12
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.1805,
+        "weak_evidence_share": 0.4,
         "largest_weak_component": "clean_sheet",
         "largest_weak_status": "weak_or_failed"
       }
@@ -716,43 +532,43 @@
       "team_id": 3,
       "team_code": 91,
       "pos": "MID",
-      "net_transfers": 200862,
-      "cost_change_event": 1,
+      "net_transfers": 110,
+      "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 17.7,
+        "percent": 16.6,
         "due": false,
-        "momentum": 200862,
+        "momentum": 110,
         "projections": [
           {
             "offset": 0,
-            "percent": 34.7,
-            "likelihood": 2
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 100.9,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 167.1,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 9160.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 6.9,
-      "owned_by": 36.3,
+      "price": 7.0,
+      "owned_by": 39.2,
       "status": "a",
       "news": "",
       "set_pieces": "FK #1, corners #1",
-      "form": 7.0,
-      "ict": 103.0,
+      "form": 4.4,
+      "ict": 104.6,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -762,61 +578,61 @@
         "xa90": 0.15
       },
       "dist": {
-        "mean": 4.31,
-        "floor": 2.0,
-        "ceiling": 8.0,
-        "boom": 6.4,
-        "std": 3.17
+        "mean": 2.21,
+        "floor": 0.0,
+        "ceiling": 6.0,
+        "boom": 1.5,
+        "std": 2.54
       },
       "defcon": {
-        "p_hit": 0.105,
+        "p_hit": 0.005,
         "per90": 8.3,
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.64,
+      "xgi90": 0.63,
       "defcon90": 8.27,
-      "next_gw_xp": 4.15,
-      "horizon_xp": 34.52,
-      "xp_window": 34.52,
+      "next_gw_xp": 2.28,
+      "horizon_xp": 18.91,
+      "xp_window": 18.91,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 4.15
-        },
-        {
-          "gw": 14,
-          "xp": 7.21
-        },
-        {
           "gw": 15,
-          "xp": 3.89
+          "xp": 2.28
         },
         {
           "gw": 16,
-          "xp": 7.21
+          "xp": 4.21
         },
         {
           "gw": 17,
-          "xp": 4.9
+          "xp": 2.87
         },
         {
           "gw": 18,
-          "xp": 7.15
+          "xp": 4.17
+        },
+        {
+          "gw": 19,
+          "xp": 3.1
+        },
+        {
+          "gw": 20,
+          "xp": 2.28
         }
       ],
-      "p_start": 0.98,
+      "p_start": 0.53,
       "confidence": 0.9,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~81'"
+        "label": "CAMEO?",
+        "kind": "bad",
+        "hint": "~48'"
       },
-      "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on FK #1, corners #1 and in form (7.0).",
+      "rationale": "Rotation/bench midfielder with real underlying threat (0.63 xGI/90) and on FK #1, corners #1.",
       "tags": [
         {
-          "label": "nailed",
-          "kind": "good"
+          "label": "rotation risk",
+          "kind": "warn"
         },
         {
           "label": "high xGI",
@@ -827,31 +643,11 @@
           "kind": "info"
         },
         {
-          "label": "in form",
-          "kind": "good"
-        },
-        {
           "label": "template",
           "kind": "info"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BHA",
-          "home": true,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
-        {
-          "gw": 14,
-          "opp": "HUL",
-          "home": true,
-          "difficulty": 1,
-          "att": 1,
-          "def": 1
-        },
         {
           "gw": 15,
           "opp": "ARS",
@@ -875,22 +671,38 @@
           "difficulty": 4,
           "att": 4,
           "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 19,
+          "opp": "AVL",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
         }
       ],
-      "model_xp": 4.15,
-      "ep_next_xp": 7.0,
+      "model_xp": 2.28,
+      "ep_next_xp": 4.4,
       "breakdown": {
-        "appearance": 1.88,
-        "goals": 1.14,
-        "assists": 0.37,
-        "clean_sheet": 0.16,
-        "defcon": 0.21,
-        "bonus": 0.67,
+        "appearance": 1.23,
+        "goals": 0.58,
+        "assists": 0.19,
+        "clean_sheet": 0.06,
+        "defcon": 0.01,
+        "bonus": 0.37,
         "saves": 0,
-        "other": -0.28
+        "other": -0.16
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.2803,
+        "weak_evidence_share": 0.2308,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
       }
@@ -904,43 +716,43 @@
       "team_id": 3,
       "team_code": 91,
       "pos": "FWD",
-      "net_transfers": 176576,
-      "cost_change_event": 1,
+      "net_transfers": 151,
+      "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 29.2,
+        "percent": 11.9,
         "due": false,
-        "momentum": 176576,
+        "momentum": 151,
         "projections": [
           {
             "offset": 0,
-            "percent": 44.7,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 105.3,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 165.8,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 8380.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 6.7,
-      "owned_by": 30.2,
+      "price": 6.8,
+      "owned_by": 32.4,
       "status": "a",
       "news": "",
       "set_pieces": "",
-      "form": 7.3,
-      "ict": 88.6,
+      "form": 4.8,
+      "ict": 89.9,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -950,68 +762,60 @@
         "xa90": 0.05
       },
       "dist": {
-        "mean": 3.65,
-        "floor": 2.0,
-        "ceiling": 7.0,
-        "boom": 4.2,
-        "std": 2.47
+        "mean": 2.53,
+        "floor": 1.0,
+        "ceiling": 6.0,
+        "boom": 2.2,
+        "std": 2.42
       },
       "defcon": {
-        "p_hit": 0.003,
+        "p_hit": 0.0,
         "per90": 4.4,
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.61,
+      "xgi90": 0.57,
       "defcon90": 4.43,
-      "next_gw_xp": 3.62,
-      "horizon_xp": 28.9,
-      "xp_window": 28.9,
+      "next_gw_xp": 2.45,
+      "horizon_xp": 19.16,
+      "xp_window": 19.16,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 3.62
-        },
-        {
-          "gw": 14,
-          "xp": 5.88
-        },
-        {
           "gw": 15,
-          "xp": 3.44
+          "xp": 2.45
         },
         {
           "gw": 16,
-          "xp": 5.88
+          "xp": 4.09
         },
         {
           "gw": 17,
-          "xp": 4.18
+          "xp": 2.95
         },
         {
           "gw": 18,
-          "xp": 5.88
+          "xp": 4.09
+        },
+        {
+          "gw": 19,
+          "xp": 3.14
+        },
+        {
+          "gw": 20,
+          "xp": 2.45
         }
       ],
-      "p_start": 0.98,
+      "p_start": 0.65,
       "confidence": 0.9,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~81'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~56'"
       },
-      "rationale": "Nailed forward with real underlying threat (0.61 xGI/90) and in form (7.3).",
+      "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.57 xGI/90).",
       "tags": [
         {
-          "label": "nailed",
-          "kind": "good"
-        },
-        {
           "label": "high xGI",
-          "kind": "good"
-        },
-        {
-          "label": "in form",
           "kind": "good"
         },
         {
@@ -1020,22 +824,6 @@
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BHA",
-          "home": true,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
-        {
-          "gw": 14,
-          "opp": "HUL",
-          "home": true,
-          "difficulty": 1,
-          "att": 1,
-          "def": 1
-        },
         {
           "gw": 15,
           "opp": "ARS",
@@ -1059,24 +847,212 @@
           "difficulty": 4,
           "att": 4,
           "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 19,
+          "opp": "AVL",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
         }
       ],
-      "model_xp": 3.62,
-      "ep_next_xp": 7.3,
+      "model_xp": 2.45,
+      "ep_next_xp": 4.8,
       "breakdown": {
-        "appearance": 1.89,
-        "goals": 1.1,
-        "assists": 0.16,
+        "appearance": 1.41,
+        "goals": 0.64,
+        "assists": 0.09,
         "clean_sheet": 0,
-        "defcon": 0.01,
-        "bonus": 0.55,
+        "defcon": 0,
+        "bonus": 0.35,
         "saves": 0,
-        "other": -0.08
+        "other": -0.05
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.1689,
+        "weak_evidence_share": 0.1575,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
+      }
+    },
+    {
+      "id": 112,
+      "code": 469142,
+      "name": "Van Hecke",
+      "full_name": "Jan Paul van Hecke",
+      "team": "TOT",
+      "team_id": 19,
+      "team_code": 6,
+      "pos": "DEF",
+      "net_transfers": 60,
+      "cost_change_event": 0,
+      "price_pred": {
+        "available": true,
+        "dir": "down",
+        "percent": -3.2,
+        "due": false,
+        "momentum": 60,
+        "projections": [
+          {
+            "offset": 0,
+            "percent": 0.0,
+            "likelihood": 0
+          },
+          {
+            "offset": 1,
+            "percent": 0.0,
+            "likelihood": 0
+          },
+          {
+            "offset": 2,
+            "percent": 0.0,
+            "likelihood": 0
+          }
+        ],
+        "locked_until": null,
+        "hourly_rate": 0.0,
+        "calibrating": true,
+        "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
+      },
+      "price": 5.3,
+      "owned_by": 23.0,
+      "status": "a",
+      "news": "",
+      "set_pieces": "",
+      "form": 3.4,
+      "ict": 78.0,
+      "last_season": {
+        "season": "2025/26",
+        "is_prior_season": true,
+        "minutes": 3210,
+        "starts": 36,
+        "xg90": 0.09,
+        "xa90": 0.04
+      },
+      "dist": {
+        "mean": 4.26,
+        "floor": 1.0,
+        "ceiling": 10.0,
+        "boom": 11.2,
+        "std": 4.28
+      },
+      "defcon": {
+        "p_hit": 0.076,
+        "per90": 8.9,
+        "threshold": 10,
+        "near_hit": true
+      },
+      "xgi90": 0.21,
+      "defcon90": 8.89,
+      "next_gw_xp": 4.09,
+      "horizon_xp": 16.75,
+      "xp_window": 16.75,
+      "gw_xp": [
+        {
+          "gw": 15,
+          "xp": 4.09
+        },
+        {
+          "gw": 16,
+          "xp": 1.98
+        },
+        {
+          "gw": 17,
+          "xp": 2.31
+        },
+        {
+          "gw": 18,
+          "xp": 2.31
+        },
+        {
+          "gw": 19,
+          "xp": 1.98
+        },
+        {
+          "gw": 20,
+          "xp": 4.09
+        }
+      ],
+      "p_start": 0.66,
+      "confidence": 0.91,
+      "xmins_badge": {
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~56'"
+      },
+      "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
+      "tags": [
+        {
+          "label": "clean-sheet source",
+          "kind": "good"
+        }
+      ],
+      "fixtures": [
+        {
+          "gw": 15,
+          "opp": "HUL",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 16,
+          "opp": "LIV",
+          "home": false,
+          "difficulty": 4,
+          "att": 5,
+          "def": 4
+        },
+        {
+          "gw": 17,
+          "opp": "BOU",
+          "home": true,
+          "difficulty": 4,
+          "att": 4,
+          "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "BHA",
+          "home": true,
+          "difficulty": 4,
+          "att": 4,
+          "def": 3
+        },
+        {
+          "gw": 19,
+          "opp": "MCI",
+          "home": false,
+          "difficulty": 4,
+          "att": 5,
+          "def": 4
+        }
+      ],
+      "model_xp": 4.09,
+      "ep_next_xp": 3.4,
+      "breakdown": {
+        "appearance": 1.37,
+        "goals": 0.85,
+        "assists": 0.21,
+        "clean_sheet": 1.42,
+        "defcon": 0.15,
+        "bonus": 0.28,
+        "saves": 0,
+        "other": -0.19
+      },
+      "evidence_quality": {
+        "weak_evidence_share": 0.4564,
+        "largest_weak_component": "clean_sheet",
+        "largest_weak_status": "weak_or_failed"
       }
     },
     {
@@ -1088,43 +1064,43 @@
       "team_id": 5,
       "team_code": 36,
       "pos": "MID",
-      "net_transfers": -99650,
-      "cost_change_event": 1,
+      "net_transfers": -22,
+      "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "down",
-        "percent": -28.4,
+        "percent": -72.7,
         "due": false,
-        "momentum": -99650,
+        "momentum": -22,
         "projections": [
           {
             "offset": 0,
-            "percent": -43.8,
-            "likelihood": -3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": -103.6,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": -163.5,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": -8289.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
       "price": 6.4,
-      "owned_by": 48.6,
+      "owned_by": 47.3,
       "status": "a",
       "news": "",
       "set_pieces": "pens #1, FK #1, corners #1",
-      "form": 5.3,
-      "ict": 107.4,
+      "form": 3.8,
+      "ict": 116.7,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -1134,92 +1110,72 @@
         "xa90": 0.22
       },
       "dist": {
-        "mean": 3.89,
-        "floor": 2.0,
+        "mean": 2.98,
+        "floor": 1.0,
         "ceiling": 8.0,
-        "boom": 5.4,
-        "std": 2.96
+        "boom": 4.1,
+        "std": 3.16
       },
       "defcon": {
-        "p_hit": 0.077,
+        "p_hit": 0.009,
         "per90": 8.0,
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.54,
+      "xgi90": 0.53,
       "defcon90": 7.98,
-      "next_gw_xp": 3.9,
-      "horizon_xp": 27.12,
-      "xp_window": 27.12,
+      "next_gw_xp": 2.88,
+      "horizon_xp": 18.35,
+      "xp_window": 18.35,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 3.9
-        },
-        {
-          "gw": 14,
-          "xp": 3.9
-        },
-        {
           "gw": 15,
-          "xp": 4.21
+          "xp": 2.88
         },
         {
           "gw": 16,
-          "xp": 5.63
+          "xp": 3.84
         },
         {
           "gw": 17,
-          "xp": 5.57
+          "xp": 3.8
         },
         {
           "gw": 18,
-          "xp": 3.9
+          "xp": 2.67
+        },
+        {
+          "gw": 19,
+          "xp": 2.88
+        },
+        {
+          "gw": 20,
+          "xp": 2.29
         }
       ],
-      "p_start": 0.95,
+      "p_start": 0.61,
       "confidence": 0.85,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~78'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~54'"
       },
-      "rationale": "Nailed midfielder with real underlying threat (0.54 xGI/90), on pens #1, FK #1, corners #1 and in form (5.3).",
+      "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.53 xGI/90), on pens #1, FK #1, corners #1 and a soft fixture run.",
       "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
         {
           "label": "set-pieces",
           "kind": "info"
         },
         {
-          "label": "in form",
-          "kind": "good"
-        },
-        {
           "label": "template",
           "kind": "info"
+        },
+        {
+          "label": "soft fixtures",
+          "kind": "good"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BOU",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 3
-        },
-        {
-          "gw": 14,
-          "opp": "NFO",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 3
-        },
         {
           "gw": 15,
           "opp": "EVE",
@@ -1243,22 +1199,38 @@
           "difficulty": 1,
           "att": 1,
           "def": 1
+        },
+        {
+          "gw": 18,
+          "opp": "TOT",
+          "home": false,
+          "difficulty": 4,
+          "att": 4,
+          "def": 3
+        },
+        {
+          "gw": 19,
+          "opp": "MUN",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
         }
       ],
-      "model_xp": 3.9,
-      "ep_next_xp": 5.3,
+      "model_xp": 2.88,
+      "ep_next_xp": 3.8,
       "breakdown": {
-        "appearance": 1.83,
-        "goals": 0.93,
-        "assists": 0.59,
-        "clean_sheet": 0.2,
-        "defcon": 0.15,
-        "bonus": 0.47,
+        "appearance": 1.36,
+        "goals": 0.71,
+        "assists": 0.48,
+        "clean_sheet": 0.17,
+        "defcon": 0.02,
+        "bonus": 0.31,
         "saves": 0,
-        "other": -0.27
+        "other": -0.18
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.2455,
+        "weak_evidence_share": 0.2105,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
       }
@@ -1272,43 +1244,43 @@
       "team_id": 9,
       "team_code": 11,
       "pos": "FWD",
-      "net_transfers": -38737,
+      "net_transfers": 40,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "down",
-        "percent": -38.6,
+        "percent": -13.2,
         "due": false,
-        "momentum": -38737,
+        "momentum": 40,
         "projections": [
           {
             "offset": 0,
-            "percent": -50.8,
-            "likelihood": -3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": -98.3,
-            "likelihood": -4
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": -145.8,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": -2427.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
       "price": 5.7,
-      "owned_by": 10.4,
+      "owned_by": 10.9,
       "status": "a",
       "news": "",
       "set_pieces": "pens #1",
-      "form": 7.2,
-      "ict": 94.3,
+      "form": 5.0,
+      "ict": 98.6,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -1318,62 +1290,58 @@
         "xa90": 0.02
       },
       "dist": {
-        "mean": 4.39,
-        "floor": 2.0,
-        "ceiling": 7.0,
-        "boom": 9.5,
-        "std": 3.19
+        "mean": 2.51,
+        "floor": 1.0,
+        "ceiling": 6.0,
+        "boom": 2.7,
+        "std": 2.52
       },
       "defcon": {
-        "p_hit": 0.001,
+        "p_hit": 0.0,
         "per90": 3.5,
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.72,
+      "xgi90": 0.74,
       "defcon90": 3.51,
-      "next_gw_xp": 4.35,
-      "horizon_xp": 24.82,
-      "xp_window": 24.82,
+      "next_gw_xp": 2.53,
+      "horizon_xp": 17.92,
+      "xp_window": 17.92,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 4.35
-        },
-        {
-          "gw": 14,
-          "xp": 4.67
-        },
-        {
           "gw": 15,
-          "xp": 3.5
+          "xp": 2.53
         },
         {
           "gw": 16,
-          "xp": 4.35
+          "xp": 3.14
         },
         {
           "gw": 17,
-          "xp": 4.67
+          "xp": 3.37
         },
         {
           "gw": 18,
-          "xp": 3.28
+          "xp": 2.37
+        },
+        {
+          "gw": 19,
+          "xp": 3.14
+        },
+        {
+          "gw": 20,
+          "xp": 3.37
         }
       ],
-      "p_start": 0.96,
+      "p_start": 0.62,
       "confidence": 0.87,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~79'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~55'"
       },
-      "rationale": "Nailed forward with real underlying threat (0.72 xGI/90), on pens #1, in form (7.2) and despite a tough run.",
+      "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.74 xGI/90), on pens #1, in form (5.0) and despite a tough run.",
       "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
         {
           "label": "high xGI",
           "kind": "good"
@@ -1392,22 +1360,6 @@
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "AVL",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
-        {
-          "gw": 14,
-          "opp": "FUL",
-          "home": true,
-          "difficulty": 3,
-          "att": 3,
-          "def": 3
-        },
         {
           "gw": 15,
           "opp": "BHA",
@@ -1431,22 +1383,38 @@
           "difficulty": 3,
           "att": 3,
           "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "MCI",
+          "home": true,
+          "difficulty": 5,
+          "att": 5,
+          "def": 5
+        },
+        {
+          "gw": 19,
+          "opp": "LEE",
+          "home": false,
+          "difficulty": 4,
+          "att": 4,
+          "def": 4
         }
       ],
-      "model_xp": 4.35,
-      "ep_next_xp": 7.2,
+      "model_xp": 2.53,
+      "ep_next_xp": 5.0,
       "breakdown": {
-        "appearance": 1.85,
-        "goals": 1.96,
-        "assists": 0.09,
+        "appearance": 1.38,
+        "goals": 0.86,
+        "assists": 0.04,
         "clean_sheet": 0,
-        "defcon": 0.0,
-        "bonus": 0.45,
+        "defcon": 0,
+        "bonus": 0.26,
         "saves": 0,
         "other": 0
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.1034,
+        "weak_evidence_share": 0.1024,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
       }
@@ -1460,42 +1428,42 @@
       "team_id": 13,
       "team_code": 2,
       "pos": "DEF",
-      "net_transfers": -149325,
-      "cost_change_event": 1,
+      "net_transfers": -8,
+      "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "down",
-        "percent": -38.6,
+        "percent": -0.5,
         "due": false,
-        "momentum": -149325,
+        "momentum": -8,
         "projections": [
           {
             "offset": 0,
-            "percent": -52.3,
-            "likelihood": -3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": -105.9,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": -159.4,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
-        "locked_until": null,
-        "hourly_rate": -8256.0,
-        "calibrating": false,
+        "locked_until": "2026-12-10T22:00:06.388033Z",
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
       "price": 4.9,
-      "owned_by": 11.3,
-      "status": "s",
-      "news": "Suspended until 5 Dec",
+      "owned_by": 12.4,
+      "status": "a",
+      "news": "",
       "set_pieces": "",
-      "form": 5.3,
+      "form": 3.2,
       "ict": 60.1,
       "last_season": {
         "season": "2025/26",
@@ -1506,88 +1474,64 @@
         "xa90": 0.1
       },
       "dist": {
-        "mean": 0.0,
+        "mean": 1.57,
         "floor": 0.0,
-        "ceiling": 0.0,
-        "boom": 0.0,
-        "std": 0.0
+        "ceiling": 6.0,
+        "boom": 1.0,
+        "std": 2.49
       },
       "defcon": {
-        "p_hit": 0.0,
+        "p_hit": 0.002,
         "per90": 5.7,
         "threshold": 10,
         "near_hit": false
       },
       "xgi90": 0.31,
       "defcon90": 5.73,
-      "next_gw_xp": 0.0,
-      "horizon_xp": 0.0,
-      "xp_window": 0.0,
+      "next_gw_xp": 1.53,
+      "horizon_xp": 13.77,
+      "xp_window": 13.77,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 0.0
-        },
-        {
-          "gw": 14,
-          "xp": 0.0
-        },
-        {
           "gw": 15,
-          "xp": 0.0
+          "xp": 1.53
         },
         {
           "gw": 16,
-          "xp": 0.0
+          "xp": 2.59
         },
         {
           "gw": 17,
-          "xp": 0.0
+          "xp": 2.28
         },
         {
           "gw": 18,
-          "xp": 0.0
+          "xp": 3.47
+        },
+        {
+          "gw": 19,
+          "xp": 2.59
+        },
+        {
+          "gw": 20,
+          "xp": 1.3
         }
       ],
-      "p_start": 0.0,
-      "confidence": 0.47,
+      "p_start": 0.53,
+      "confidence": 0.9,
       "xmins_badge": {
         "label": "CAMEO?",
         "kind": "bad",
-        "hint": "~0'"
+        "hint": "~46'"
       },
-      "rationale": "Rotation/bench defender with in form (5.3) and but note: Suspended until 5 Dec.",
+      "rationale": "Rotation/bench defender with projected 1.5 pts next GW.",
       "tags": [
-        {
-          "label": "fitness doubt",
-          "kind": "bad"
-        },
         {
           "label": "rotation risk",
           "kind": "warn"
-        },
-        {
-          "label": "in form",
-          "kind": "good"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "MCI",
-          "home": false,
-          "difficulty": 4,
-          "att": 5,
-          "def": 4
-        },
-        {
-          "gw": 14,
-          "opp": "IPS",
-          "home": true,
-          "difficulty": 1,
-          "att": 1,
-          "def": 1
-        },
         {
           "gw": 15,
           "opp": "LIV",
@@ -1611,312 +1555,169 @@
           "difficulty": 3,
           "att": 4,
           "def": 2
-        }
-      ],
-      "model_xp": 0.0,
-      "ep_next_xp": 0.0,
-      "breakdown": {
-        "appearance": 0,
-        "goals": 0,
-        "assists": 0,
-        "clean_sheet": 0,
-        "defcon": 0,
-        "bonus": 0,
-        "saves": 0,
-        "other": 0
-      },
-      "evidence_quality": null
-    },
-    {
-      "id": 391,
-      "code": 477424,
-      "name": "Gvardiol",
-      "full_name": "Joško Gvardiol",
-      "team": "MCI",
-      "team_id": 15,
-      "team_code": 43,
-      "pos": "DEF",
-      "net_transfers": -16222,
-      "cost_change_event": 0,
-      "price_pred": {
-        "available": true,
-        "dir": "down",
-        "percent": -30.6,
-        "due": false,
-        "momentum": -16222,
-        "projections": [
-          {
-            "offset": 0,
-            "percent": -33.8,
-            "likelihood": -2
-          },
-          {
-            "offset": 1,
-            "percent": -46.0,
-            "likelihood": -3
-          },
-          {
-            "offset": 2,
-            "percent": -58.2,
-            "likelihood": -3
-          }
-        ],
-        "locked_until": null,
-        "hourly_rate": -1076.0,
-        "calibrating": false,
-        "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
-      },
-      "price": 5.5,
-      "owned_by": 17.9,
-      "status": "a",
-      "news": "",
-      "set_pieces": "",
-      "form": 1.7,
-      "ict": 50.5,
-      "last_season": {
-        "season": "2025/26",
-        "is_prior_season": true,
-        "minutes": 1370,
-        "starts": 16,
-        "xg90": 0.15,
-        "xa90": 0.05
-      },
-      "dist": {
-        "mean": 3.24,
-        "floor": 1.0,
-        "ceiling": 8.0,
-        "boom": 4.3,
-        "std": 3.34
-      },
-      "defcon": {
-        "p_hit": 0.039,
-        "per90": 6.8,
-        "threshold": 10,
-        "near_hit": false
-      },
-      "xgi90": 0.23,
-      "defcon90": 6.77,
-      "next_gw_xp": 3.32,
-      "horizon_xp": 19.0,
-      "xp_window": 19.0,
-      "gw_xp": [
-        {
-          "gw": 13,
-          "xp": 3.32
-        },
-        {
-          "gw": 14,
-          "xp": 2.89
-        },
-        {
-          "gw": 15,
-          "xp": 2.27
-        },
-        {
-          "gw": 16,
-          "xp": 4.73
-        },
-        {
-          "gw": 17,
-          "xp": 2.89
         },
         {
           "gw": 18,
-          "xp": 2.89
-        }
-      ],
-      "p_start": 0.76,
-      "confidence": 0.83,
-      "xmins_badge": {
-        "label": "ROTATION",
-        "kind": "warn",
-        "hint": "~63'"
-      },
-      "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
-      "tags": [],
-      "fixtures": [
-        {
-          "gw": 13,
-          "opp": "LEE",
-          "home": true,
-          "difficulty": 2,
-          "att": 3,
-          "def": 2
-        },
-        {
-          "gw": 14,
-          "opp": "BRE",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 3
-        },
-        {
-          "gw": 15,
-          "opp": "CHE",
-          "home": true,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
-        {
-          "gw": 16,
           "opp": "HUL",
-          "home": true,
+          "home": false,
           "difficulty": 1,
           "att": 1,
           "def": 1
         },
         {
-          "gw": 17,
-          "opp": "NEW",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 3
+          "gw": 19,
+          "opp": "EVE",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
         }
       ],
-      "model_xp": 3.32,
-      "ep_next_xp": 1.7,
+      "model_xp": 1.53,
+      "ep_next_xp": 3.2,
       "breakdown": {
-        "appearance": 1.54,
-        "goals": 0.6,
-        "assists": 0.21,
-        "clean_sheet": 0.96,
-        "defcon": 0.08,
-        "bonus": 0.28,
+        "appearance": 1.16,
+        "goals": 0.3,
+        "assists": 0.09,
+        "clean_sheet": 0.29,
+        "defcon": 0.0,
+        "bonus": 0.16,
         "saves": 0,
-        "other": -0.34
+        "other": -0.47
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.414,
-        "largest_weak_component": "clean_sheet",
-        "largest_weak_status": "weak_or_failed"
+        "weak_evidence_share": 0.3725,
+        "largest_weak_component": "other",
+        "largest_weak_status": "insufficient_evidence"
       }
     },
     {
-      "id": 399,
-      "code": 466052,
-      "name": "Cherki",
-      "full_name": "Rayan Cherki",
-      "team": "MCI",
-      "team_id": 15,
-      "team_code": 43,
+      "id": 366,
+      "code": 494595,
+      "name": "Wirtz",
+      "full_name": "Florian Wirtz",
+      "team": "LIV",
+      "team_id": 14,
+      "team_code": 14,
       "pos": "MID",
-      "net_transfers": -351964,
-      "cost_change_event": -1,
+      "net_transfers": 1171,
+      "cost_change_event": 0,
       "price_pred": {
         "available": true,
-        "dir": "down",
-        "percent": -44.8,
+        "dir": "up",
+        "percent": 39.4,
         "due": false,
-        "momentum": -351964,
+        "momentum": 1171,
         "projections": [
           {
             "offset": 0,
-            "percent": -70.1,
-            "likelihood": -3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": -168.8,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": -267.4,
-            "likelihood": -5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": -21492.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 7.7,
-      "owned_by": 26.0,
+      "price": 7.9,
+      "owned_by": 32.1,
       "status": "a",
       "news": "",
-      "set_pieces": "FK #1, corners #1",
-      "form": 3.3,
-      "ict": 82.8,
+      "set_pieces": "FK #2",
+      "form": 8.8,
+      "ict": 124.6,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
-        "minutes": 1772,
-        "starts": 19,
-        "xg90": 0.22,
-        "xa90": 0.45
+        "minutes": 2374,
+        "starts": 27,
+        "xg90": 0.26,
+        "xa90": 0.2
       },
       "dist": {
-        "mean": 2.46,
-        "floor": 0.0,
-        "ceiling": 7.0,
+        "mean": 3.2,
+        "floor": 1.0,
+        "ceiling": 8.0,
         "boom": 4.8,
-        "std": 3.28
+        "std": 3.18
       },
       "defcon": {
-        "p_hit": 0.0,
-        "per90": 6.9,
+        "p_hit": 0.004,
+        "per90": 6.7,
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.59,
-      "defcon90": 6.86,
-      "next_gw_xp": 2.34,
-      "horizon_xp": 13.82,
-      "xp_window": 13.82,
+      "xgi90": 0.46,
+      "defcon90": 6.67,
+      "next_gw_xp": 3.18,
+      "horizon_xp": 21.84,
+      "xp_window": 21.84,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 2.34
-        },
-        {
-          "gw": 14,
-          "xp": 2.16
-        },
-        {
           "gw": 15,
-          "xp": 1.84
+          "xp": 3.18
         },
         {
           "gw": 16,
-          "xp": 3.16
+          "xp": 3.18
         },
         {
           "gw": 17,
-          "xp": 2.16
+          "xp": 4.16
         },
         {
           "gw": 18,
-          "xp": 2.16
+          "xp": 2.95
+        },
+        {
+          "gw": 19,
+          "xp": 4.2
+        },
+        {
+          "gw": 20,
+          "xp": 4.16
         }
       ],
-      "p_start": 0.36,
-      "confidence": 0.86,
+      "p_start": 0.64,
+      "confidence": 0.89,
       "xmins_badge": {
-        "label": "CAMEO?",
-        "kind": "bad",
-        "hint": "~36'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~56'"
       },
-      "rationale": "Rotation/bench midfielder with real underlying threat (0.59 xGI/90) and on FK #1, corners #1.",
+      "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.46 xGI/90), on FK #2, in form (8.8) and a soft fixture run.",
       "tags": [
-        {
-          "label": "rotation risk",
-          "kind": "warn"
-        },
-        {
-          "label": "high xGI",
-          "kind": "good"
-        },
         {
           "label": "set-pieces",
           "kind": "info"
+        },
+        {
+          "label": "in form",
+          "kind": "good"
+        },
+        {
+          "label": "template",
+          "kind": "info"
+        },
+        {
+          "label": "soft fixtures",
+          "kind": "good"
         }
       ],
       "fixtures": [
         {
-          "gw": 13,
+          "gw": 15,
           "opp": "LEE",
           "home": true,
           "difficulty": 2,
@@ -1924,52 +1725,52 @@
           "def": 2
         },
         {
-          "gw": 14,
-          "opp": "BRE",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 3
-        },
-        {
-          "gw": 15,
-          "opp": "CHE",
-          "home": true,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
-        {
           "gw": 16,
-          "opp": "HUL",
+          "opp": "TOT",
           "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
+        },
+        {
+          "gw": 17,
+          "opp": "HUL",
+          "home": false,
           "difficulty": 1,
           "att": 1,
           "def": 1
         },
         {
-          "gw": 17,
-          "opp": "NEW",
+          "gw": 18,
+          "opp": "AVL",
           "home": false,
           "difficulty": 4,
           "att": 4,
           "def": 3
+        },
+        {
+          "gw": 19,
+          "opp": "COV",
+          "home": true,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
         }
       ],
-      "model_xp": 2.34,
-      "ep_next_xp": 3.3,
+      "model_xp": 3.18,
+      "ep_next_xp": 8.8,
       "breakdown": {
-        "appearance": 0.98,
-        "goals": 0.57,
-        "assists": 0.5,
-        "clean_sheet": 0.11,
-        "defcon": 0,
-        "bonus": 0.28,
+        "appearance": 1.39,
+        "goals": 0.84,
+        "assists": 0.45,
+        "clean_sheet": 0.21,
+        "defcon": 0.01,
+        "bonus": 0.33,
         "saves": 0,
-        "other": -0.11
+        "other": -0.05
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.1961,
+        "weak_evidence_share": 0.1829,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
       }
@@ -1983,43 +1784,43 @@
       "team_id": 15,
       "team_code": 43,
       "pos": "FWD",
-      "net_transfers": 59593,
+      "net_transfers": 188,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 7.3,
+        "percent": 75.9,
         "due": false,
-        "momentum": 59593,
+        "momentum": 188,
         "projections": [
           {
             "offset": 0,
-            "percent": 28.1,
-            "likelihood": 2
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 108.9,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 189.8,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 4128.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
       "price": 15.7,
-      "owned_by": 76.0,
+      "owned_by": 76.6,
       "status": "a",
       "news": "",
       "set_pieces": "pens #1",
-      "form": 4.3,
-      "ict": 104.9,
+      "form": 4.2,
+      "ict": 112.4,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -2029,11 +1830,11 @@
         "xa90": 0.08
       },
       "dist": {
-        "mean": 5.91,
-        "floor": 3.0,
-        "ceiling": 11.0,
-        "boom": 19.9,
-        "std": 3.86
+        "mean": 3.29,
+        "floor": 1.0,
+        "ceiling": 7.0,
+        "boom": 6.1,
+        "std": 3.15
       },
       "defcon": {
         "p_hit": 0.0,
@@ -2041,50 +1842,46 @@
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.79,
+      "xgi90": 0.77,
       "defcon90": 3.17,
-      "next_gw_xp": 5.92,
-      "horizon_xp": 35.05,
-      "xp_window": 35.05,
+      "next_gw_xp": 3.31,
+      "horizon_xp": 25.09,
+      "xp_window": 25.09,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 5.92
-        },
-        {
-          "gw": 14,
-          "xp": 5.47
-        },
-        {
           "gw": 15,
-          "xp": 4.59
+          "xp": 3.31
         },
         {
           "gw": 16,
-          "xp": 8.12
+          "xp": 5.76
         },
         {
           "gw": 17,
-          "xp": 5.47
+          "xp": 3.93
         },
         {
           "gw": 18,
-          "xp": 5.47
+          "xp": 3.93
+        },
+        {
+          "gw": 19,
+          "xp": 4.24
+        },
+        {
+          "gw": 20,
+          "xp": 3.93
         }
       ],
-      "p_start": 0.98,
+      "p_start": 0.65,
       "confidence": 0.91,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~81'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~57'"
       },
-      "rationale": "Nailed forward with real underlying threat (0.79 xGI/90) and on pens #1.",
+      "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.77 xGI/90) and on pens #1.",
       "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
         {
           "label": "high xGI",
           "kind": "good"
@@ -2100,22 +1897,6 @@
       ],
       "fixtures": [
         {
-          "gw": 13,
-          "opp": "LEE",
-          "home": true,
-          "difficulty": 2,
-          "att": 3,
-          "def": 2
-        },
-        {
-          "gw": 14,
-          "opp": "BRE",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 3
-        },
-        {
           "gw": 15,
           "opp": "CHE",
           "home": true,
@@ -2138,22 +1919,38 @@
           "difficulty": 4,
           "att": 4,
           "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "EVE",
+          "home": false,
+          "difficulty": 4,
+          "att": 4,
+          "def": 3
+        },
+        {
+          "gw": 19,
+          "opp": "TOT",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
         }
       ],
-      "model_xp": 5.92,
-      "ep_next_xp": 4.3,
+      "model_xp": 3.31,
+      "ep_next_xp": 4.2,
       "breakdown": {
-        "appearance": 1.89,
-        "goals": 2.96,
-        "assists": 0.24,
+        "appearance": 1.42,
+        "goals": 1.27,
+        "assists": 0.1,
         "clean_sheet": 0,
         "defcon": 0,
-        "bonus": 0.82,
+        "bonus": 0.53,
         "saves": 0,
         "other": 0
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.1387,
+        "weak_evidence_share": 0.1596,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
       }
@@ -2167,43 +1964,43 @@
       "team_id": 17,
       "team_code": 4,
       "pos": "MID",
-      "net_transfers": 358941,
-      "cost_change_event": 1,
+      "net_transfers": 1052,
+      "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 44.8,
+        "percent": 72.5,
         "due": false,
-        "momentum": 358941,
+        "momentum": 1052,
         "projections": [
           {
             "offset": 0,
-            "percent": 90.3,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 267.3,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 444.3,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 24502.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 6.1,
-      "owned_by": 9.0,
+      "price": 6.3,
+      "owned_by": 21.1,
       "status": "a",
       "news": "",
       "set_pieces": "pens #1",
-      "form": 5.0,
-      "ict": 74.9,
+      "form": 6.6,
+      "ict": 90.8,
       "last_season": {
         "season": "2025/26",
         "is_prior_season": true,
@@ -2213,62 +2010,58 @@
         "xa90": 0.12
       },
       "dist": {
-        "mean": 4.05,
-        "floor": 2.0,
-        "ceiling": 8.0,
-        "boom": 5.8,
-        "std": 3.17
+        "mean": 4.01,
+        "floor": 1.0,
+        "ceiling": 9.0,
+        "boom": 9.7,
+        "std": 4.27
       },
       "defcon": {
-        "p_hit": 0.003,
+        "p_hit": 0.0,
         "per90": 4.6,
         "threshold": 12,
         "near_hit": false
       },
-      "xgi90": 0.38,
+      "xgi90": 0.45,
       "defcon90": 4.61,
-      "next_gw_xp": 4.01,
-      "horizon_xp": 25.28,
-      "xp_window": 25.28,
+      "next_gw_xp": 4.1,
+      "horizon_xp": 18.38,
+      "xp_window": 18.38,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 4.01
-        },
-        {
-          "gw": 14,
-          "xp": 4.01
-        },
-        {
           "gw": 15,
-          "xp": 5.35
+          "xp": 4.1
         },
         {
           "gw": 16,
-          "xp": 3.7
+          "xp": 2.84
         },
         {
           "gw": 17,
-          "xp": 2.79
+          "xp": 2.15
         },
         {
           "gw": 18,
-          "xp": 5.42
+          "xp": 4.15
+        },
+        {
+          "gw": 19,
+          "xp": 2.29
+        },
+        {
+          "gw": 20,
+          "xp": 2.84
         }
       ],
-      "p_start": 0.95,
+      "p_start": 0.62,
       "confidence": 0.87,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~78'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~54'"
       },
-      "rationale": "Nailed midfielder with on pens #1 and in form (5.0).",
+      "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.45 xGI/90), on pens #1 and in form (6.6).",
       "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
         {
           "label": "set-pieces",
           "kind": "info"
@@ -2279,22 +2072,6 @@
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "MUN",
-          "home": true,
-          "difficulty": 3,
-          "att": 3,
-          "def": 3
-        },
-        {
-          "gw": 14,
-          "opp": "SUN",
-          "home": true,
-          "difficulty": 3,
-          "att": 3,
-          "def": 3
-        },
         {
           "gw": 15,
           "opp": "IPS",
@@ -2318,22 +2095,218 @@
           "difficulty": 5,
           "att": 5,
           "def": 5
+        },
+        {
+          "gw": 18,
+          "opp": "NFO",
+          "home": true,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 19,
+          "opp": "CHE",
+          "home": false,
+          "difficulty": 5,
+          "att": 5,
+          "def": 5
         }
       ],
-      "model_xp": 4.01,
-      "ep_next_xp": 5.0,
+      "model_xp": 4.1,
+      "ep_next_xp": 6.6,
       "breakdown": {
-        "appearance": 1.84,
-        "goals": 1.44,
-        "assists": 0.32,
-        "clean_sheet": 0.2,
-        "defcon": 0.01,
-        "bonus": 0.28,
+        "appearance": 1.36,
+        "goals": 1.89,
+        "assists": 0.36,
+        "clean_sheet": 0.23,
+        "defcon": 0,
+        "bonus": 0.3,
         "saves": 0,
-        "other": -0.07
+        "other": -0.05
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.1346,
+        "weak_evidence_share": 0.1384,
+        "largest_weak_component": "bonus",
+        "largest_weak_status": "insufficient_evidence"
+      }
+    },
+    {
+      "id": 480,
+      "code": 222531,
+      "name": "Gibbs-White",
+      "full_name": "Morgan Gibbs-White",
+      "team": "NFO",
+      "team_id": 18,
+      "team_code": 17,
+      "pos": "MID",
+      "net_transfers": 395,
+      "cost_change_event": 0,
+      "price_pred": {
+        "available": true,
+        "dir": "up",
+        "percent": 42.0,
+        "due": false,
+        "momentum": 395,
+        "projections": [
+          {
+            "offset": 0,
+            "percent": 0.0,
+            "likelihood": 0
+          },
+          {
+            "offset": 1,
+            "percent": 0.0,
+            "likelihood": 0
+          },
+          {
+            "offset": 2,
+            "percent": 0.0,
+            "likelihood": 0
+          }
+        ],
+        "locked_until": null,
+        "hourly_rate": 0.0,
+        "calibrating": true,
+        "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
+      },
+      "price": 7.9,
+      "owned_by": 13.5,
+      "status": "a",
+      "news": "",
+      "set_pieces": "pens #1, FK #1",
+      "form": 5.6,
+      "ict": 99.8,
+      "last_season": {
+        "season": "2025/26",
+        "is_prior_season": true,
+        "minutes": 3101,
+        "starts": 35,
+        "xg90": 0.31,
+        "xa90": 0.08
+      },
+      "dist": {
+        "mean": 4.61,
+        "floor": 1.0,
+        "ceiling": 11.0,
+        "boom": 12.9,
+        "std": 4.54
+      },
+      "defcon": {
+        "p_hit": 0.001,
+        "per90": 5.2,
+        "threshold": 12,
+        "near_hit": false
+      },
+      "xgi90": 0.6,
+      "defcon90": 5.17,
+      "next_gw_xp": 4.6,
+      "horizon_xp": 22.47,
+      "xp_window": 22.47,
+      "gw_xp": [
+        {
+          "gw": 15,
+          "xp": 4.6
+        },
+        {
+          "gw": 16,
+          "xp": 3.44
+        },
+        {
+          "gw": 17,
+          "xp": 3.18
+        },
+        {
+          "gw": 18,
+          "xp": 3.18
+        },
+        {
+          "gw": 19,
+          "xp": 3.44
+        },
+        {
+          "gw": 20,
+          "xp": 4.64
+        }
+      ],
+      "p_start": 0.62,
+      "confidence": 0.91,
+      "xmins_badge": {
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~55'"
+      },
+      "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
+      "tags": [
+        {
+          "label": "high xGI",
+          "kind": "good"
+        },
+        {
+          "label": "set-pieces",
+          "kind": "info"
+        },
+        {
+          "label": "in form",
+          "kind": "good"
+        }
+      ],
+      "fixtures": [
+        {
+          "gw": 15,
+          "opp": "SUN",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 16,
+          "opp": "EVE",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
+        },
+        {
+          "gw": 17,
+          "opp": "MUN",
+          "home": false,
+          "difficulty": 4,
+          "att": 4,
+          "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "NEW",
+          "home": false,
+          "difficulty": 4,
+          "att": 4,
+          "def": 3
+        },
+        {
+          "gw": 19,
+          "opp": "FUL",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
+        }
+      ],
+      "model_xp": 4.6,
+      "ep_next_xp": 5.6,
+      "breakdown": {
+        "appearance": 1.38,
+        "goals": 1.94,
+        "assists": 0.62,
+        "clean_sheet": 0.28,
+        "defcon": 0.0,
+        "bonus": 0.38,
+        "saves": 0,
+        "other": 0
+      },
+      "evidence_quality": {
+        "weak_evidence_share": 0.1435,
         "largest_weak_component": "bonus",
         "largest_weak_status": "insufficient_evidence"
       }
@@ -2347,127 +2320,103 @@
       "team_id": 3,
       "team_code": 91,
       "pos": "DEF",
-      "net_transfers": 12199,
+      "net_transfers": 72,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 85.0,
+        "percent": 30.5,
         "due": false,
-        "momentum": 12199,
+        "momentum": 72,
         "projections": [
           {
             "offset": 0,
-            "percent": 88.9,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 104.1,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 119.3,
-            "likelihood": 5
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 775.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
-      "price": 5.1,
-      "owned_by": 4.4,
+      "price": 5.2,
+      "owned_by": 7.2,
       "status": "a",
       "news": "",
       "set_pieces": "",
-      "form": 5.0,
-      "ict": 48.4,
+      "form": 4.8,
+      "ict": 52.5,
       "last_season": null,
       "dist": {
-        "mean": 3.28,
-        "floor": 1.0,
-        "ceiling": 7.0,
-        "boom": 2.4,
-        "std": 2.62
+        "mean": 1.85,
+        "floor": 0.0,
+        "ceiling": 5.0,
+        "boom": 0.9,
+        "std": 2.37
       },
       "defcon": {
-        "p_hit": 0.438,
-        "per90": 10.3,
+        "p_hit": 0.172,
+        "per90": 10.8,
         "threshold": 10,
         "near_hit": false
       },
-      "xgi90": 0.17,
-      "defcon90": 10.35,
-      "next_gw_xp": 3.34,
-      "horizon_xp": 28.42,
-      "xp_window": 28.42,
+      "xgi90": 0.16,
+      "defcon90": 10.82,
+      "next_gw_xp": 1.82,
+      "horizon_xp": 16.99,
+      "xp_window": 16.99,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 3.34
-        },
-        {
-          "gw": 14,
-          "xp": 6.16
-        },
-        {
           "gw": 15,
-          "xp": 2.86
+          "xp": 1.82
         },
         {
           "gw": 16,
-          "xp": 6.16
+          "xp": 4.01
         },
         {
           "gw": 17,
-          "xp": 4.05
+          "xp": 2.61
         },
         {
           "gw": 18,
-          "xp": 5.84
+          "xp": 3.8
+        },
+        {
+          "gw": 19,
+          "xp": 2.95
+        },
+        {
+          "gw": 20,
+          "xp": 1.82
         }
       ],
-      "p_start": 0.98,
-      "confidence": 0.8,
+      "p_start": 0.66,
+      "confidence": 0.81,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~80'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~56'"
       },
-      "rationale": "Nailed defender with elite defensive volume (10.3/90 → +2 most weeks) and in form (5.0).",
+      "rationale": "Likely-starting defender (rotation risk) with elite defensive volume (10.8/90 → +2 most weeks).",
       "tags": [
         {
-          "label": "nailed",
-          "kind": "good"
-        },
-        {
           "label": "elite DEFCON",
-          "kind": "good"
-        },
-        {
-          "label": "in form",
           "kind": "good"
         }
       ],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "BHA",
-          "home": true,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
-        {
-          "gw": 14,
-          "opp": "HUL",
-          "home": true,
-          "difficulty": 1,
-          "att": 1,
-          "def": 1
-        },
         {
           "gw": 15,
           "opp": "ARS",
@@ -2491,23 +2440,39 @@
           "difficulty": 4,
           "att": 4,
           "def": 3
+        },
+        {
+          "gw": 18,
+          "opp": "CRY",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
+        },
+        {
+          "gw": 19,
+          "opp": "AVL",
+          "home": true,
+          "difficulty": 2,
+          "att": 3,
+          "def": 2
         }
       ],
-      "model_xp": 3.34,
-      "ep_next_xp": 5.0,
+      "model_xp": 1.82,
+      "ep_next_xp": 4.8,
       "breakdown": {
-        "appearance": 1.91,
-        "goals": 0.37,
-        "assists": 0.07,
-        "clean_sheet": 0.65,
-        "defcon": 0.88,
-        "bonus": 0.27,
+        "appearance": 1.38,
+        "goals": 0.21,
+        "assists": 0.04,
+        "clean_sheet": 0.29,
+        "defcon": 0.34,
+        "bonus": 0.16,
         "saves": 0,
-        "other": -0.8
+        "other": -0.61
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.5253,
-        "largest_weak_component": "defcon",
+        "weak_evidence_share": 0.462,
+        "largest_weak_component": "other",
         "largest_weak_status": "insufficient_evidence"
       }
     },
@@ -2520,122 +2485,93 @@
       "team_id": 11,
       "team_code": 88,
       "pos": "GKP",
-      "net_transfers": 9765,
+      "net_transfers": -15,
       "cost_change_event": 0,
       "price_pred": {
         "available": true,
         "dir": "up",
-        "percent": 53.3,
+        "percent": 36.8,
         "due": false,
-        "momentum": 9765,
+        "momentum": -15,
         "projections": [
           {
             "offset": 0,
-            "percent": 55.7,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 1,
-            "percent": 65.1,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           },
           {
             "offset": 2,
-            "percent": 74.5,
-            "likelihood": 3
+            "percent": 0.0,
+            "likelihood": 0
           }
         ],
         "locked_until": null,
-        "hourly_rate": 481.0,
-        "calibrating": false,
+        "hourly_rate": 0.0,
+        "calibrating": true,
         "basis": "published by FPL: `price_change_percent` is a signed percentage of the way to the next change, and each projection carries FPL's own likelihood grade (-5 to +5). Gaffer does not estimate this."
       },
       "price": 4.7,
-      "owned_by": 14.3,
+      "owned_by": 14.0,
       "status": "a",
       "news": "",
       "set_pieces": "",
-      "form": 5.7,
-      "ict": 40.4,
+      "form": 4.0,
+      "ict": 43.4,
       "last_season": null,
       "dist": {
-        "mean": 5.19,
-        "floor": 3.0,
-        "ceiling": 8.0,
-        "boom": 2.1,
-        "std": 2.58
+        "mean": 2.68,
+        "floor": 1.0,
+        "ceiling": 7.0,
+        "boom": 0.8,
+        "std": 2.54
       },
       "defcon": null,
       "xgi90": 0.0,
       "defcon90": 0.0,
-      "next_gw_xp": 5.25,
-      "horizon_xp": 22.34,
-      "xp_window": 22.34,
+      "next_gw_xp": 2.63,
+      "horizon_xp": 14.54,
+      "xp_window": 14.54,
       "gw_xp": [
         {
-          "gw": 13,
-          "xp": 5.25
-        },
-        {
-          "gw": 14,
-          "xp": 3.55
-        },
-        {
           "gw": 15,
-          "xp": 3.98
+          "xp": 2.63
         },
         {
           "gw": 16,
-          "xp": 2.57
+          "xp": 1.71
         },
         {
           "gw": 17,
-          "xp": 3.0
+          "xp": 1.99
         },
         {
           "gw": 18,
-          "xp": 3.98
+          "xp": 2.63
+        },
+        {
+          "gw": 19,
+          "xp": 3.23
+        },
+        {
+          "gw": 20,
+          "xp": 2.35
         }
       ],
-      "p_start": 0.98,
-      "confidence": 0.8,
+      "p_start": 0.66,
+      "confidence": 0.81,
       "xmins_badge": {
-        "label": "NAILED",
-        "kind": "good",
-        "hint": "~80'"
+        "label": "ROTATION",
+        "kind": "warn",
+        "hint": "~54'"
       },
-      "rationale": "Nailed keeper with strong clean-sheet odds and in form (5.7).",
-      "tags": [
-        {
-          "label": "nailed",
-          "kind": "good"
-        },
-        {
-          "label": "clean-sheet source",
-          "kind": "good"
-        },
-        {
-          "label": "in form",
-          "kind": "good"
-        }
-      ],
+      "rationale": "Likely-starting keeper (rotation risk) with projected 2.6 pts next GW.",
+      "tags": [],
       "fixtures": [
-        {
-          "gw": 13,
-          "opp": "NFO",
-          "home": true,
-          "difficulty": 1,
-          "att": 1,
-          "def": 1
-        },
-        {
-          "gw": 14,
-          "opp": "BOU",
-          "home": false,
-          "difficulty": 4,
-          "att": 4,
-          "def": 4
-        },
         {
           "gw": 15,
           "opp": "TOT",
@@ -2659,22 +2595,38 @@
           "difficulty": 4,
           "att": 4,
           "def": 5
+        },
+        {
+          "gw": 18,
+          "opp": "LEE",
+          "home": true,
+          "difficulty": 3,
+          "att": 3,
+          "def": 3
+        },
+        {
+          "gw": 19,
+          "opp": "SUN",
+          "home": false,
+          "difficulty": 1,
+          "att": 1,
+          "def": 1
         }
       ],
-      "model_xp": 5.25,
-      "ep_next_xp": 5.7,
+      "model_xp": 2.63,
+      "ep_next_xp": 4.0,
       "breakdown": {
-        "appearance": 1.95,
-        "goals": 0.07,
-        "assists": 0.02,
-        "clean_sheet": 2.03,
+        "appearance": 1.32,
+        "goals": 0.03,
+        "assists": 0.01,
+        "clean_sheet": 0.74,
         "defcon": 0,
-        "bonus": 0.37,
-        "saves": 0.91,
-        "other": -0.08
+        "bonus": 0.21,
+        "saves": 0.49,
+        "other": -0.16
       },
       "evidence_quality": {
-        "weak_evidence_share": 0.6243,
+        "weak_evidence_share": 0.5405,
         "largest_weak_component": "clean_sheet",
         "largest_weak_status": "weak_or_failed"
       }
