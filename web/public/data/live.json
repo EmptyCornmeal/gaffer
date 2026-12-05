@@ -1,7 +1,7 @@
 {
   "live_version": "live-1.0",
   "gameweek": 14,
-  "as_of": "2026-12-05T16:57:01+00:00",
+  "as_of": "2026-12-05T18:37:34+00:00",
   "fixtures": [
     {
       "id": 131,
@@ -11,7 +11,7 @@
       "state": "awaiting_bonus",
       "minutes": 90,
       "kickoff": "2026-12-05T15:00:00+00:00",
-      "bonus_final": false
+      "bonus_final": true
     },
     {
       "id": 132,
@@ -21,7 +21,7 @@
       "state": "awaiting_bonus",
       "minutes": 90,
       "kickoff": "2026-12-05T15:00:00+00:00",
-      "bonus_final": false
+      "bonus_final": true
     },
     {
       "id": 133,
@@ -61,15 +61,15 @@
       "state": "awaiting_bonus",
       "minutes": 90,
       "kickoff": "2026-12-05T15:00:00+00:00",
-      "bonus_final": false
+      "bonus_final": true
     },
     {
       "id": 137,
       "event": 14,
       "team_h": 16,
       "team_a": 7,
-      "state": "live",
-      "minutes": 15,
+      "state": "awaiting_bonus",
+      "minutes": 90,
       "kickoff": "2026-12-05T16:35:00+00:00",
       "bonus_final": false
     },
@@ -88,8 +88,8 @@
       "event": 14,
       "team_h": 18,
       "team_a": 5,
-      "state": "scheduled",
-      "minutes": 0,
+      "state": "half_time",
+      "minutes": 45,
       "kickoff": "2026-12-05T17:30:00+00:00",
       "bonus_final": false
     },
@@ -107,9 +107,9 @@
   "fixture_summary": {
     "total": 10,
     "by_state": {
-      "awaiting_bonus": 4,
-      "live": 1,
-      "scheduled": 5
+      "awaiting_bonus": 5,
+      "half_time": 1,
+      "scheduled": 4
     },
     "all_finished": false,
     "bonus_final": false
@@ -119,17 +119,17 @@
   "active_chip": null,
   "squad": {
     "entry_id": 1066421,
-    "confirmed": 9,
+    "confirmed": 13,
     "provisional_bonus": 0,
     "predicted_remaining": 0.0,
-    "current": 9,
-    "projected": 9.0,
-    "bench_points": 11,
-    "players_played": 6,
-    "players_yet_to_play": 9,
+    "current": 13,
+    "projected": 13.0,
+    "bench_points": 15,
+    "players_played": 8,
+    "players_yet_to_play": 7,
     "hits": 0,
     "season_total_before": 836,
-    "season_total_projected": 845.0,
+    "season_total_projected": 849.0,
     "autosubs": {
       "xi": [
         1,
@@ -324,16 +324,16 @@
     },
     {
       "id": 480,
-      "minutes": 0,
-      "confirmed": 0,
+      "minutes": 49,
+      "confirmed": 4,
       "provisional": 0,
       "predicted": 0.0,
-      "total": 0.0,
-      "played": false,
+      "total": 4.0,
+      "played": true,
       "finished": false,
-      "yet_to_play": true,
+      "yet_to_play": false,
       "fixture_states": [
-        "scheduled"
+        "half_time"
       ],
       "name": "Gibbs-White",
       "pos": "MID",
@@ -396,16 +396,16 @@
     },
     {
       "id": 124,
-      "minutes": 0,
-      "confirmed": 0,
+      "minutes": 49,
+      "confirmed": 4,
       "provisional": 0,
       "predicted": 0.0,
-      "total": 0.0,
-      "played": false,
+      "total": 4.0,
+      "played": true,
       "finished": false,
-      "yet_to_play": true,
+      "yet_to_play": false,
       "fixture_states": [
-        "scheduled"
+        "half_time"
       ],
       "name": "Groß",
       "pos": "MID",
@@ -436,59 +436,59 @@
       "entry_id": 1066421,
       "name": "You",
       "you": true,
-      "current": 845,
-      "projected": 845.0,
-      "gw_points": 9,
-      "yet_to_play": 9,
+      "current": 849,
+      "projected": 849.0,
+      "gw_points": 13,
+      "yet_to_play": 7,
       "provisional_position": 1
     },
     {
       "entry_id": 408467,
       "name": "Nat Uttley",
       "you": false,
-      "current": 826,
-      "projected": 826.0,
-      "gw_points": 22,
-      "yet_to_play": 8,
+      "current": 830,
+      "projected": 830.0,
+      "gw_points": 26,
+      "yet_to_play": 5,
       "provisional_position": 2
     },
     {
       "entry_id": 1094262,
       "name": "Kevin Colling",
       "you": false,
-      "current": 781,
-      "projected": 781.0,
-      "gw_points": 9,
-      "yet_to_play": 7,
+      "current": 782,
+      "projected": 782.0,
+      "gw_points": 10,
+      "yet_to_play": 6,
       "provisional_position": 3
     },
     {
       "entry_id": 1711764,
       "name": "Hakan Duzel",
       "you": false,
-      "current": 764,
-      "projected": 764.0,
-      "gw_points": 7,
-      "yet_to_play": 9,
+      "current": 768,
+      "projected": 768.0,
+      "gw_points": 11,
+      "yet_to_play": 6,
       "provisional_position": 4
     },
     {
       "entry_id": 8346723,
       "name": "Nat Stubbs",
       "you": false,
-      "current": 734,
-      "projected": 734.0,
-      "gw_points": 20,
-      "yet_to_play": 9,
+      "current": 741,
+      "projected": 741.0,
+      "gw_points": 27,
+      "yet_to_play": 7,
       "provisional_position": 5
     },
     {
       "entry_id": 7419334,
       "name": "Dylan Llyr Morgan",
       "you": false,
-      "current": 658,
-      "projected": 658.0,
-      "gw_points": 32,
+      "current": 665,
+      "projected": 665.0,
+      "gw_points": 39,
       "yet_to_play": 9,
       "provisional_position": 6
     },
@@ -496,9 +496,9 @@
       "entry_id": 3557534,
       "name": "Jarek Ettl",
       "you": false,
-      "current": 614,
-      "projected": 614.0,
-      "gw_points": 34,
+      "current": 623,
+      "projected": 623.0,
+      "gw_points": 43,
       "yet_to_play": 4,
       "provisional_position": 7
     }
@@ -508,9 +508,9 @@
       "entry_id": 408467,
       "name": "Nat Uttley",
       "provisional_position": 2,
-      "gw_points": 22,
+      "gw_points": 26,
       "hits": 0,
-      "yet_to_play": 8,
+      "yet_to_play": 5,
       "autosubs": {
         "xi": [
           1,
@@ -604,13 +604,13 @@
           "element": 124,
           "name": "Groß",
           "pos": "MID",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 4,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 0,
-          "yet_to_play": true
+          "product": 4,
+          "yet_to_play": false
         },
         {
           "element": 40,
@@ -676,25 +676,25 @@
           "element": 109,
           "name": "Verbruggen",
           "pos": "GKP",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
           "product": 0,
-          "yet_to_play": true
+          "yet_to_play": false
         },
         {
           "element": 115,
           "name": "De Cuyper",
           "pos": "DEF",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
           "product": 0,
-          "yet_to_play": true
+          "yet_to_play": false
         },
         {
           "element": 31,
@@ -740,9 +740,9 @@
       "entry_id": 1094262,
       "name": "Kevin Colling",
       "provisional_position": 3,
-      "gw_points": 9,
+      "gw_points": 10,
       "hits": 0,
-      "yet_to_play": 7,
+      "yet_to_play": 6,
       "autosubs": {
         "xi": [
           57,
@@ -800,13 +800,13 @@
           "element": 504,
           "name": "Vuskovic",
           "pos": "DEF",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 0,
-          "yet_to_play": true
+          "product": 1,
+          "yet_to_play": false
         },
         {
           "element": 362,
@@ -974,9 +974,9 @@
       "entry_id": 1711764,
       "name": "Hakan Duzel",
       "provisional_position": 4,
-      "gw_points": 7,
+      "gw_points": 11,
       "hits": 0,
-      "yet_to_play": 9,
+      "yet_to_play": 6,
       "autosubs": {
         "xi": [
           1,
@@ -1058,13 +1058,13 @@
           "element": 124,
           "name": "Groß",
           "pos": "MID",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 4,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 0,
-          "yet_to_play": true
+          "product": 4,
+          "yet_to_play": false
         },
         {
           "element": 68,
@@ -1142,32 +1142,32 @@
           "element": 109,
           "name": "Verbruggen",
           "pos": "GKP",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
           "product": 0,
-          "yet_to_play": true
+          "yet_to_play": false
         },
         {
           "element": 504,
           "name": "Vuskovic",
           "pos": "DEF",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
           "product": 0,
-          "yet_to_play": true
+          "yet_to_play": false
         },
         {
           "element": 183,
           "name": "Rudoni",
           "pos": "MID",
-          "minutes": 17,
-          "confirmed": 1,
+          "minutes": 90,
+          "confirmed": 8,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
@@ -1204,9 +1204,9 @@
       "entry_id": 8346723,
       "name": "Nat Stubbs",
       "provisional_position": 5,
-      "gw_points": 20,
+      "gw_points": 27,
       "hits": 0,
-      "yet_to_play": 9,
+      "yet_to_play": 7,
       "autosubs": {
         "xi": [
           1,
@@ -1268,13 +1268,13 @@
           "element": 115,
           "name": "De Cuyper",
           "pos": "DEF",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 0,
-          "yet_to_play": true
+          "product": 1,
+          "yet_to_play": false
         },
         {
           "element": 4,
@@ -1304,13 +1304,13 @@
           "element": 124,
           "name": "Groß",
           "pos": "MID",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 49,
+          "confirmed": 4,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 0,
-          "yet_to_play": true
+          "product": 4,
+          "yet_to_play": false
         },
         {
           "element": 40,
@@ -1329,11 +1329,11 @@
           "name": "O'Shea",
           "pos": "DEF",
           "minutes": 90,
-          "confirmed": 1,
+          "confirmed": 3,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 1,
+          "product": 3,
           "yet_to_play": false
         },
         {
@@ -1445,7 +1445,7 @@
       "entry_id": 7419334,
       "name": "Dylan Llyr Morgan",
       "provisional_position": 6,
-      "gw_points": 32,
+      "gw_points": 39,
       "hits": 0,
       "yet_to_play": 9,
       "autosubs": {
@@ -1565,12 +1565,12 @@
           "element": 426,
           "name": "B.Fernandes",
           "pos": "MID",
-          "minutes": 17,
-          "confirmed": 7,
-          "provisional": 2,
+          "minutes": 90,
+          "confirmed": 16,
+          "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 9,
+          "product": 16,
           "yet_to_play": false
         },
         {
@@ -1637,8 +1637,8 @@
           "element": 175,
           "name": "van Ewijk",
           "pos": "DEF",
-          "minutes": 17,
-          "confirmed": 0,
+          "minutes": 62,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
@@ -1684,7 +1684,7 @@
       "entry_id": 3557534,
       "name": "Jarek Ettl",
       "provisional_position": 7,
-      "gw_points": 34,
+      "gw_points": 43,
       "hits": 0,
       "yet_to_play": 4,
       "autosubs": {
@@ -1737,11 +1737,11 @@
           "name": "O'Shea",
           "pos": "DEF",
           "minutes": 90,
-          "confirmed": 1,
+          "confirmed": 3,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 1,
+          "product": 3,
           "yet_to_play": false
         },
         {
@@ -1772,12 +1772,12 @@
           "element": 426,
           "name": "B.Fernandes",
           "pos": "MID",
-          "minutes": 17,
-          "confirmed": 7,
-          "provisional": 2,
+          "minutes": 90,
+          "confirmed": 16,
+          "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 9,
+          "product": 16,
           "yet_to_play": false
         },
         {
@@ -1928,10 +1928,10 @@
   ],
   "me": {
     "entry_id": 1066421,
-    "current": 845,
-    "projected": 845.0,
-    "gw_points": 9,
-    "yet_to_play": 9,
+    "current": 849,
+    "projected": 849.0,
+    "gw_points": 13,
+    "yet_to_play": 7,
     "provisional_position": 1,
     "substitutions": {
       "xi": [
@@ -1971,13 +1971,13 @@
     "note": "a differential your closest rival owns"
   },
   "separation": {
-    "confirmed": 9,
+    "confirmed": 13,
     "provisional_bonus": 0,
     "predicted_remaining": 0.0,
     "note": "Provisional bonus is computed from live BPS and changes until each match is finalised. It is not confirmed."
   },
   "baseline_source": "entry_history",
   "incomplete": null,
-  "generated_at": "2026-12-05T16:57:01+00:00",
+  "generated_at": "2026-12-05T18:37:34+00:00",
   "season": "2026-27"
 }

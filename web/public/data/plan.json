@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T16:57:01+00:00",
+  "generated_at": "2026-12-05T18:37:34+00:00",
   "status": "Optimal",
   "mode": "transfer",
   "horizon": 6,
-  "total_expected": 230.63,
+  "total_expected": 248.12,
   "steps": [
     {
       "gw": 15,
-      "xi_expected": 53.82,
+      "xi_expected": 59.77,
       "free_transfers": 2,
       "hits": 2,
       "captain": {
@@ -18,11 +18,11 @@
         "price": 11.6,
         "code": 141746,
         "team_code": 1,
-        "next_gw_xp": 7.02,
+        "next_gw_xp": 7.15,
         "confidence": 0.91,
-        "horizon_xp": 31.37,
-        "owned_by": 19.5,
-        "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+        "horizon_xp": 32.07,
+        "owned_by": 19.6,
+        "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
         "tags": [
           {
             "label": "nailed",
@@ -35,6 +35,10 @@
           {
             "label": "set-pieces",
             "kind": "info"
+          },
+          {
+            "label": "in form",
+            "kind": "good"
           }
         ],
         "xmins_badge": {
@@ -93,12 +97,16 @@
         "price": 7.9,
         "code": 222531,
         "team_code": 17,
-        "next_gw_xp": 4.6,
+        "next_gw_xp": 6.78,
         "confidence": 0.91,
-        "horizon_xp": 22.47,
-        "owned_by": 13.4,
-        "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
+        "horizon_xp": 33.02,
+        "owned_by": 13.5,
+        "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
         "tags": [
+          {
+            "label": "nailed",
+            "kind": "good"
+          },
           {
             "label": "high xGI",
             "kind": "good"
@@ -113,9 +121,9 @@
           }
         ],
         "xmins_badge": {
-          "label": "ROTATION",
-          "kind": "warn",
-          "hint": "~55'"
+          "label": "NAILED",
+          "kind": "good",
+          "hint": "~81'"
         },
         "fixtures": [
           {
@@ -162,93 +170,30 @@
       },
       "transfers_in": [
         {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
-          "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
-          "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~73'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 16,
-              "opp": "AVL",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            },
-            {
-              "gw": 17,
-              "opp": "COV",
-              "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "IPS",
-              "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
-              "gw": 19,
-              "opp": "NEW",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            }
-          ]
-        },
-        {
-          "id": 362,
-          "name": "Jacquet",
-          "team": "LIV",
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
           "pos": "DEF",
-          "price": 5.2,
-          "code": 606702,
-          "team_code": 14,
-          "next_gw_xp": 4.0,
-          "confidence": 0.82,
-          "horizon_xp": 27.26,
-          "owned_by": 7.3,
-          "rationale": "Nailed defender with strong clean-sheet odds and a soft fixture run.",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "clean-sheet source",
-              "kind": "good"
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
             },
             {
               "label": "soft fixtures",
@@ -263,7 +208,7 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LEE",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -271,15 +216,15 @@
             },
             {
               "gw": 16,
-              "opp": "TOT",
+              "opp": "IPS",
               "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "HUL",
+              "opp": "FUL",
               "home": false,
               "difficulty": 1,
               "att": 1,
@@ -287,7 +232,7 @@
             },
             {
               "gw": 18,
-              "opp": "AVL",
+              "opp": "TOT",
               "home": false,
               "difficulty": 4,
               "att": 4,
@@ -295,11 +240,90 @@
             },
             {
               "gw": 19,
-              "opp": "COV",
+              "opp": "MUN",
               "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
+          "pos": "DEF",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "clean-sheet source",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
               "difficulty": 1,
               "att": 1,
               "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -311,11 +335,11 @@
           "price": 11.6,
           "code": 141746,
           "team_code": 1,
-          "next_gw_xp": 7.02,
+          "next_gw_xp": 7.15,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
           "tags": [
             {
               "label": "nailed",
@@ -328,6 +352,10 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -460,29 +488,92 @@
       ],
       "transfers_out": [
         {
-          "id": 124,
-          "name": "Groß",
-          "team": "BHA",
+          "id": 4,
+          "name": "Gabriel",
+          "team": "ARS",
+          "pos": "DEF",
+          "price": 8.2,
+          "code": 226597,
+          "team_code": 3,
+          "next_gw_xp": 2.44,
+          "confidence": 0.9,
+          "horizon_xp": 20.6,
+          "owned_by": 28.0,
+          "rationale": "Likely-starting defender (rotation risk) with a soft fixture run.",
+          "tags": [
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "ROTATION",
+            "kind": "warn",
+            "hint": "~55'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "BOU",
+              "home": true,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 16,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "CRY",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 19,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            }
+          ]
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "team": "NEW",
           "pos": "MID",
-          "price": 6.4,
-          "code": 60307,
-          "team_code": 36,
-          "next_gw_xp": 2.88,
-          "confidence": 0.85,
-          "horizon_xp": 18.35,
-          "owned_by": 48.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.53 xGI/90), on pens #1, FK #1, corners #1 and a soft fixture run.",
+          "price": 6.3,
+          "code": 201666,
+          "team_code": 4,
+          "next_gw_xp": 4.1,
+          "confidence": 0.87,
+          "horizon_xp": 18.38,
+          "owned_by": 20.0,
+          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.45 xGI/90), on pens #1 and in form (6.6).",
           "tags": [
             {
               "label": "set-pieces",
               "kind": "info"
             },
             {
-              "label": "template",
-              "kind": "info"
-            },
-            {
-              "label": "soft fixtures",
+              "label": "in form",
               "kind": "good"
             }
           ],
@@ -494,43 +585,43 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "EVE",
-              "home": true,
+              "opp": "IPS",
+              "home": false,
               "difficulty": 2,
-              "att": 3,
+              "att": 1,
               "def": 2
             },
             {
               "gw": 16,
-              "opp": "IPS",
-              "home": true,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 17,
-              "opp": "FUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 18,
-              "opp": "TOT",
+              "opp": "BRE",
               "home": false,
               "difficulty": 4,
               "att": 4,
-              "def": 3
+              "def": 4
+            },
+            {
+              "gw": 17,
+              "opp": "MCI",
+              "home": true,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 18,
+              "opp": "NFO",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 19,
-              "opp": "MUN",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "opp": "CHE",
+              "home": false,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
             }
           ]
         },
@@ -606,77 +697,6 @@
               "difficulty": 2,
               "att": 3,
               "def": 2
-            }
-          ]
-        },
-        {
-          "id": 1,
-          "name": "Raya",
-          "team": "ARS",
-          "pos": "GKP",
-          "price": 6.2,
-          "code": 154561,
-          "team_code": 3,
-          "next_gw_xp": 2.18,
-          "confidence": 0.92,
-          "horizon_xp": 17.07,
-          "owned_by": 42.8,
-          "rationale": "Likely-starting keeper (rotation risk) with a soft fixture run.",
-          "tags": [
-            {
-              "label": "template",
-              "kind": "info"
-            },
-            {
-              "label": "soft fixtures",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~54'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 1
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
             }
           ]
         },
@@ -761,9 +781,9 @@
           "price": 4.7,
           "code": 473284,
           "team_code": 88,
-          "next_gw_xp": 4.14,
+          "next_gw_xp": 4.13,
           "confidence": 0.82,
-          "horizon_xp": 22.93,
+          "horizon_xp": 22.86,
           "owned_by": 14.1,
           "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
           "tags": [
@@ -825,101 +845,30 @@
           ]
         },
         {
-          "id": 566,
-          "name": "Silva",
-          "team": "BOU",
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
           "pos": "DEF",
-          "price": 5.2,
-          "code": 483067,
-          "team_code": 91,
-          "next_gw_xp": 3.0,
-          "confidence": 0.82,
-          "horizon_xp": 27.35,
-          "owned_by": 6.4,
-          "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "elite DEFCON",
-              "kind": "good"
+              "label": "set-pieces",
+              "kind": "info"
             },
             {
-              "label": "in form",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~80'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "ARS",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 16,
-              "opp": "COV",
-              "home": true,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 17,
-              "opp": "TOT",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "CRY",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "AVL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
-        {
-          "id": 362,
-          "name": "Jacquet",
-          "team": "LIV",
-          "pos": "DEF",
-          "price": 5.2,
-          "code": 606702,
-          "team_code": 14,
-          "next_gw_xp": 4.0,
-          "confidence": 0.82,
-          "horizon_xp": 27.26,
-          "owned_by": 7.3,
-          "rationale": "Nailed defender with strong clean-sheet odds and a soft fixture run.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "clean-sheet source",
-              "kind": "good"
+              "label": "template",
+              "kind": "info"
             },
             {
               "label": "soft fixtures",
@@ -934,7 +883,7 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LEE",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -942,15 +891,15 @@
             },
             {
               "gw": 16,
-              "opp": "TOT",
+              "opp": "IPS",
               "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "HUL",
+              "opp": "FUL",
               "home": false,
               "difficulty": 1,
               "att": 1,
@@ -958,7 +907,7 @@
             },
             {
               "gw": 18,
-              "opp": "AVL",
+              "opp": "TOT",
               "home": false,
               "difficulty": 4,
               "att": 4,
@@ -966,11 +915,90 @@
             },
             {
               "gw": 19,
-              "opp": "COV",
+              "opp": "MUN",
               "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
+          "pos": "DEF",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "clean-sheet source",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
               "difficulty": 1,
               "att": 1,
               "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -1042,18 +1070,18 @@
           ]
         },
         {
-          "id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
+          "id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
           "pos": "MID",
-          "price": 11.6,
-          "code": 141746,
-          "team_code": 1,
-          "next_gw_xp": 7.02,
+          "price": 7.9,
+          "code": 222531,
+          "team_code": 17,
+          "next_gw_xp": 6.78,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 33.02,
+          "owned_by": 13.5,
+          "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
           "tags": [
             {
               "label": "nailed",
@@ -1066,6 +1094,89 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 426,
+          "name": "B.Fernandes",
+          "team": "MUN",
+          "pos": "MID",
+          "price": 11.6,
+          "code": 141746,
+          "team_code": 1,
+          "next_gw_xp": 7.15,
+          "confidence": 0.91,
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -1279,21 +1390,21 @@
           ]
         },
         {
-          "id": 480,
-          "name": "Gibbs-White",
-          "team": "NFO",
+          "id": 124,
+          "name": "Groß",
+          "team": "BHA",
           "pos": "MID",
-          "price": 7.9,
-          "code": 222531,
-          "team_code": 17,
-          "next_gw_xp": 4.6,
-          "confidence": 0.91,
-          "horizon_xp": 22.47,
-          "owned_by": 13.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
+          "price": 6.4,
+          "code": 60307,
+          "team_code": 36,
+          "next_gw_xp": 4.39,
+          "confidence": 0.85,
+          "horizon_xp": 27.98,
+          "owned_by": 48.4,
+          "rationale": "Nailed midfielder with real underlying threat (0.52 xGI/90), on pens #1, FK #1, corners #1 and a soft fixture run.",
           "tags": [
             {
-              "label": "high xGI",
+              "label": "nailed",
               "kind": "good"
             },
             {
@@ -1301,26 +1412,22 @@
               "kind": "info"
             },
             {
-              "label": "in form",
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
           "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "SUN",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 16,
               "opp": "EVE",
               "home": true,
               "difficulty": 2,
@@ -1328,99 +1435,36 @@
               "def": 2
             },
             {
-              "gw": 17,
-              "opp": "MUN",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "NEW",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 19,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
-        {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
-          "pos": "MID",
-          "price": 6.3,
-          "code": 201666,
-          "team_code": 4,
-          "next_gw_xp": 4.1,
-          "confidence": 0.87,
-          "horizon_xp": 18.38,
-          "owned_by": 19.8,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.45 xGI/90), on pens #1 and in form (6.6).",
-          "tags": [
-            {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "in form",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~54'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "IPS",
-              "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
               "gw": 16,
-              "opp": "BRE",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "MCI",
-              "home": true,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 18,
-              "opp": "NFO",
+              "opp": "IPS",
               "home": true,
               "difficulty": 1,
               "att": 1,
               "def": 1
             },
             {
-              "gw": 19,
-              "opp": "CHE",
+              "gw": 17,
+              "opp": "FUL",
               "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -1585,33 +1629,41 @@
       ],
       "bench": [
         {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
-          "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
-          "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
+          "id": 566,
+          "name": "Silva",
+          "team": "BOU",
+          "pos": "DEF",
+          "price": 5.2,
+          "code": 483067,
+          "team_code": 91,
+          "next_gw_xp": 3.01,
+          "confidence": 0.82,
+          "horizon_xp": 27.49,
+          "owned_by": 6.4,
+          "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
           "tags": [
             {
               "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "elite DEFCON",
+              "kind": "good"
+            },
+            {
+              "label": "in form",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~73'"
+            "hint": "~80'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "MCI",
+              "opp": "ARS",
               "home": false,
               "difficulty": 5,
               "att": 5,
@@ -1619,35 +1671,35 @@
             },
             {
               "gw": 16,
-              "opp": "AVL",
+              "opp": "COV",
               "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "COV",
+              "opp": "TOT",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "AVL",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
-              "def": 3
+              "def": 2
             }
           ]
         },
@@ -1715,73 +1767,6 @@
               "difficulty": 2,
               "att": 3,
               "def": 2
-            }
-          ]
-        },
-        {
-          "id": 4,
-          "name": "Gabriel",
-          "team": "ARS",
-          "pos": "DEF",
-          "price": 8.2,
-          "code": 226597,
-          "team_code": 3,
-          "next_gw_xp": 2.44,
-          "confidence": 0.9,
-          "horizon_xp": 20.6,
-          "owned_by": 28.0,
-          "rationale": "Likely-starting defender (rotation risk) with a soft fixture run.",
-          "tags": [
-            {
-              "label": "soft fixtures",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "BOU",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 16,
-              "opp": "MUN",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 1
-            },
-            {
-              "gw": 17,
-              "opp": "CRY",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 18,
-              "opp": "FUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "IPS",
-              "home": true,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
             }
           ]
         },
@@ -1863,15 +1848,165 @@
               "def": 4
             }
           ]
+        },
+        {
+          "id": 1,
+          "name": "Raya",
+          "team": "ARS",
+          "pos": "GKP",
+          "price": 6.2,
+          "code": 154561,
+          "team_code": 3,
+          "next_gw_xp": 2.18,
+          "confidence": 0.92,
+          "horizon_xp": 17.07,
+          "owned_by": 42.8,
+          "rationale": "Likely-starting keeper (rotation risk) with a soft fixture run.",
+          "tags": [
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "ROTATION",
+            "kind": "warn",
+            "hint": "~54'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "BOU",
+              "home": true,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 16,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "CRY",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 19,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            }
+          ]
         }
       ]
     },
     {
       "gw": 16,
-      "xi_expected": 57.09,
+      "xi_expected": 66.03,
       "free_transfers": 1,
       "hits": 0,
       "captain": {
+        "id": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "pos": "DEF",
+        "price": 5.6,
+        "code": 465730,
+        "team_code": 36,
+        "next_gw_xp": 4.76,
+        "confidence": 0.83,
+        "horizon_xp": 30.71,
+        "owned_by": 52.1,
+        "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
+        "tags": [
+          {
+            "label": "nailed",
+            "kind": "good"
+          },
+          {
+            "label": "set-pieces",
+            "kind": "info"
+          },
+          {
+            "label": "template",
+            "kind": "info"
+          },
+          {
+            "label": "soft fixtures",
+            "kind": "good"
+          }
+        ],
+        "xmins_badge": {
+          "label": "NAILED",
+          "kind": "good",
+          "hint": "~80'"
+        },
+        "fixtures": [
+          {
+            "gw": 15,
+            "opp": "EVE",
+            "home": true,
+            "difficulty": 2,
+            "att": 3,
+            "def": 2
+          },
+          {
+            "gw": 16,
+            "opp": "IPS",
+            "home": true,
+            "difficulty": 1,
+            "att": 1,
+            "def": 1
+          },
+          {
+            "gw": 17,
+            "opp": "FUL",
+            "home": false,
+            "difficulty": 1,
+            "att": 1,
+            "def": 1
+          },
+          {
+            "gw": 18,
+            "opp": "TOT",
+            "home": false,
+            "difficulty": 4,
+            "att": 4,
+            "def": 3
+          },
+          {
+            "gw": 19,
+            "opp": "MUN",
+            "home": true,
+            "difficulty": 2,
+            "att": 3,
+            "def": 2
+          }
+        ]
+      },
+      "vice": {
         "id": 68,
         "name": "Tavernier",
         "team": "BOU",
@@ -1950,106 +2085,27 @@
           }
         ]
       },
-      "vice": {
-        "id": 566,
-        "name": "Silva",
-        "team": "BOU",
-        "pos": "DEF",
-        "price": 5.2,
-        "code": 483067,
-        "team_code": 91,
-        "next_gw_xp": 3.0,
-        "confidence": 0.82,
-        "horizon_xp": 27.35,
-        "owned_by": 6.4,
-        "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
-        "tags": [
-          {
-            "label": "nailed",
-            "kind": "good"
-          },
-          {
-            "label": "elite DEFCON",
-            "kind": "good"
-          },
-          {
-            "label": "in form",
-            "kind": "good"
-          }
-        ],
-        "xmins_badge": {
-          "label": "NAILED",
-          "kind": "good",
-          "hint": "~80'"
-        },
-        "fixtures": [
-          {
-            "gw": 15,
-            "opp": "ARS",
-            "home": false,
-            "difficulty": 5,
-            "att": 5,
-            "def": 5
-          },
-          {
-            "gw": 16,
-            "opp": "COV",
-            "home": true,
-            "difficulty": 1,
-            "att": 1,
-            "def": 1
-          },
-          {
-            "gw": 17,
-            "opp": "TOT",
-            "home": false,
-            "difficulty": 4,
-            "att": 4,
-            "def": 3
-          },
-          {
-            "gw": 18,
-            "opp": "CRY",
-            "home": false,
-            "difficulty": 1,
-            "att": 1,
-            "def": 1
-          },
-          {
-            "gw": 19,
-            "opp": "AVL",
-            "home": true,
-            "difficulty": 2,
-            "att": 3,
-            "def": 2
-          }
-        ]
-      },
       "transfers_in": [
         {
-          "id": 334,
-          "name": "Muharemović",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 522047,
-          "team_code": 2,
-          "next_gw_xp": 3.19,
-          "confidence": 0.82,
-          "horizon_xp": 25.45,
-          "owned_by": 11.6,
-          "rationale": "Nailed defender with elite defensive volume (10.4/90 → +2 most weeks) and in form (5.0).",
+          "id": 109,
+          "name": "Verbruggen",
+          "team": "BHA",
+          "pos": "GKP",
+          "price": 4.8,
+          "code": 489639,
+          "team_code": 36,
+          "next_gw_xp": 3.61,
+          "confidence": 0.92,
+          "horizon_xp": 22.37,
+          "owned_by": 26.3,
+          "rationale": "Nailed keeper with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "elite DEFCON",
-              "kind": "good"
-            },
-            {
-              "label": "in form",
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
@@ -2061,39 +2117,39 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
               "def": 2
             },
             {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
-              "gw": 18,
-              "opp": "HUL",
+              "gw": 17,
+              "opp": "FUL",
               "home": false,
               "difficulty": 1,
               "att": 1,
               "def": 1
             },
             {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
               "gw": 19,
-              "opp": "EVE",
+              "opp": "MUN",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -2104,19 +2160,23 @@
       ],
       "transfers_out": [
         {
-          "id": 4,
-          "name": "Gabriel",
+          "id": 1,
+          "name": "Raya",
           "team": "ARS",
-          "pos": "DEF",
-          "price": 8.2,
-          "code": 226597,
+          "pos": "GKP",
+          "price": 6.2,
+          "code": 154561,
           "team_code": 3,
-          "next_gw_xp": 2.44,
-          "confidence": 0.9,
-          "horizon_xp": 20.6,
-          "owned_by": 28.0,
-          "rationale": "Likely-starting defender (rotation risk) with a soft fixture run.",
+          "next_gw_xp": 2.18,
+          "confidence": 0.92,
+          "horizon_xp": 17.07,
+          "owned_by": 42.8,
+          "rationale": "Likely-starting keeper (rotation risk) with a soft fixture run.",
           "tags": [
+            {
+              "label": "template",
+              "kind": "info"
+            },
             {
               "label": "soft fixtures",
               "kind": "good"
@@ -2125,7 +2185,7 @@
           "xmins_badge": {
             "label": "ROTATION",
             "kind": "warn",
-            "hint": "~55'"
+            "hint": "~54'"
           },
           "fixtures": [
             {
@@ -2173,69 +2233,152 @@
       ],
       "starting": [
         {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
+          "id": 109,
+          "name": "Verbruggen",
+          "team": "BHA",
           "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
-          "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
+          "price": 4.8,
+          "code": 489639,
+          "team_code": 36,
+          "next_gw_xp": 3.61,
+          "confidence": 0.92,
+          "horizon_xp": 22.37,
+          "owned_by": 26.3,
+          "rationale": "Nailed keeper with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~73'"
+            "hint": "~80'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             },
             {
               "gw": 16,
-              "opp": "AVL",
+              "opp": "IPS",
               "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "COV",
+              "opp": "FUL",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "TOT",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "MUN",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
+          "pos": "DEF",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
               "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -2247,9 +2390,9 @@
           "price": 5.2,
           "code": 483067,
           "team_code": 91,
-          "next_gw_xp": 3.0,
+          "next_gw_xp": 3.01,
           "confidence": 0.82,
-          "horizon_xp": 27.35,
+          "horizon_xp": 27.49,
           "owned_by": 6.4,
           "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
           "tags": [
@@ -2315,18 +2458,18 @@
           ]
         },
         {
-          "id": 362,
-          "name": "Jacquet",
-          "team": "LIV",
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
           "pos": "DEF",
-          "price": 5.2,
-          "code": 606702,
-          "team_code": 14,
-          "next_gw_xp": 4.0,
-          "confidence": 0.82,
-          "horizon_xp": 27.26,
-          "owned_by": 7.3,
-          "rationale": "Nailed defender with strong clean-sheet odds and a soft fixture run.",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
             {
               "label": "nailed",
@@ -2337,8 +2480,12 @@
               "kind": "good"
             },
             {
-              "label": "soft fixtures",
-              "kind": "good"
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
             }
           ],
           "xmins_badge": {
@@ -2349,15 +2496,15 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LEE",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 16,
-              "opp": "TOT",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -2365,15 +2512,15 @@
             },
             {
               "gw": 17,
-              "opp": "HUL",
+              "opp": "MUN",
               "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 18,
-              "opp": "AVL",
+              "opp": "NEW",
               "home": false,
               "difficulty": 4,
               "att": 4,
@@ -2381,82 +2528,7 @@
             },
             {
               "gw": 19,
-              "opp": "COV",
-              "home": true,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            }
-          ]
-        },
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 522047,
-          "team_code": 2,
-          "next_gw_xp": 3.19,
-          "confidence": 0.82,
-          "horizon_xp": 25.45,
-          "owned_by": 11.6,
-          "rationale": "Nailed defender with elite defensive volume (10.4/90 → +2 most weeks) and in form (5.0).",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "elite DEFCON",
-              "kind": "good"
-            },
-            {
-              "label": "in form",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~80'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
               "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            },
-            {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -2532,18 +2604,18 @@
           ]
         },
         {
-          "id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
+          "id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
           "pos": "MID",
-          "price": 11.6,
-          "code": 141746,
-          "team_code": 1,
-          "next_gw_xp": 7.02,
+          "price": 7.9,
+          "code": 222531,
+          "team_code": 17,
+          "next_gw_xp": 6.78,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 33.02,
+          "owned_by": 13.5,
+          "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
           "tags": [
             {
               "label": "nailed",
@@ -2556,6 +2628,10 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -2566,43 +2642,43 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "CRY",
+              "opp": "SUN",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 16,
-              "opp": "ARS",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 17,
-              "opp": "NFO",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
-              "att": 1,
+              "att": 3,
               "def": 2
             },
             {
-              "gw": 18,
-              "opp": "SUN",
-              "home": true,
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
               "difficulty": 4,
-              "att": 3,
-              "def": 4
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "BHA",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -2769,21 +2845,21 @@
           ]
         },
         {
-          "id": 480,
-          "name": "Gibbs-White",
-          "team": "NFO",
+          "id": 124,
+          "name": "Groß",
+          "team": "BHA",
           "pos": "MID",
-          "price": 7.9,
-          "code": 222531,
-          "team_code": 17,
-          "next_gw_xp": 4.6,
-          "confidence": 0.91,
-          "horizon_xp": 22.47,
-          "owned_by": 13.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
+          "price": 6.4,
+          "code": 60307,
+          "team_code": 36,
+          "next_gw_xp": 4.39,
+          "confidence": 0.85,
+          "horizon_xp": 27.98,
+          "owned_by": 48.4,
+          "rationale": "Nailed midfielder with real underlying threat (0.52 xGI/90), on pens #1, FK #1, corners #1 and a soft fixture run.",
           "tags": [
             {
-              "label": "high xGI",
+              "label": "nailed",
               "kind": "good"
             },
             {
@@ -2791,26 +2867,22 @@
               "kind": "info"
             },
             {
-              "label": "in form",
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
           "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "SUN",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 16,
               "opp": "EVE",
               "home": true,
               "difficulty": 2,
@@ -2818,16 +2890,24 @@
               "def": 2
             },
             {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
               "gw": 17,
-              "opp": "MUN",
+              "opp": "FUL",
               "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 18,
-              "opp": "NEW",
+              "opp": "TOT",
               "home": false,
               "difficulty": 4,
               "att": 4,
@@ -2835,7 +2915,7 @@
             },
             {
               "gw": 19,
-              "opp": "FUL",
+              "opp": "MUN",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -3011,9 +3091,9 @@
           "price": 4.7,
           "code": 473284,
           "team_code": 88,
-          "next_gw_xp": 4.14,
+          "next_gw_xp": 4.13,
           "confidence": 0.82,
-          "horizon_xp": 22.93,
+          "horizon_xp": 22.86,
           "owned_by": 14.1,
           "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
           "tags": [
@@ -3142,19 +3222,27 @@
           ]
         },
         {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
+          "id": 426,
+          "name": "B.Fernandes",
+          "team": "MUN",
           "pos": "MID",
-          "price": 6.3,
-          "code": 201666,
-          "team_code": 4,
-          "next_gw_xp": 4.1,
-          "confidence": 0.87,
-          "horizon_xp": 18.38,
-          "owned_by": 19.8,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.45 xGI/90), on pens #1 and in form (6.6).",
+          "price": 11.6,
+          "code": 141746,
+          "team_code": 1,
+          "next_gw_xp": 7.15,
+          "confidence": 0.91,
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
           "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
             {
               "label": "set-pieces",
               "kind": "info"
@@ -3165,14 +3253,14 @@
             }
           ],
           "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~54'"
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": false,
               "difficulty": 2,
               "att": 1,
@@ -3180,31 +3268,31 @@
             },
             {
               "gw": 16,
-              "opp": "BRE",
+              "opp": "ARS",
               "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "MCI",
-              "home": true,
               "difficulty": 5,
               "att": 5,
               "def": 5
             },
             {
-              "gw": 18,
+              "gw": 17,
               "opp": "NFO",
               "home": true,
-              "difficulty": 1,
+              "difficulty": 2,
               "att": 1,
-              "def": 1
+              "def": 2
+            },
+            {
+              "gw": 18,
+              "opp": "SUN",
+              "home": true,
+              "difficulty": 4,
+              "att": 3,
+              "def": 4
             },
             {
               "gw": 19,
-              "opp": "CHE",
+              "opp": "BHA",
               "home": false,
               "difficulty": 5,
               "att": 5,
@@ -3295,7 +3383,7 @@
     },
     {
       "gw": 17,
-      "xi_expected": 61.42,
+      "xi_expected": 65.89,
       "free_transfers": 1,
       "hits": 0,
       "captain": {
@@ -3306,11 +3394,11 @@
         "price": 11.6,
         "code": 141746,
         "team_code": 1,
-        "next_gw_xp": 7.02,
+        "next_gw_xp": 7.15,
         "confidence": 0.91,
-        "horizon_xp": 31.37,
-        "owned_by": 19.5,
-        "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+        "horizon_xp": 32.07,
+        "owned_by": 19.6,
+        "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
         "tags": [
           {
             "label": "nailed",
@@ -3323,6 +3411,10 @@
           {
             "label": "set-pieces",
             "kind": "info"
+          },
+          {
+            "label": "in form",
+            "kind": "good"
           }
         ],
         "xmins_badge": {
@@ -3374,29 +3466,29 @@
         ]
       },
       "vice": {
-        "id": 379,
-        "name": "Isak",
-        "team": "LIV",
-        "pos": "FWD",
-        "price": 9.5,
-        "code": 219168,
-        "team_code": 14,
-        "next_gw_xp": 4.54,
-        "confidence": 0.8,
-        "horizon_xp": 31.29,
-        "owned_by": 29.4,
-        "rationale": "Nailed forward with real underlying threat (0.68 xGI/90), on pens #2 and a soft fixture run.",
+        "id": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "pos": "DEF",
+        "price": 5.6,
+        "code": 465730,
+        "team_code": 36,
+        "next_gw_xp": 4.76,
+        "confidence": 0.83,
+        "horizon_xp": 30.71,
+        "owned_by": 52.1,
+        "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
         "tags": [
           {
             "label": "nailed",
             "kind": "good"
           },
           {
-            "label": "high xGI",
-            "kind": "good"
+            "label": "set-pieces",
+            "kind": "info"
           },
           {
-            "label": "set-pieces",
+            "label": "template",
             "kind": "info"
           },
           {
@@ -3407,12 +3499,12 @@
         "xmins_badge": {
           "label": "NAILED",
           "kind": "good",
-          "hint": "~77'"
+          "hint": "~80'"
         },
         "fixtures": [
           {
             "gw": 15,
-            "opp": "LEE",
+            "opp": "EVE",
             "home": true,
             "difficulty": 2,
             "att": 3,
@@ -3420,15 +3512,15 @@
           },
           {
             "gw": 16,
-            "opp": "TOT",
+            "opp": "IPS",
             "home": true,
-            "difficulty": 2,
-            "att": 3,
-            "def": 2
+            "difficulty": 1,
+            "att": 1,
+            "def": 1
           },
           {
             "gw": 17,
-            "opp": "HUL",
+            "opp": "FUL",
             "home": false,
             "difficulty": 1,
             "att": 1,
@@ -3436,7 +3528,7 @@
           },
           {
             "gw": 18,
-            "opp": "AVL",
+            "opp": "TOT",
             "home": false,
             "difficulty": 4,
             "att": 4,
@@ -3444,225 +3536,308 @@
           },
           {
             "gw": 19,
-            "opp": "COV",
+            "opp": "MUN",
             "home": true,
-            "difficulty": 1,
-            "att": 1,
-            "def": 1
+            "difficulty": 2,
+            "att": 3,
+            "def": 2
           }
         ]
       },
       "transfers_in": [
         {
-          "id": 154,
-          "name": "Palmer",
-          "team": "CHE",
-          "pos": "MID",
-          "price": 9.6,
-          "code": 244851,
-          "team_code": 8,
-          "next_gw_xp": 3.01,
-          "confidence": 0.87,
-          "horizon_xp": 28.55,
-          "owned_by": 18.3,
-          "rationale": "Nailed midfielder with on pens #1.",
+          "id": 362,
+          "name": "Jacquet",
+          "team": "LIV",
+          "pos": "DEF",
+          "price": 5.2,
+          "code": 606702,
+          "team_code": 14,
+          "next_gw_xp": 4.0,
+          "confidence": 0.82,
+          "horizon_xp": 27.26,
+          "owned_by": 7.3,
+          "rationale": "Nailed defender with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "set-pieces",
-              "kind": "info"
+              "label": "clean-sheet source",
+              "kind": "good"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~81'"
+            "hint": "~80'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "opp": "LEE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             },
             {
               "gw": 16,
-              "opp": "AVL",
+              "opp": "TOT",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
-              "def": 3
+              "def": 2
             },
             {
               "gw": 17,
-              "opp": "COV",
+              "opp": "HUL",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "AVL",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "COV",
               "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             }
           ]
         }
       ],
       "transfers_out": [
         {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
-          "pos": "MID",
-          "price": 6.3,
-          "code": 201666,
-          "team_code": 4,
-          "next_gw_xp": 4.1,
-          "confidence": 0.87,
-          "horizon_xp": 18.38,
-          "owned_by": 19.8,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.45 xGI/90), on pens #1 and in form (6.6).",
+          "id": 112,
+          "name": "Van Hecke",
+          "team": "TOT",
+          "pos": "DEF",
+          "price": 5.3,
+          "code": 469142,
+          "team_code": 6,
+          "next_gw_xp": 4.09,
+          "confidence": 0.91,
+          "horizon_xp": 16.75,
+          "owned_by": 24.1,
+          "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
             {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "in form",
+              "label": "clean-sheet source",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "ROTATION",
             "kind": "warn",
-            "hint": "~54'"
+            "hint": "~56'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "IPS",
+              "opp": "HUL",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
-              "gw": 16,
-              "opp": "BRE",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "MCI",
-              "home": true,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 18,
-              "opp": "NFO",
-              "home": true,
               "difficulty": 1,
               "att": 1,
               "def": 1
             },
             {
-              "gw": 19,
-              "opp": "CHE",
+              "gw": 16,
+              "opp": "LIV",
               "home": false,
-              "difficulty": 5,
+              "difficulty": 4,
               "att": 5,
-              "def": 5
+              "def": 4
+            },
+            {
+              "gw": 17,
+              "opp": "BOU",
+              "home": true,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "BHA",
+              "home": true,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MCI",
+              "home": false,
+              "difficulty": 4,
+              "att": 5,
+              "def": 4
             }
           ]
         }
       ],
       "starting": [
         {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
+          "id": 109,
+          "name": "Verbruggen",
+          "team": "BHA",
           "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
-          "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
+          "price": 4.8,
+          "code": 489639,
+          "team_code": 36,
+          "next_gw_xp": 3.61,
+          "confidence": 0.92,
+          "horizon_xp": 22.37,
+          "owned_by": 26.3,
+          "rationale": "Nailed keeper with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~73'"
+            "hint": "~80'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             },
             {
               "gw": 16,
-              "opp": "AVL",
+              "opp": "IPS",
               "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "COV",
+              "opp": "FUL",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "TOT",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "MUN",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
+          "pos": "DEF",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
               "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -3674,9 +3849,9 @@
           "price": 5.2,
           "code": 483067,
           "team_code": 91,
-          "next_gw_xp": 3.0,
+          "next_gw_xp": 3.01,
           "confidence": 0.82,
-          "horizon_xp": 27.35,
+          "horizon_xp": 27.49,
           "owned_by": 6.4,
           "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
           "tags": [
@@ -3817,26 +3992,30 @@
           ]
         },
         {
-          "id": 334,
-          "name": "Muharemović",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 522047,
-          "team_code": 2,
-          "next_gw_xp": 3.19,
-          "confidence": 0.82,
-          "horizon_xp": 25.45,
-          "owned_by": 11.6,
-          "rationale": "Nailed defender with elite defensive volume (10.4/90 → +2 most weeks) and in form (5.0).",
+          "id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
+          "pos": "MID",
+          "price": 7.9,
+          "code": 222531,
+          "team_code": 17,
+          "next_gw_xp": 6.78,
+          "confidence": 0.91,
+          "horizon_xp": 33.02,
+          "owned_by": 13.5,
+          "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "elite DEFCON",
+              "label": "high xGI",
               "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
             },
             {
               "label": "in form",
@@ -3846,20 +4025,20 @@
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~80'"
+            "hint": "~81'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LIV",
+              "opp": "SUN",
               "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 16,
-              "opp": "FUL",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -3867,90 +4046,23 @@
             },
             {
               "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "EVE",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
-        {
-          "id": 330,
-          "name": "Bogle",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 4.9,
-          "code": 226182,
-          "team_code": 2,
-          "next_gw_xp": 2.42,
-          "confidence": 0.9,
-          "horizon_xp": 22.1,
-          "owned_by": 11.9,
-          "rationale": "Nailed defender with projected 2.4 pts next GW.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~74'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "LIV",
+              "opp": "MUN",
               "home": false,
               "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            },
-            {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
               "att": 4,
-              "def": 2
+              "def": 3
             },
             {
               "gw": 18,
-              "opp": "HUL",
+              "opp": "NEW",
               "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "EVE",
+              "opp": "FUL",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -3966,11 +4078,11 @@
           "price": 11.6,
           "code": 141746,
           "team_code": 1,
-          "next_gw_xp": 7.02,
+          "next_gw_xp": 7.15,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
           "tags": [
             {
               "label": "nailed",
@@ -3983,6 +4095,10 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -4196,18 +4312,18 @@
           ]
         },
         {
-          "id": 154,
-          "name": "Palmer",
-          "team": "CHE",
+          "id": 124,
+          "name": "Groß",
+          "team": "BHA",
           "pos": "MID",
-          "price": 9.6,
-          "code": 244851,
-          "team_code": 8,
-          "next_gw_xp": 3.01,
-          "confidence": 0.87,
-          "horizon_xp": 28.55,
-          "owned_by": 18.3,
-          "rationale": "Nailed midfielder with on pens #1.",
+          "price": 6.4,
+          "code": 60307,
+          "team_code": 36,
+          "next_gw_xp": 4.39,
+          "confidence": 0.85,
+          "horizon_xp": 27.98,
+          "owned_by": 48.4,
+          "rationale": "Nailed midfielder with real underlying threat (0.52 xGI/90), on pens #1, FK #1, corners #1 and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
@@ -4216,6 +4332,14 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -4226,43 +4350,43 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             },
             {
               "gw": 16,
-              "opp": "AVL",
+              "opp": "IPS",
               "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "COV",
+              "opp": "FUL",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "TOT",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "MUN",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
-              "def": 3
+              "def": 2
             }
           ]
         },
@@ -4434,9 +4558,9 @@
           "price": 4.7,
           "code": 473284,
           "team_code": 88,
-          "next_gw_xp": 4.14,
+          "next_gw_xp": 4.13,
           "confidence": 0.82,
-          "horizon_xp": 22.93,
+          "horizon_xp": 22.86,
           "owned_by": 14.1,
           "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
           "tags": [
@@ -4498,88 +4622,25 @@
           ]
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
-          "team": "TOT",
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
           "pos": "DEF",
-          "price": 5.3,
-          "code": 469142,
-          "team_code": 6,
-          "next_gw_xp": 4.09,
-          "confidence": 0.91,
-          "horizon_xp": 16.75,
-          "owned_by": 24.1,
-          "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
             {
               "label": "clean-sheet source",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~56'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 16,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "BOU",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "BHA",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 19,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            }
-          ]
-        },
-        {
-          "id": 480,
-          "name": "Gibbs-White",
-          "team": "NFO",
-          "pos": "MID",
-          "price": 7.9,
-          "code": 222531,
-          "team_code": 17,
-          "next_gw_xp": 4.6,
-          "confidence": 0.91,
-          "horizon_xp": 22.47,
-          "owned_by": 13.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
-          "tags": [
-            {
-              "label": "high xGI",
               "kind": "good"
             },
             {
@@ -4587,14 +4648,14 @@
               "kind": "info"
             },
             {
-              "label": "in form",
-              "kind": "good"
+              "label": "differential",
+              "kind": "info"
             }
           ],
           "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
           },
           "fixtures": [
             {
@@ -4632,6 +4693,73 @@
             {
               "gw": 19,
               "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 330,
+          "name": "Bogle",
+          "team": "LEE",
+          "pos": "DEF",
+          "price": 4.9,
+          "code": 226182,
+          "team_code": 2,
+          "next_gw_xp": 2.42,
+          "confidence": 0.9,
+          "horizon_xp": 22.1,
+          "owned_by": 11.9,
+          "rationale": "Nailed defender with projected 2.4 pts next GW.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~74'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "LIV",
+              "home": false,
+              "difficulty": 4,
+              "att": 5,
+              "def": 4
+            },
+            {
+              "gw": 16,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "AVL",
+              "home": false,
+              "difficulty": 3,
+              "att": 4,
+              "def": 2
+            },
+            {
+              "gw": 18,
+              "opp": "HUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 19,
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -4722,7 +4850,7 @@
     },
     {
       "gw": 18,
-      "xi_expected": 65.23,
+      "xi_expected": 62.41,
       "free_transfers": 1,
       "hits": 0,
       "captain": {
@@ -4812,9 +4940,9 @@
         "price": 5.2,
         "code": 483067,
         "team_code": 91,
-        "next_gw_xp": 3.0,
+        "next_gw_xp": 3.01,
         "confidence": 0.82,
-        "horizon_xp": 27.35,
+        "horizon_xp": 27.49,
         "owned_by": 6.4,
         "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
         "tags": [
@@ -4881,25 +5009,94 @@
       },
       "transfers_in": [
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "team": "LEE",
-          "pos": "FWD",
-          "price": 6.2,
-          "code": 177815,
-          "team_code": 2,
-          "next_gw_xp": 3.33,
-          "confidence": 0.9,
-          "horizon_xp": 25.46,
-          "owned_by": 22.8,
-          "rationale": "Nailed forward with real underlying threat (0.57 xGI/90), on pens #1 and in form (6.6).",
+          "id": 154,
+          "name": "Palmer",
+          "team": "CHE",
+          "pos": "MID",
+          "price": 9.6,
+          "code": 244851,
+          "team_code": 8,
+          "next_gw_xp": 3.01,
+          "confidence": 0.87,
+          "horizon_xp": 28.55,
+          "owned_by": 18.3,
+          "rationale": "Nailed midfielder with on pens #1.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "high xGI",
+              "label": "set-pieces",
+              "kind": "info"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "MCI",
+              "home": false,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 16,
+              "opp": "AVL",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
+              "def": 3
+            },
+            {
+              "gw": 17,
+              "opp": "COV",
+              "home": false,
+              "difficulty": 2,
+              "att": 1,
+              "def": 2
+            },
+            {
+              "gw": 18,
+              "opp": "IPS",
+              "home": false,
+              "difficulty": 2,
+              "att": 1,
+              "def": 2
+            },
+            {
+              "gw": 19,
+              "opp": "NEW",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
+              "def": 3
+            }
+          ]
+        }
+      ],
+      "transfers_out": [
+        {
+          "id": 124,
+          "name": "Groß",
+          "team": "BHA",
+          "pos": "MID",
+          "price": 6.4,
+          "code": 60307,
+          "team_code": 36,
+          "next_gw_xp": 4.39,
+          "confidence": 0.85,
+          "horizon_xp": 27.98,
+          "owned_by": 48.4,
+          "rationale": "Nailed midfielder with real underlying threat (0.52 xGI/90), on pens #1, FK #1, corners #1 and a soft fixture run.",
+          "tags": [
+            {
+              "label": "nailed",
               "kind": "good"
             },
             {
@@ -4907,7 +5104,11 @@
               "kind": "info"
             },
             {
-              "label": "in form",
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
@@ -4919,124 +5120,43 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
               "def": 2
             },
             {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
-              "gw": 18,
-              "opp": "HUL",
+              "gw": 17,
+              "opp": "FUL",
               "home": false,
               "difficulty": 1,
               "att": 1,
               "def": 1
             },
             {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
               "gw": 19,
-              "opp": "EVE",
+              "opp": "MUN",
               "home": true,
               "difficulty": 2,
               "att": 3,
               "def": 2
-            }
-          ]
-        }
-      ],
-      "transfers_out": [
-        {
-          "id": 249,
-          "name": "Barry",
-          "team": "EVE",
-          "pos": "FWD",
-          "price": 5.7,
-          "code": 586309,
-          "team_code": 11,
-          "next_gw_xp": 2.53,
-          "confidence": 0.87,
-          "horizon_xp": 17.92,
-          "owned_by": 10.8,
-          "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.74 xGI/90), on pens #1, in form (5.0) and despite a tough run.",
-          "tags": [
-            {
-              "label": "high xGI",
-              "kind": "good"
-            },
-            {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "in form",
-              "kind": "good"
-            },
-            {
-              "label": "tough run",
-              "kind": "warn"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "BHA",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 16,
-              "opp": "NFO",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "SUN",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "MCI",
-              "home": true,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 19,
-              "opp": "LEE",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 4
             }
           ]
         }
@@ -5050,9 +5170,9 @@
           "price": 4.7,
           "code": 473284,
           "team_code": 88,
-          "next_gw_xp": 4.14,
+          "next_gw_xp": 4.13,
           "confidence": 0.82,
-          "horizon_xp": 22.93,
+          "horizon_xp": 22.86,
           "owned_by": 14.1,
           "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
           "tags": [
@@ -5114,6 +5234,85 @@
           ]
         },
         {
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
+          "pos": "DEF",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
           "id": 566,
           "name": "Silva",
           "team": "BOU",
@@ -5121,9 +5320,9 @@
           "price": 5.2,
           "code": 483067,
           "team_code": 91,
-          "next_gw_xp": 3.0,
+          "next_gw_xp": 3.01,
           "confidence": 0.82,
-          "horizon_xp": 27.35,
+          "horizon_xp": 27.49,
           "owned_by": 6.4,
           "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
           "tags": [
@@ -5181,81 +5380,6 @@
             {
               "gw": 19,
               "opp": "AVL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 522047,
-          "team_code": 2,
-          "next_gw_xp": 3.19,
-          "confidence": 0.82,
-          "horizon_xp": 25.45,
-          "owned_by": 11.6,
-          "rationale": "Nailed defender with elite defensive volume (10.4/90 → +2 most weeks) and in form (5.0).",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "elite DEFCON",
-              "kind": "good"
-            },
-            {
-              "label": "in form",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~80'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            },
-            {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -5331,18 +5455,18 @@
           ]
         },
         {
-          "id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
+          "id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
           "pos": "MID",
-          "price": 11.6,
-          "code": 141746,
-          "team_code": 1,
-          "next_gw_xp": 7.02,
+          "price": 7.9,
+          "code": 222531,
+          "team_code": 17,
+          "next_gw_xp": 6.78,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 33.02,
+          "owned_by": 13.5,
+          "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
           "tags": [
             {
               "label": "nailed",
@@ -5355,6 +5479,89 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 426,
+          "name": "B.Fernandes",
+          "team": "MUN",
+          "pos": "MID",
+          "price": 11.6,
+          "code": 141746,
+          "team_code": 1,
+          "next_gw_xp": 7.15,
+          "confidence": 0.91,
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -5795,152 +6002,77 @@
               "def": 2
             }
           ]
-        },
+        }
+      ],
+      "bench": [
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "team": "LEE",
-          "pos": "FWD",
-          "price": 6.2,
-          "code": 177815,
-          "team_code": 2,
-          "next_gw_xp": 3.33,
-          "confidence": 0.9,
-          "horizon_xp": 25.46,
-          "owned_by": 22.8,
-          "rationale": "Nailed forward with real underlying threat (0.57 xGI/90), on pens #1 and in form (6.6).",
+          "id": 109,
+          "name": "Verbruggen",
+          "team": "BHA",
+          "pos": "GKP",
+          "price": 4.8,
+          "code": 489639,
+          "team_code": 36,
+          "next_gw_xp": 3.61,
+          "confidence": 0.92,
+          "horizon_xp": 22.37,
+          "owned_by": 26.3,
+          "rationale": "Nailed keeper with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "high xGI",
-              "kind": "good"
-            },
-            {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "in form",
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~81'"
+            "hint": "~80'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
               "def": 2
             },
             {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
-              "gw": 18,
-              "opp": "HUL",
+              "gw": 17,
+              "opp": "FUL",
               "home": false,
               "difficulty": 1,
               "att": 1,
               "def": 1
             },
             {
-              "gw": 19,
-              "opp": "EVE",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        }
-      ],
-      "bench": [
-        {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
-          "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
-          "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~73'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 16,
-              "opp": "AVL",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            },
-            {
-              "gw": 17,
-              "opp": "COV",
-              "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "TOT",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "MUN",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
-              "def": 3
+              "def": 2
             }
           ]
         },
@@ -6020,88 +6152,25 @@
           ]
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
-          "team": "TOT",
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
           "pos": "DEF",
-          "price": 5.3,
-          "code": 469142,
-          "team_code": 6,
-          "next_gw_xp": 4.09,
-          "confidence": 0.91,
-          "horizon_xp": 16.75,
-          "owned_by": 24.1,
-          "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
             {
               "label": "clean-sheet source",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~56'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 16,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "BOU",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "BHA",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 19,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            }
-          ]
-        },
-        {
-          "id": 480,
-          "name": "Gibbs-White",
-          "team": "NFO",
-          "pos": "MID",
-          "price": 7.9,
-          "code": 222531,
-          "team_code": 17,
-          "next_gw_xp": 4.6,
-          "confidence": 0.91,
-          "horizon_xp": 22.47,
-          "owned_by": 13.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
-          "tags": [
-            {
-              "label": "high xGI",
               "kind": "good"
             },
             {
@@ -6109,14 +6178,14 @@
               "kind": "info"
             },
             {
-              "label": "in form",
-              "kind": "good"
+              "label": "differential",
+              "kind": "info"
             }
           ],
           "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
           },
           "fixtures": [
             {
@@ -6160,12 +6229,91 @@
               "def": 2
             }
           ]
+        },
+        {
+          "id": 249,
+          "name": "Barry",
+          "team": "EVE",
+          "pos": "FWD",
+          "price": 5.7,
+          "code": 586309,
+          "team_code": 11,
+          "next_gw_xp": 2.53,
+          "confidence": 0.87,
+          "horizon_xp": 17.92,
+          "owned_by": 10.8,
+          "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.74 xGI/90), on pens #1, in form (5.0) and despite a tough run.",
+          "tags": [
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            },
+            {
+              "label": "tough run",
+              "kind": "warn"
+            }
+          ],
+          "xmins_badge": {
+            "label": "ROTATION",
+            "kind": "warn",
+            "hint": "~55'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "BHA",
+              "home": false,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 16,
+              "opp": "NFO",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 4
+            },
+            {
+              "gw": 17,
+              "opp": "SUN",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "MCI",
+              "home": true,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 19,
+              "opp": "LEE",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 4
+            }
+          ]
         }
       ]
     },
     {
       "gw": 19,
-      "xi_expected": 59.77,
+      "xi_expected": 60.46,
       "free_transfers": 1,
       "hits": 0,
       "captain": {
@@ -6341,9 +6489,9 @@
           "price": 4.7,
           "code": 473284,
           "team_code": 88,
-          "next_gw_xp": 4.14,
+          "next_gw_xp": 4.13,
           "confidence": 0.82,
-          "horizon_xp": 22.93,
+          "horizon_xp": 22.86,
           "owned_by": 14.1,
           "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
           "tags": [
@@ -6405,6 +6553,85 @@
           ]
         },
         {
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
+          "pos": "DEF",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
           "id": 566,
           "name": "Silva",
           "team": "BOU",
@@ -6412,9 +6639,9 @@
           "price": 5.2,
           "code": 483067,
           "team_code": 91,
-          "next_gw_xp": 3.0,
+          "next_gw_xp": 3.01,
           "confidence": 0.82,
-          "horizon_xp": 27.35,
+          "horizon_xp": 27.49,
           "owned_by": 6.4,
           "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
           "tags": [
@@ -6555,30 +6782,34 @@
           ]
         },
         {
-          "id": 334,
-          "name": "Muharemović",
-          "team": "LEE",
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
           "pos": "DEF",
-          "price": 5.3,
-          "code": 522047,
-          "team_code": 2,
-          "next_gw_xp": 3.19,
-          "confidence": 0.82,
-          "horizon_xp": 25.45,
-          "owned_by": 11.6,
-          "rationale": "Nailed defender with elite defensive volume (10.4/90 → +2 most weeks) and in form (5.0).",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "elite DEFCON",
+              "label": "clean-sheet source",
               "kind": "good"
             },
             {
-              "label": "in form",
-              "kind": "good"
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
             }
           ],
           "xmins_badge": {
@@ -6589,15 +6820,15 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LIV",
+              "opp": "SUN",
               "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 16,
-              "opp": "FUL",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -6605,23 +6836,23 @@
             },
             {
               "gw": 17,
-              "opp": "AVL",
+              "opp": "MUN",
               "home": false,
-              "difficulty": 3,
+              "difficulty": 4,
               "att": 4,
-              "def": 2
+              "def": 3
             },
             {
               "gw": 18,
-              "opp": "HUL",
+              "opp": "NEW",
               "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "EVE",
+              "opp": "FUL",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -6630,41 +6861,53 @@
           ]
         },
         {
-          "id": 330,
-          "name": "Bogle",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 4.9,
-          "code": 226182,
-          "team_code": 2,
-          "next_gw_xp": 2.42,
-          "confidence": 0.9,
-          "horizon_xp": 22.1,
-          "owned_by": 11.9,
-          "rationale": "Nailed defender with projected 2.4 pts next GW.",
+          "id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
+          "pos": "MID",
+          "price": 7.9,
+          "code": 222531,
+          "team_code": 17,
+          "next_gw_xp": 6.78,
+          "confidence": 0.91,
+          "horizon_xp": 33.02,
+          "owned_by": 13.5,
+          "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
           "tags": [
             {
               "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~74'"
+            "hint": "~81'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "LIV",
+              "opp": "SUN",
               "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 16,
-              "opp": "FUL",
+              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -6672,23 +6915,23 @@
             },
             {
               "gw": 17,
-              "opp": "AVL",
+              "opp": "MUN",
               "home": false,
-              "difficulty": 3,
+              "difficulty": 4,
               "att": 4,
-              "def": 2
+              "def": 3
             },
             {
               "gw": 18,
-              "opp": "HUL",
+              "opp": "NEW",
               "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 19,
-              "opp": "EVE",
+              "opp": "FUL",
               "home": true,
               "difficulty": 2,
               "att": 3,
@@ -7086,42 +7329,103 @@
               "def": 2
             }
           ]
-        },
+        }
+      ],
+      "bench": [
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "team": "LEE",
-          "pos": "FWD",
-          "price": 6.2,
-          "code": 177815,
-          "team_code": 2,
-          "next_gw_xp": 3.33,
-          "confidence": 0.9,
-          "horizon_xp": 25.46,
-          "owned_by": 22.8,
-          "rationale": "Nailed forward with real underlying threat (0.57 xGI/90), on pens #1 and in form (6.6).",
+          "id": 109,
+          "name": "Verbruggen",
+          "team": "BHA",
+          "pos": "GKP",
+          "price": 4.8,
+          "code": 489639,
+          "team_code": 36,
+          "next_gw_xp": 3.61,
+          "confidence": 0.92,
+          "horizon_xp": 22.37,
+          "owned_by": 26.3,
+          "rationale": "Nailed keeper with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "high xGI",
-              "kind": "good"
-            },
-            {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "in form",
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~81'"
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 330,
+          "name": "Bogle",
+          "team": "LEE",
+          "pos": "DEF",
+          "price": 4.9,
+          "code": 226182,
+          "team_code": 2,
+          "next_gw_xp": 2.42,
+          "confidence": 0.9,
+          "horizon_xp": 22.1,
+          "owned_by": 11.9,
+          "rationale": "Nailed defender with projected 2.4 pts next GW.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~74'"
           },
           "fixtures": [
             {
@@ -7165,142 +7469,6 @@
               "def": 2
             }
           ]
-        }
-      ],
-      "bench": [
-        {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
-          "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
-          "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~73'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 16,
-              "opp": "AVL",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            },
-            {
-              "gw": 17,
-              "opp": "COV",
-              "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "IPS",
-              "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
-            },
-            {
-              "gw": 19,
-              "opp": "NEW",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            }
-          ]
-        },
-        {
-          "id": 112,
-          "name": "Van Hecke",
-          "team": "TOT",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 469142,
-          "team_code": 6,
-          "next_gw_xp": 4.09,
-          "confidence": 0.91,
-          "horizon_xp": 16.75,
-          "owned_by": 24.1,
-          "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
-          "tags": [
-            {
-              "label": "clean-sheet source",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~56'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 16,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "BOU",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "BHA",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 19,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            }
-          ]
         },
         {
           "id": 426,
@@ -7310,11 +7478,11 @@
           "price": 11.6,
           "code": 141746,
           "team_code": 1,
-          "next_gw_xp": 7.02,
+          "next_gw_xp": 7.15,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
           "tags": [
             {
               "label": "nailed",
@@ -7327,6 +7495,10 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -7378,18 +7550,18 @@
           ]
         },
         {
-          "id": 480,
-          "name": "Gibbs-White",
-          "team": "NFO",
-          "pos": "MID",
-          "price": 7.9,
-          "code": 222531,
-          "team_code": 17,
-          "next_gw_xp": 4.6,
-          "confidence": 0.91,
-          "horizon_xp": 22.47,
-          "owned_by": 13.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
+          "id": 249,
+          "name": "Barry",
+          "team": "EVE",
+          "pos": "FWD",
+          "price": 5.7,
+          "code": 586309,
+          "team_code": 11,
+          "next_gw_xp": 2.53,
+          "confidence": 0.87,
+          "horizon_xp": 17.92,
+          "owned_by": 10.8,
+          "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.74 xGI/90), on pens #1, in form (5.0) and despite a tough run.",
           "tags": [
             {
               "label": "high xGI",
@@ -7402,6 +7574,10 @@
             {
               "label": "in form",
               "kind": "good"
+            },
+            {
+              "label": "tough run",
+              "kind": "warn"
             }
           ],
           "xmins_badge": {
@@ -7412,43 +7588,43 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "SUN",
+              "opp": "BHA",
               "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
             },
             {
               "gw": 16,
-              "opp": "EVE",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            },
-            {
-              "gw": 17,
-              "opp": "MUN",
+              "opp": "NFO",
               "home": false,
               "difficulty": 4,
               "att": 4,
+              "def": 4
+            },
+            {
+              "gw": 17,
+              "opp": "SUN",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
               "def": 3
             },
             {
               "gw": 18,
-              "opp": "NEW",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
+              "opp": "MCI",
+              "home": true,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
             },
             {
               "gw": 19,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "opp": "LEE",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 4
             }
           ]
         }
@@ -7456,10 +7632,89 @@
     },
     {
       "gw": 20,
-      "xi_expected": 60.02,
+      "xi_expected": 65.29,
       "free_transfers": 2,
       "hits": 0,
       "captain": {
+        "id": 480,
+        "name": "Gibbs-White",
+        "team": "NFO",
+        "pos": "MID",
+        "price": 7.9,
+        "code": 222531,
+        "team_code": 17,
+        "next_gw_xp": 6.78,
+        "confidence": 0.91,
+        "horizon_xp": 33.02,
+        "owned_by": 13.5,
+        "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
+        "tags": [
+          {
+            "label": "nailed",
+            "kind": "good"
+          },
+          {
+            "label": "high xGI",
+            "kind": "good"
+          },
+          {
+            "label": "set-pieces",
+            "kind": "info"
+          },
+          {
+            "label": "in form",
+            "kind": "good"
+          }
+        ],
+        "xmins_badge": {
+          "label": "NAILED",
+          "kind": "good",
+          "hint": "~81'"
+        },
+        "fixtures": [
+          {
+            "gw": 15,
+            "opp": "SUN",
+            "home": false,
+            "difficulty": 1,
+            "att": 1,
+            "def": 1
+          },
+          {
+            "gw": 16,
+            "opp": "EVE",
+            "home": true,
+            "difficulty": 2,
+            "att": 3,
+            "def": 2
+          },
+          {
+            "gw": 17,
+            "opp": "MUN",
+            "home": false,
+            "difficulty": 4,
+            "att": 4,
+            "def": 3
+          },
+          {
+            "gw": 18,
+            "opp": "NEW",
+            "home": false,
+            "difficulty": 4,
+            "att": 4,
+            "def": 3
+          },
+          {
+            "gw": 19,
+            "opp": "FUL",
+            "home": true,
+            "difficulty": 2,
+            "att": 3,
+            "def": 2
+          }
+        ]
+      },
+      "vice": {
         "id": 379,
         "name": "Isak",
         "team": "LIV",
@@ -7538,111 +7793,115 @@
           }
         ]
       },
-      "vice": {
-        "id": 366,
-        "name": "Wirtz",
-        "team": "LIV",
-        "pos": "MID",
-        "price": 7.9,
-        "code": 494595,
-        "team_code": 14,
-        "next_gw_xp": 4.46,
-        "confidence": 0.89,
-        "horizon_xp": 30.67,
-        "owned_by": 32.2,
-        "rationale": "Nailed midfielder with real underlying threat (0.44 xGI/90), on FK #2, in form (9.2) and a soft fixture run.",
-        "tags": [
-          {
-            "label": "nailed",
-            "kind": "good"
-          },
-          {
-            "label": "set-pieces",
-            "kind": "info"
-          },
-          {
-            "label": "in form",
-            "kind": "good"
-          },
-          {
-            "label": "template",
-            "kind": "info"
-          },
-          {
-            "label": "soft fixtures",
-            "kind": "good"
-          }
-        ],
-        "xmins_badge": {
-          "label": "NAILED",
-          "kind": "good",
-          "hint": "~81'"
-        },
-        "fixtures": [
-          {
-            "gw": 15,
-            "opp": "LEE",
-            "home": true,
-            "difficulty": 2,
-            "att": 3,
-            "def": 2
-          },
-          {
-            "gw": 16,
-            "opp": "TOT",
-            "home": true,
-            "difficulty": 2,
-            "att": 3,
-            "def": 2
-          },
-          {
-            "gw": 17,
-            "opp": "HUL",
-            "home": false,
-            "difficulty": 1,
-            "att": 1,
-            "def": 1
-          },
-          {
-            "gw": 18,
-            "opp": "AVL",
-            "home": false,
-            "difficulty": 4,
-            "att": 4,
-            "def": 3
-          },
-          {
-            "gw": 19,
-            "opp": "COV",
-            "home": true,
-            "difficulty": 1,
-            "att": 1,
-            "def": 1
-          }
-        ]
-      },
       "transfers_in": [
         {
-          "id": 173,
-          "name": "Thomas",
-          "team": "COV",
+          "id": 469,
+          "name": "N.Williams",
+          "team": "NFO",
           "pos": "DEF",
-          "price": 4.0,
-          "code": 461102,
-          "team_code": 9,
-          "next_gw_xp": 4.02,
-          "confidence": 0.79,
-          "horizon_xp": 21.0,
-          "owned_by": 6.5,
-          "rationale": "Nailed defender with strong clean-sheet odds, elite defensive volume (10.7/90 → +2 most weeks) and despite a tough run.",
+          "price": 4.8,
+          "code": 215136,
+          "team_code": 17,
+          "next_gw_xp": 5.21,
+          "confidence": 0.91,
+          "horizon_xp": 25.33,
+          "owned_by": 4.5,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "elite DEFCON",
+              "label": "clean-sheet source",
               "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 183,
+          "name": "Rudoni",
+          "team": "COV",
+          "pos": "MID",
+          "price": 5.0,
+          "code": 480457,
+          "team_code": 9,
+          "next_gw_xp": 4.12,
+          "confidence": 0.8,
+          "horizon_xp": 23.22,
+          "owned_by": 3.4,
+          "rationale": "Nailed midfielder with real underlying threat (0.46 xGI/90), on pens #1, FK #1, corners #1, in form (6.4) and despite a tough run.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
             },
             {
               "label": "tough run",
@@ -7652,7 +7911,7 @@
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~79'"
+            "hint": "~81'"
           },
           "fixtures": [
             {
@@ -7696,159 +7955,9 @@
               "def": 5
             }
           ]
-        },
-        {
-          "id": 304,
-          "name": "O'Shea",
-          "team": "IPS",
-          "pos": "DEF",
-          "price": 3.9,
-          "code": 216616,
-          "team_code": 40,
-          "next_gw_xp": 3.43,
-          "confidence": 0.91,
-          "horizon_xp": 16.94,
-          "owned_by": 2.5,
-          "rationale": "Nailed defender with elite defensive volume (10.1/90 → +2 most weeks) and despite a tough run.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "elite DEFCON",
-              "kind": "good"
-            },
-            {
-              "label": "tough run",
-              "kind": "warn"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~80'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "NEW",
-              "home": true,
-              "difficulty": 4,
-              "att": 3,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "BHA",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 17,
-              "opp": "BRE",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 18,
-              "opp": "CHE",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 19,
-              "opp": "ARS",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            }
-          ]
         }
       ],
       "transfers_out": [
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "team": "LEE",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 522047,
-          "team_code": 2,
-          "next_gw_xp": 3.19,
-          "confidence": 0.82,
-          "horizon_xp": 25.45,
-          "owned_by": 11.6,
-          "rationale": "Nailed defender with elite defensive volume (10.4/90 → +2 most weeks) and in form (5.0).",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "elite DEFCON",
-              "kind": "good"
-            },
-            {
-              "label": "in form",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~80'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            },
-            {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "EVE",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
         {
           "id": 330,
           "name": "Bogle",
@@ -7915,37 +8024,47 @@
               "def": 2
             }
           ]
-        }
-      ],
-      "starting": [
+        },
         {
-          "id": 28,
-          "name": "Martinez",
-          "team": "CHE",
-          "pos": "GKP",
-          "price": 4.9,
-          "code": 98980,
-          "team_code": 8,
-          "next_gw_xp": 1.86,
+          "id": 68,
+          "name": "Tavernier",
+          "team": "BOU",
+          "pos": "MID",
+          "price": 7.0,
+          "code": 201658,
+          "team_code": 91,
+          "next_gw_xp": 3.51,
           "confidence": 0.9,
-          "horizon_xp": 19.86,
-          "owned_by": 3.1,
-          "rationale": "Nailed keeper with projected 1.9 pts next GW.",
+          "horizon_xp": 29.23,
+          "owned_by": 38.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.62 xGI/90) and on FK #1, corners #1.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
+            },
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
             }
           ],
           "xmins_badge": {
             "label": "NAILED",
             "kind": "good",
-            "hint": "~73'"
+            "hint": "~74'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "MCI",
+              "opp": "ARS",
               "home": false,
               "difficulty": 5,
               "att": 5,
@@ -7953,35 +8072,108 @@
             },
             {
               "gw": 16,
-              "opp": "AVL",
+              "opp": "COV",
               "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "COV",
+              "opp": "TOT",
               "home": false,
-              "difficulty": 2,
-              "att": 1,
-              "def": 2
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
             },
             {
               "gw": 18,
-              "opp": "IPS",
+              "opp": "CRY",
               "home": false,
-              "difficulty": 2,
+              "difficulty": 1,
               "att": 1,
-              "def": 2
+              "def": 1
             },
             {
               "gw": 19,
-              "opp": "NEW",
+              "opp": "AVL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        }
+      ],
+      "starting": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "team": "HUL",
+          "pos": "GKP",
+          "price": 4.7,
+          "code": 473284,
+          "team_code": 88,
+          "next_gw_xp": 4.13,
+          "confidence": 0.82,
+          "horizon_xp": 22.86,
+          "owned_by": 14.1,
+          "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "TOT",
               "home": true,
               "difficulty": 3,
               "att": 3,
               "def": 3
+            },
+            {
+              "gw": 16,
+              "opp": "MCI",
+              "home": false,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 17,
+              "opp": "LIV",
+              "home": true,
+              "difficulty": 4,
+              "att": 4,
+              "def": 5
+            },
+            {
+              "gw": 18,
+              "opp": "LEE",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             }
           ]
         },
@@ -8061,105 +8253,34 @@
           ]
         },
         {
-          "id": 173,
-          "name": "Thomas",
-          "team": "COV",
+          "id": 472,
+          "name": "Murillo",
+          "team": "NFO",
           "pos": "DEF",
-          "price": 4.0,
-          "code": 461102,
-          "team_code": 9,
-          "next_gw_xp": 4.02,
-          "confidence": 0.79,
-          "horizon_xp": 21.0,
-          "owned_by": 6.5,
-          "rationale": "Nailed defender with strong clean-sheet odds, elite defensive volume (10.7/90 → +2 most weeks) and despite a tough run.",
+          "price": 5.5,
+          "code": 575476,
+          "team_code": 17,
+          "next_gw_xp": 5.47,
+          "confidence": 0.88,
+          "horizon_xp": 27.1,
+          "owned_by": 1.9,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "elite DEFCON",
+              "label": "clean-sheet source",
               "kind": "good"
             },
             {
-              "label": "tough run",
-              "kind": "warn"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~79'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "AVL",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
+              "label": "set-pieces",
+              "kind": "info"
             },
             {
-              "gw": 16,
-              "opp": "BOU",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 4
-            },
-            {
-              "gw": 17,
-              "opp": "CHE",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 18,
-              "opp": "BRE",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 19,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            }
-          ]
-        },
-        {
-          "id": 304,
-          "name": "O'Shea",
-          "team": "IPS",
-          "pos": "DEF",
-          "price": 3.9,
-          "code": 216616,
-          "team_code": 40,
-          "next_gw_xp": 3.43,
-          "confidence": 0.91,
-          "horizon_xp": 16.94,
-          "owned_by": 2.5,
-          "rationale": "Nailed defender with elite defensive volume (10.1/90 → +2 most weeks) and despite a tough run.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "elite DEFCON",
-              "kind": "good"
-            },
-            {
-              "label": "tough run",
-              "kind": "warn"
+              "label": "differential",
+              "kind": "info"
             }
           ],
           "xmins_badge": {
@@ -8170,74 +8291,7 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "NEW",
-              "home": true,
-              "difficulty": 4,
-              "att": 3,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "BHA",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 17,
-              "opp": "BRE",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 18,
-              "opp": "CHE",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 19,
-              "opp": "ARS",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            }
-          ]
-        },
-        {
-          "id": 112,
-          "name": "Van Hecke",
-          "team": "TOT",
-          "pos": "DEF",
-          "price": 5.3,
-          "code": 469142,
-          "team_code": 6,
-          "next_gw_xp": 4.09,
-          "confidence": 0.91,
-          "horizon_xp": 16.75,
-          "owned_by": 24.1,
-          "rationale": "Likely-starting defender (rotation risk) with strong clean-sheet odds and a genuine attacking threat from the back.",
-          "tags": [
-            {
-              "label": "clean-sheet source",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~56'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "HUL",
+              "opp": "SUN",
               "home": false,
               "difficulty": 1,
               "att": 1,
@@ -8245,51 +8299,130 @@
             },
             {
               "gw": 16,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             },
             {
               "gw": 17,
-              "opp": "BOU",
-              "home": true,
+              "opp": "MUN",
+              "home": false,
               "difficulty": 4,
               "att": 4,
               "def": 3
             },
             {
               "gw": 18,
-              "opp": "BHA",
-              "home": true,
+              "opp": "NEW",
+              "home": false,
               "difficulty": 4,
               "att": 4,
               "def": 3
             },
             {
               "gw": 19,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
         {
-          "id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
-          "pos": "MID",
-          "price": 11.6,
-          "code": 141746,
-          "team_code": 1,
-          "next_gw_xp": 7.02,
+          "id": 469,
+          "name": "N.Williams",
+          "team": "NFO",
+          "pos": "DEF",
+          "price": 4.8,
+          "code": 215136,
+          "team_code": 17,
+          "next_gw_xp": 5.21,
           "confidence": 0.91,
-          "horizon_xp": 31.37,
-          "owned_by": 19.5,
-          "rationale": "Nailed midfielder with real underlying threat (0.63 xGI/90) and on pens #1, FK #1, corners #1.",
+          "horizon_xp": 25.33,
+          "owned_by": 4.5,
+          "rationale": "Nailed defender with strong clean-sheet odds and a genuine attacking threat from the back.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "clean-sheet source",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
+          "pos": "MID",
+          "price": 7.9,
+          "code": 222531,
+          "team_code": 17,
+          "next_gw_xp": 6.78,
+          "confidence": 0.91,
+          "horizon_xp": 33.02,
+          "owned_by": 13.5,
+          "rationale": "Nailed midfielder with real underlying threat (0.61 xGI/90), on pens #1, FK #1 and in form (6.4).",
           "tags": [
             {
               "label": "nailed",
@@ -8302,6 +8435,89 @@
             {
               "label": "set-pieces",
               "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "SUN",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 16,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 17,
+              "opp": "MUN",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "NEW",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "FUL",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 426,
+          "name": "B.Fernandes",
+          "team": "MUN",
+          "pos": "MID",
+          "price": 11.6,
+          "code": 141746,
+          "team_code": 1,
+          "next_gw_xp": 7.15,
+          "confidence": 0.91,
+          "horizon_xp": 32.07,
+          "owned_by": 19.6,
+          "rationale": "Nailed midfielder with real underlying threat (0.64 xGI/90), on pens #1, FK #1, corners #1 and in form (6.6).",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
             }
           ],
           "xmins_badge": {
@@ -8436,85 +8652,6 @@
           ]
         },
         {
-          "id": 68,
-          "name": "Tavernier",
-          "team": "BOU",
-          "pos": "MID",
-          "price": 7.0,
-          "code": 201658,
-          "team_code": 91,
-          "next_gw_xp": 3.51,
-          "confidence": 0.9,
-          "horizon_xp": 29.23,
-          "owned_by": 38.6,
-          "rationale": "Nailed midfielder with real underlying threat (0.62 xGI/90) and on FK #1, corners #1.",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "high xGI",
-              "kind": "good"
-            },
-            {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "template",
-              "kind": "info"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~74'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "ARS",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
-            },
-            {
-              "gw": 16,
-              "opp": "COV",
-              "home": true,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 17,
-              "opp": "TOT",
-              "home": false,
-              "difficulty": 4,
-              "att": 4,
-              "def": 3
-            },
-            {
-              "gw": 18,
-              "opp": "CRY",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "AVL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
-        {
           "id": 154,
           "name": "Palmer",
           "team": "CHE",
@@ -8586,21 +8723,21 @@
           ]
         },
         {
-          "id": 480,
-          "name": "Gibbs-White",
-          "team": "NFO",
+          "id": 183,
+          "name": "Rudoni",
+          "team": "COV",
           "pos": "MID",
-          "price": 7.9,
-          "code": 222531,
-          "team_code": 17,
-          "next_gw_xp": 4.6,
-          "confidence": 0.91,
-          "horizon_xp": 22.47,
-          "owned_by": 13.4,
-          "rationale": "Likely-starting midfielder (rotation risk) with real underlying threat (0.60 xGI/90), on pens #1, FK #1 and in form (5.6).",
+          "price": 5.0,
+          "code": 480457,
+          "team_code": 9,
+          "next_gw_xp": 4.12,
+          "confidence": 0.8,
+          "horizon_xp": 23.22,
+          "owned_by": 3.4,
+          "rationale": "Nailed midfielder with real underlying threat (0.46 xGI/90), on pens #1, FK #1, corners #1, in form (6.4) and despite a tough run.",
           "tags": [
             {
-              "label": "high xGI",
+              "label": "nailed",
               "kind": "good"
             },
             {
@@ -8610,53 +8747,61 @@
             {
               "label": "in form",
               "kind": "good"
+            },
+            {
+              "label": "differential",
+              "kind": "info"
+            },
+            {
+              "label": "tough run",
+              "kind": "warn"
             }
           ],
           "xmins_badge": {
-            "label": "ROTATION",
-            "kind": "warn",
-            "hint": "~55'"
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~81'"
           },
           "fixtures": [
             {
               "gw": 15,
-              "opp": "SUN",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
+              "opp": "AVL",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
+              "def": 3
             },
             {
               "gw": 16,
-              "opp": "EVE",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "opp": "BOU",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 4
             },
             {
               "gw": 17,
-              "opp": "MUN",
-              "home": false,
+              "opp": "CHE",
+              "home": true,
               "difficulty": 4,
               "att": 4,
-              "def": 3
+              "def": 5
             },
             {
               "gw": 18,
-              "opp": "NEW",
-              "home": false,
+              "opp": "BRE",
+              "home": true,
               "difficulty": 4,
               "att": 4,
-              "def": 3
+              "def": 5
             },
             {
               "gw": 19,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
+              "opp": "LIV",
+              "home": false,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
             }
           ]
         },
@@ -8738,29 +8883,108 @@
               "def": 1
             }
           ]
+        },
+        {
+          "id": 249,
+          "name": "Barry",
+          "team": "EVE",
+          "pos": "FWD",
+          "price": 5.7,
+          "code": 586309,
+          "team_code": 11,
+          "next_gw_xp": 2.53,
+          "confidence": 0.87,
+          "horizon_xp": 17.92,
+          "owned_by": 10.8,
+          "rationale": "Likely-starting forward (rotation risk) with real underlying threat (0.74 xGI/90), on pens #1, in form (5.0) and despite a tough run.",
+          "tags": [
+            {
+              "label": "high xGI",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "in form",
+              "kind": "good"
+            },
+            {
+              "label": "tough run",
+              "kind": "warn"
+            }
+          ],
+          "xmins_badge": {
+            "label": "ROTATION",
+            "kind": "warn",
+            "hint": "~55'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "BHA",
+              "home": false,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 16,
+              "opp": "NFO",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 4
+            },
+            {
+              "gw": 17,
+              "opp": "SUN",
+              "home": true,
+              "difficulty": 3,
+              "att": 3,
+              "def": 3
+            },
+            {
+              "gw": 18,
+              "opp": "MCI",
+              "home": true,
+              "difficulty": 5,
+              "att": 5,
+              "def": 5
+            },
+            {
+              "gw": 19,
+              "opp": "LEE",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 4
+            }
+          ]
         }
       ],
       "bench": [
         {
-          "id": 572,
-          "name": "Tzolakis",
-          "team": "HUL",
+          "id": 109,
+          "name": "Verbruggen",
+          "team": "BHA",
           "pos": "GKP",
-          "price": 4.7,
-          "code": 473284,
-          "team_code": 88,
-          "next_gw_xp": 4.14,
-          "confidence": 0.82,
-          "horizon_xp": 22.93,
-          "owned_by": 14.1,
-          "rationale": "Nailed keeper with strong clean-sheet odds and in form (6.2).",
+          "price": 4.8,
+          "code": 489639,
+          "team_code": 36,
+          "next_gw_xp": 3.61,
+          "confidence": 0.92,
+          "horizon_xp": 22.37,
+          "owned_by": 26.3,
+          "rationale": "Nailed keeper with strong clean-sheet odds and a soft fixture run.",
           "tags": [
             {
               "label": "nailed",
               "kind": "good"
             },
             {
-              "label": "in form",
+              "label": "soft fixtures",
               "kind": "good"
             }
           ],
@@ -8772,43 +8996,122 @@
           "fixtures": [
             {
               "gw": 15,
-              "opp": "TOT",
+              "opp": "EVE",
               "home": true,
-              "difficulty": 3,
+              "difficulty": 2,
               "att": 3,
-              "def": 3
+              "def": 2
             },
             {
               "gw": 16,
-              "opp": "MCI",
-              "home": false,
-              "difficulty": 5,
-              "att": 5,
-              "def": 5
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
             },
             {
               "gw": 17,
-              "opp": "LIV",
-              "home": true,
-              "difficulty": 4,
-              "att": 4,
-              "def": 5
-            },
-            {
-              "gw": 18,
-              "opp": "LEE",
-              "home": true,
-              "difficulty": 3,
-              "att": 3,
-              "def": 3
-            },
-            {
-              "gw": 19,
-              "opp": "SUN",
+              "opp": "FUL",
               "home": false,
               "difficulty": 1,
               "att": 1,
               "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            }
+          ]
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "team": "BHA",
+          "pos": "DEF",
+          "price": 5.6,
+          "code": 465730,
+          "team_code": 36,
+          "next_gw_xp": 4.76,
+          "confidence": 0.83,
+          "horizon_xp": 30.71,
+          "owned_by": 52.1,
+          "rationale": "Nailed defender with strong clean-sheet odds, a genuine attacking threat from the back and a soft fixture run.",
+          "tags": [
+            {
+              "label": "nailed",
+              "kind": "good"
+            },
+            {
+              "label": "set-pieces",
+              "kind": "info"
+            },
+            {
+              "label": "template",
+              "kind": "info"
+            },
+            {
+              "label": "soft fixtures",
+              "kind": "good"
+            }
+          ],
+          "xmins_badge": {
+            "label": "NAILED",
+            "kind": "good",
+            "hint": "~80'"
+          },
+          "fixtures": [
+            {
+              "gw": 15,
+              "opp": "EVE",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
+            },
+            {
+              "gw": 16,
+              "opp": "IPS",
+              "home": true,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 17,
+              "opp": "FUL",
+              "home": false,
+              "difficulty": 1,
+              "att": 1,
+              "def": 1
+            },
+            {
+              "gw": 18,
+              "opp": "TOT",
+              "home": false,
+              "difficulty": 4,
+              "att": 4,
+              "def": 3
+            },
+            {
+              "gw": 19,
+              "opp": "MUN",
+              "home": true,
+              "difficulty": 2,
+              "att": 3,
+              "def": 2
             }
           ]
         },
@@ -8820,9 +9123,9 @@
           "price": 5.2,
           "code": 483067,
           "team_code": 91,
-          "next_gw_xp": 3.0,
+          "next_gw_xp": 3.01,
           "confidence": 0.82,
-          "horizon_xp": 27.35,
+          "horizon_xp": 27.49,
           "owned_by": 6.4,
           "rationale": "Nailed defender with elite defensive volume (10.5/90 → +2 most weeks) and in form (5.0).",
           "tags": [
@@ -8959,85 +9262,6 @@
             {
               "gw": 19,
               "opp": "AVL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            }
-          ]
-        },
-        {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "team": "LEE",
-          "pos": "FWD",
-          "price": 6.2,
-          "code": 177815,
-          "team_code": 2,
-          "next_gw_xp": 3.33,
-          "confidence": 0.9,
-          "horizon_xp": 25.46,
-          "owned_by": 22.8,
-          "rationale": "Nailed forward with real underlying threat (0.57 xGI/90), on pens #1 and in form (6.6).",
-          "tags": [
-            {
-              "label": "nailed",
-              "kind": "good"
-            },
-            {
-              "label": "high xGI",
-              "kind": "good"
-            },
-            {
-              "label": "set-pieces",
-              "kind": "info"
-            },
-            {
-              "label": "in form",
-              "kind": "good"
-            }
-          ],
-          "xmins_badge": {
-            "label": "NAILED",
-            "kind": "good",
-            "hint": "~81'"
-          },
-          "fixtures": [
-            {
-              "gw": 15,
-              "opp": "LIV",
-              "home": false,
-              "difficulty": 4,
-              "att": 5,
-              "def": 4
-            },
-            {
-              "gw": 16,
-              "opp": "FUL",
-              "home": true,
-              "difficulty": 2,
-              "att": 3,
-              "def": 2
-            },
-            {
-              "gw": 17,
-              "opp": "AVL",
-              "home": false,
-              "difficulty": 3,
-              "att": 4,
-              "def": 2
-            },
-            {
-              "gw": 18,
-              "opp": "HUL",
-              "home": false,
-              "difficulty": 1,
-              "att": 1,
-              "def": 1
-            },
-            {
-              "gw": 19,
-              "opp": "EVE",
               "home": true,
               "difficulty": 2,
               "att": 3,
