@@ -329,8 +329,13 @@ def run(
         from gaffer.ai import news as news_mod
         from gaffer.ai import verdict as verdict_mod
 
-        v = verdict_mod.generate()
-        log["verdict"] = v["source"]
+        # The verdict narrates one manager's week; a generic (public) build has
+        # no manager and publishes none (gaffer.privacy).
+        if settings.personalised:
+            v = verdict_mod.generate()
+            log["verdict"] = v["source"]
+        else:
+            log["verdict"] = "skipped (generic build)"
         clubs = [(r["name"], r["short"])
                  for r in conn.execute("SELECT name, short FROM teams")]
         n = news_mod.generate(clubs=clubs)
@@ -344,7 +349,8 @@ def run(
         log["state_saved"] = "skipped (dry run)"
     else:
         try:
-            log["state_saved"] = persist.dump(conn)
+            log["state_saved"] = persist.dump(
+                conn, include_manager_state=settings.personalised)
         except Exception as exc:                              # noqa: BLE001
             log["state_saved"] = f"FAILED {type(exc).__name__}: {exc}"
 

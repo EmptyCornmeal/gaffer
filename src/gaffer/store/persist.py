@@ -42,7 +42,7 @@ from collections.abc import Iterable, Mapping
 from pathlib import Path
 from typing import Any
 
-from gaffer import config
+from gaffer import config, privacy
 from gaffer.store import db
 
 
@@ -161,13 +161,22 @@ def _compact(rows: Iterable[Mapping[str, Any]], spec: Spec) -> list[dict]:
     return list(best.values())
 
 
-def dump(conn: sqlite3.Connection, base: Path | None = None) -> dict[str, int]:
-    """Write the persisted tables out. Returns rows written per file."""
+def dump(conn: sqlite3.Connection, base: Path | None = None, *,
+         include_manager_state: bool = True) -> dict[str, int]:
+    """Write the persisted tables out. Returns rows written per file.
+
+    ``include_manager_state=False`` is the public (generic) build: the per-entry
+    tables -- what one manager was advised, and how his gameweeks scored -- are
+    not written at all, so they can never be committed to the public repository
+    (see gaffer.privacy). ``projections.ndjson`` is public and always written.
+    """
     out_dir = state_dir(base)
     out_dir.mkdir(parents=True, exist_ok=True)
     written: dict[str, int] = {}
     current_gw = _current_gw(conn)
     for spec in SPECS:
+        if not include_manager_state and spec.table in privacy.MANAGER_TABLES:
+            continue
         try:
             rows = [dict(r) for r in conn.execute(f"SELECT * FROM {spec.table}")]
         except sqlite3.Error:

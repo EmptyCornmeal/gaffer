@@ -446,6 +446,23 @@ def test_pipeline_labels_a_generic_build(stub_pipeline, monkeypatch):
     assert meta["entry_id"] is None
 
 
+def test_a_generic_build_publishes_no_manager_data(stub_pipeline, monkeypatch):
+    """Privacy. The public refresh runs the generic build, so it must write no
+    manager artifact, no personal meta field and no per-entry state."""
+    from gaffer import privacy
+
+    root = stub_pipeline
+    monkeypatch.delenv("GAFFER_ENTRY_ID", raising=False)
+    monkeypatch.delenv("GAFFER_LEAGUE_IDS", raising=False)
+    pipeline.run(fast=True, horizon=2, now=PRE_GW1)
+    data = root / "data"
+    for name in privacy.MANAGER_ARTIFACTS:
+        assert not (data / name).exists(), f"a generic build wrote {name}"
+    for name in privacy.MANAGER_STATE:
+        assert not (data / "state" / name).exists(), f"a generic build wrote {name}"
+    assert privacy.check_data_dir(data) == []
+
+
 def test_the_meta_export_carries_the_evidence_for_refusing_the_blend(conn):
     """`build_meta` is an ALLOWLIST. A key the projection layer stamps and
     this list does not name never reaches `meta.json` at all, so the evidence

@@ -27,13 +27,9 @@ concurrency:
 
 env:
   PYTHONUTF8: '1'
-  # Public FPL identifiers, so the contract checks the entry the artifacts were
-  # built for. Deliberately not secrets — both are readable from the site.
-  GAFFER_ENTRY_ID: '1066421'
-  # Must match refresh.yml: the contract checks the artifacts against the
-  # entry and leagues they were built for, so a mismatch here fails CI on
-  # data that is perfectly correct.
-  GAFFER_LEAGUE_IDS: '271619,733241'
+  # PRIVACY. No real entry or league id here: the committed artifacts are a
+  # GENERIC build (see refresh.yml), and the contract checks them as one.
+  # Tests that need an id set a fake one themselves.
 
 jobs:
   backend:
@@ -83,6 +79,9 @@ jobs:
       - name: Artifact contract — published web/public/data/
         run: python -m gaffer.contract --data-dir web/public/data --max-age-hours 8760
 
+      - name: Privacy gate — no manager data committed
+        run: python -m gaffer.privacy --data-dir data --data-dir web/public/data --tracked
+
       - name: Artifact mirrors agree
         run: |
           for f in data/*.json; do
@@ -97,7 +96,7 @@ jobs:
 
       - name: CLI entry points
         run: |
-          for m in pipeline contract backtest fitting notify season deps mcp_server; do
+          for m in pipeline contract privacy backtest fitting notify season deps mcp_server; do
             python -m gaffer.$m --help > /dev/null || { echo "::error::gaffer.$m --help failed"; exit 1; }
           done
           python scripts/verify.py --help > /dev/null

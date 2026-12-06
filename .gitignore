@@ -37,3 +37,24 @@ web/shots/
 web/.audit-shots/
 
 web/shot*.mjs
+
+# PRIVACY -- manager artifacts are never committed. The public refresh runs a
+# generic build that does not write them; a personalised build on a private
+# machine does, and they stay local. `python -m gaffer.privacy --tracked`
+# enforces this in CI and before every scheduled commit.
+data/my_team.json
+data/plan.json
+data/strategy.json
+data/decision.json
+data/live.json
+data/review.json
+data/verdict.json
+web/public/data/my_team.json
+web/public/data/plan.json
+web/public/data/strategy.json
+web/public/data/decision.json
+web/public/data/live.json
+web/public/data/review.json
+web/public/data/verdict.json
+data/state/decisions.ndjson
+data/state/reviews.ndjson

@@ -36,19 +36,12 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Public FPL identifiers — deliberately NOT secrets. Without these the
-  # pipeline resolves entry_id=None and publishes a generic build that looks
-  # personalised.
-  GAFFER_ENTRY_ID: '1066421'
-  # 271619 is the 7-man mini-league; 733241 is Dale Fantasy Football (25
-  # members). Added 2026-08-31 on an explicit decision: it switches on
-  # multileague.py, which quantifies each league's stake in a move and
-  # surfaces the conflict when they disagree, and which could never fire
-  # with a single league. It also means colleagues' entry names and scores
-  # appear on the public site -- that was the trade, and it was accepted.
-  # strategy.MAX_LEAGUES caps analysis at 6; league.COHORT_LIMIT caps rival
-  # picks at 50 per league, so 25 members is fetched whole.
-  GAFFER_LEAGUE_IDS: '271619,733241'
+  # PRIVACY. No entry or league id is configured here, on purpose: this
+  # workflow publishes to a public repository and a public site, so it runs
+  # the pipeline's GENERIC build (meta.build_mode = 'generic'), which writes no
+  # manager artifact and no personal field. `python -m gaffer.privacy` below
+  # fails the publish if any of it comes back. Personalised builds run on a
+  # private machine only. Do not add GAFFER_ENTRY_ID / GAFFER_LEAGUE_IDS here.
   PYTHONUTF8: '1'
   # Paid AI narration is OPT-IN. The ANTHROPIC_API_KEY secret below is passed to
   # the pipeline, but a key is not consent to spend: without this flag the
@@ -208,14 +201,24 @@ jobs:
           echo "::warning title=Advisory checks failed::Interface ergonomics regressed. Publishing continued deliberately -- see the 'Interface ergonomics' step. Fix it before it reaches a hard cap."
 
       - name: Stage artifacts for the front-end
+        # Remove the manager artifacts from the served tree first, so a stale
+        # copy can never ride along, then copy what the generic build made.
         run: |
           mkdir -p web/public/data
+          for f in my_team plan strategy decision live review verdict; do
+            rm -f "web/public/data/$f.json"
+          done
           cp data/*.json web/public/data/
 
       - name: Re-validate the staged copy
         # The staged copy is what the site actually serves; a wrong cp target is
         # one of the failure modes this workflow exists to catch.
         run: python -m gaffer.contract --data-dir web/public/data
+
+      - name: Privacy gate (no manager data in the public build)
+        # Blocking. Fails if any manager artifact or personal meta field is in
+        # either published tree, or if git tracks a manager file.
+        run: python -m gaffer.privacy --data-dir data --data-dir web/public/data --tracked
 
       - name: Commit + push if data changed
         id: commit
@@ -224,6 +227,8 @@ jobs:
             git config user.name  "gaffer-bot"
             git config user.email "gaffer-bot@users.noreply.github.com"
             git add data web/public/data
+            # Last line of defence: nothing personal is about to be committed.
+            python -m gaffer.privacy --staged
             git commit -m "data: scheduled refresh $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

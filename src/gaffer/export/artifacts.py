@@ -12,7 +12,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from gaffer import config, schedule
+from gaffer import config, privacy, schedule
 from gaffer.io import write_json_atomic
 from gaffer.model import rationale
 from gaffer.model.projection import shrunk_defcon90
@@ -247,6 +247,12 @@ def build_meta(
     meta["build_mode"] = settings.build_mode
     meta["entry_id"] = settings.entry_id
     meta["league_ids"] = list(settings.league_ids)
+    # A generic build is the public one. Whatever the database holds about an
+    # account, none of it is published (see gaffer.privacy).
+    if not settings.personalised:
+        meta["league_ids"] = []
+        for k in privacy.PERSONAL_META_FIELDS:
+            meta[k] = None
     # P0.6 -- publish the freshness POLICY, so the site stops inventing its own.
     #
     # `gaffer.schedule` already knows how old a publish may be, per window, and
@@ -1201,6 +1207,13 @@ def write_all(
     # stamped in `meta.json` alone and the contract cross-checks the rest against
     # it. Without this a stale artifact from a previous season parses cleanly and
     # renders as current.
+    # Privacy. A generic build is the public one and describes no manager, so
+    # it writes none of the manager artifacts -- not even an empty shell, which
+    # the site and the contract already treat as "absent". gaffer.privacy is
+    # the gate that holds this.
+    if not settings.personalised:
+        for name in privacy.MANAGER_ARTIFACTS:
+            artifacts.pop(name, None)
     stamped = db.get_meta(conn, "season") or config.SEASON
     for blob in artifacts.values():
         if isinstance(blob, dict) and "season" not in blob:

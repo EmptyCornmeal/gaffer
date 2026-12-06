@@ -21,20 +21,20 @@
 
 [fpl]
 # Your FPL entry (team) id. Find it in the URL of your points page:
-#   https://fantasy.premierleague.com/entry/1066421/event/1
+#   https://fantasy.premierleague.com/entry/123456/event/1
 #                                          ^^^^^^^
 # Env var: GAFFER_ENTRY_ID
 #
 # Leave unset to generate a deliberately *generic* build. The pipeline stamps
 # meta.build_mode = "generic" so a non-personalised squad can never be mistaken
 # for one built around your team.
-entry_id = 1066421
+entry_id = 123456
 
 # Classic mini-leagues to track. Always a LIST — Gaffer supports many leagues and
 # nothing may assume a single entry. Find the id in your league's URL:
-#   https://fantasy.premierleague.com/leagues/271619/standings/c
+#   https://fantasy.premierleague.com/leagues/654321/standings/c
 #                                             ^^^^^^
-# Env var: GAFFER_LEAGUE_IDS (comma-separated, e.g. "271619,314")
+# Env var: GAFFER_LEAGUE_IDS (comma-separated, e.g. "654321,314")
 #
 # Each league costs one standings call plus one picks call per rival in the
 # analysed cohort (bounded — see gaffer.league.COHORT_LIMIT), and at most the
@@ -46,7 +46,7 @@ entry_id = 1066421
 # nearest you and sets a percentile target rather than pretending you can win
 # a ten-million-entry league. They cost the most API calls for the least
 # actionable output, so they are not enabled by default.
-league_ids = [271619]
+league_ids = [654321]
 
 # Free transfers available this gameweek. The public FPL API does not expose
 # this (it needs the authenticated my-team endpoint), so the solver trusts this

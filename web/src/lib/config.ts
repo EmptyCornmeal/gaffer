@@ -72,11 +72,13 @@ export function parseId(raw: string): number | null {
   return m ? Number(m[0]) : null
 }
 
-// The owner's defaults so the dashboard populates out of the box. Any visitor can
-// override them from the Settings sidebar (their choice is saved to localStorage
-// and wins over these). Empty-string overrides are respected as "cleared".
-export const DEFAULT_ENTRY_ID = 1066421
-export const DEFAULT_LEAGUE_IDS = [271619]
+// No default entry or league. The site is public, so it ships linked to nobody:
+// a visitor links their own team from the Settings sidebar (saved to
+// localStorage). Until then the manager pages show their empty states, and the
+// browser fetches no one's picks. Empty-string overrides are respected as
+// "cleared".
+export const DEFAULT_ENTRY_ID: number | null = null
+export const DEFAULT_LEAGUE_IDS: number[] = []
 
 export function getEntryId(): number | null {
   const v = safeLS.get(LS.entry)

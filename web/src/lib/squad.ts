@@ -149,7 +149,7 @@ export function totals(squad: Player[]): Totals {
 //
 //   EXACT — `entry_history` on the public picks endpoint carries `bank` and
 //   `value`, and `value` INCLUDES the bank. (Checked against seven entries of
-//   mini-league 271619 on 2026-08-31: `value - bank` is the squad's selling
+//   the mini-league on 2026-08-31: `value - bank` is the squad's selling
 //   value in every one.)
 //
 //   NOT AVAILABLE — per-player purchase or selling prices. Those live behind

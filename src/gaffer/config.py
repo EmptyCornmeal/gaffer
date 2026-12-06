@@ -440,7 +440,7 @@ def _int_or_fail(raw: object, field_name: str, source: str) -> int:
 def _league_weights_from(raw: object, source: str) -> dict[int, float]:
     """Parse ``league_id:weight`` pairs into the objective's weighting.
 
-    3.8. Accepts ``"271619:1,733241:0.3"`` or a mapping. A malformed value
+    3.8. Accepts ``"111111:1,222222:0.3"`` or a mapping. A malformed value
     RAISES rather than defaulting to an even split: a weighting nobody chose
     is exactly the invented winner the resolution layer already refuses to
     produce, and it would be harder to notice here.

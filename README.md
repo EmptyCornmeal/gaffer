@@ -127,8 +127,8 @@ cp gaffer.example.toml gaffer.local.toml       # git-ignored
 
 ```toml
 [fpl]
-entry_id = 1066421
-league_ids = [271619]      # always a list — multiple leagues are supported
+entry_id = 123456
+league_ids = [654321]      # always a list — multiple leagues are supported
 free_transfers = 1
 ```
 
