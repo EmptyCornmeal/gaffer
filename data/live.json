@@ -1,7 +1,7 @@
 {
   "live_version": "live-1.0",
   "gameweek": 14,
-  "as_of": "2026-12-06T12:23:23+00:00",
+  "as_of": "2026-12-06T14:04:02+00:00",
   "fixtures": [
     {
       "id": 131,
@@ -48,7 +48,7 @@
       "event": 14,
       "team_h": 9,
       "team_a": 10,
-      "state": "scheduled",
+      "state": "live",
       "minutes": 0,
       "kickoff": "2026-12-06T14:00:00+00:00",
       "bonus_final": false
@@ -78,7 +78,7 @@
       "event": 14,
       "team_h": 17,
       "team_a": 20,
-      "state": "scheduled",
+      "state": "live",
       "minutes": 0,
       "kickoff": "2026-12-06T14:00:00+00:00",
       "bonus_final": false
@@ -108,27 +108,28 @@
     "total": 10,
     "by_state": {
       "awaiting_bonus": 7,
-      "scheduled": 3
+      "live": 2,
+      "scheduled": 1
     },
     "all_finished": false,
-    "bonus_final": true
+    "bonus_final": false
   },
   "available": true,
   "unavailable_reason": null,
   "active_chip": null,
   "squad": {
     "entry_id": 1066421,
-    "confirmed": 18,
+    "confirmed": 21,
     "provisional_bonus": 0,
     "predicted_remaining": 0.0,
-    "current": 18,
-    "projected": 18.0,
+    "current": 21,
+    "projected": 21.0,
     "bench_points": 14,
-    "players_played": 9,
-    "players_yet_to_play": 6,
+    "players_played": 11,
+    "players_yet_to_play": 4,
     "hits": 0,
     "season_total_before": 836,
-    "season_total_projected": 854.0,
+    "season_total_projected": 857.0,
     "autosubs": {
       "xi": [
         1,
@@ -233,16 +234,16 @@
     },
     {
       "id": 249,
-      "minutes": 0,
-      "confirmed": 0,
+      "minutes": 2,
+      "confirmed": 1,
       "provisional": 0,
       "predicted": 0.0,
-      "total": 0.0,
-      "played": false,
+      "total": 1.0,
+      "played": true,
       "finished": false,
-      "yet_to_play": true,
+      "yet_to_play": false,
       "fixture_states": [
-        "scheduled"
+        "live"
       ],
       "name": "Barry",
       "pos": "FWD",
@@ -305,16 +306,16 @@
     },
     {
       "id": 453,
-      "minutes": 0,
-      "confirmed": 0,
+      "minutes": 3,
+      "confirmed": 1,
       "provisional": 0,
       "predicted": 0.0,
-      "total": 0.0,
-      "played": false,
+      "total": 1.0,
+      "played": true,
       "finished": false,
-      "yet_to_play": true,
+      "yet_to_play": false,
       "fixture_states": [
-        "scheduled"
+        "live"
       ],
       "name": "Barnes",
       "pos": "MID",
@@ -435,10 +436,10 @@
       "entry_id": 1066421,
       "name": "You",
       "you": true,
-      "current": 854,
-      "projected": 854.0,
-      "gw_points": 18,
-      "yet_to_play": 6,
+      "current": 857,
+      "projected": 857.0,
+      "gw_points": 21,
+      "yet_to_play": 4,
       "provisional_position": 1
     },
     {
@@ -455,20 +456,20 @@
       "entry_id": 1094262,
       "name": "Kevin Colling",
       "you": false,
-      "current": 791,
-      "projected": 791.0,
-      "gw_points": 19,
-      "yet_to_play": 5,
+      "current": 793,
+      "projected": 793.0,
+      "gw_points": 21,
+      "yet_to_play": 4,
       "provisional_position": 3
     },
     {
       "entry_id": 1711764,
       "name": "Hakan Duzel",
       "you": false,
-      "current": 779,
-      "projected": 779.0,
-      "gw_points": 22,
-      "yet_to_play": 5,
+      "current": 780,
+      "projected": 780.0,
+      "gw_points": 23,
+      "yet_to_play": 4,
       "provisional_position": 4
     },
     {
@@ -478,7 +479,7 @@
       "current": 756,
       "projected": 756.0,
       "gw_points": 42,
-      "yet_to_play": 4,
+      "yet_to_play": 3,
       "provisional_position": 5
     },
     {
@@ -739,9 +740,9 @@
       "entry_id": 1094262,
       "name": "Kevin Colling",
       "provisional_position": 3,
-      "gw_points": 19,
+      "gw_points": 21,
       "hits": 0,
-      "yet_to_play": 5,
+      "yet_to_play": 4,
       "autosubs": {
         "xi": [
           57,
@@ -859,13 +860,13 @@
           "element": 453,
           "name": "Barnes",
           "pos": "MID",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 3,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 2,
-          "product": 0,
-          "yet_to_play": true
+          "product": 2,
+          "yet_to_play": false
         },
         {
           "element": 379,
@@ -973,9 +974,9 @@
       "entry_id": 1711764,
       "name": "Hakan Duzel",
       "provisional_position": 4,
-      "gw_points": 22,
+      "gw_points": 23,
       "hits": 0,
-      "yet_to_play": 5,
+      "yet_to_play": 4,
       "autosubs": {
         "xi": [
           1,
@@ -1093,13 +1094,13 @@
           "element": 453,
           "name": "Barnes",
           "pos": "MID",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 3,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 1,
-          "product": 0,
-          "yet_to_play": true
+          "product": 1,
+          "yet_to_play": false
         },
         {
           "element": 79,
@@ -1205,7 +1206,7 @@
       "provisional_position": 5,
       "gw_points": 42,
       "hits": 0,
-      "yet_to_play": 4,
+      "yet_to_play": 3,
       "autosubs": {
         "xi": [
           1,
@@ -1399,13 +1400,13 @@
           "element": 449,
           "name": "Hall",
           "pos": "DEF",
-          "minutes": 0,
-          "confirmed": 0,
+          "minutes": 3,
+          "confirmed": 1,
           "provisional": 0,
           "predicted": 0.0,
           "multiplier": 0,
           "product": 0,
-          "yet_to_play": true
+          "yet_to_play": false
         },
         {
           "element": 304,
@@ -1929,10 +1930,10 @@
   ],
   "me": {
     "entry_id": 1066421,
-    "current": 854,
-    "projected": 854.0,
-    "gw_points": 18,
-    "yet_to_play": 6,
+    "current": 857,
+    "projected": 857.0,
+    "gw_points": 21,
+    "yet_to_play": 4,
     "provisional_position": 1,
     "substitutions": {
       "xi": [
@@ -1972,13 +1973,13 @@
     "note": "a differential your closest rival owns"
   },
   "separation": {
-    "confirmed": 18,
+    "confirmed": 21,
     "provisional_bonus": 0,
     "predicted_remaining": 0.0,
     "note": "Provisional bonus is computed from live BPS and changes until each match is finalised. It is not confirmed."
   },
   "baseline_source": "entry_history",
   "incomplete": null,
-  "generated_at": "2026-12-06T12:23:23+00:00",
+  "generated_at": "2026-12-06T14:04:02+00:00",
   "season": "2026-27"
 }
