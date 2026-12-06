@@ -1,11 +1,11 @@
 # Gaffer — full audit (2026-08-06)
 
 Audited against two goals:
-1. **Win the mini-league** (Crouch Potatoes, ID 271619)
+1. **Win the mini-league** (private league, ID redacted)
 2. **Stay engaged enough to actually play every gameweek**
 
 Scope: repo `EmptyCornmeal/gaffer` @ `af1c006`, the live site, GitHub Actions history,
-the live FPL API, and your FPL entry (1066421).
+the live FPL API, and your FPL entry (ID redacted).
 
 ---
 
@@ -171,14 +171,14 @@ component model adjusts, with the backtest arbitrating.
 
 ## 2.1 Global effective ownership is the wrong reference class for a 4-person league
 
-League 271619 "Crouch Potatoes" has **four entries**:
+The private league has **four entries** (names and IDs redacted 2026-12-06):
 
 | Entry | Manager | Team |
 |---|---|---|
-| 1066421 | **Myles Colling** (you, admin) | The Ødeyssey |
-| 1094262 | Kevin Colling | Dynamo Kev |
-| 408467 | Nat Uttley | nuttley |
-| 1711764 | Hakan Duzel | Mikel Farteta |
+| (redacted) | **you** (admin) | (redacted) |
+| (redacted) | rival 1 | (redacted) |
+| (redacted) | rival 2 | (redacted) |
+| (redacted) | rival 3 | (redacted) |
 
 The whole rank-defence apparatus keys off `selected_by_percent` — ownership across ~11M
 managers:
@@ -191,7 +191,7 @@ obj += template_weight * lpSum(start[i] * (players[i].ownership / 100.0) * next_
 
 In a four-person league the only ownership values that exist are **0%, 33%, 67%, 100%**,
 over three specific squads you can read from the API. Owning Haaland at 74.5% global EO is
-rank defence against the field. Against Kevin, Nat and Hakan it is worth **nothing** if all
+rank defence against the field. Against the three rivals it is worth **nothing** if all
 three own him — and it is actively a *liability* if none of them do and you're behind.
 
 The objectives are mathematically different, not just differently tuned:
@@ -219,14 +219,14 @@ Everything that would actually win the league is absent:
 - Who owns what that you don't (and vice versa)
 - League-EO per player (0/1/2/3 of your rivals)
 - Captain divergence — the biggest single weekly swing
-- "You and Kevin differ by exactly these 4 players; that's ±X projected"
+- "You and rival 1 differ by exactly these 4 players; that's ±X projected"
 - Rival chip usage (wildcard/BB/TC/FH burned or held)
 - Rival bank and team value
 - "You're 32 behind with 6 GWs left — here's the variance you need"
 
 ## 2.3 Your record says the constraint is consistency, not sharpness
 
-From `entry/1066421/history/`:
+From `entry/<your id>/history/`:
 
 | Season | Points | Rank | Percentile |
 |---|---|---|---|
@@ -429,7 +429,7 @@ This is the half of the brief the product doesn't address at all.
 8. **Get the tool to reach you.** PWA + push is the cheap version; a Telegram bot from the
    Mac Mini is the reliable one. Two messages a week: a deadline nudge with the one
    decision that matters, and a post-GW result vs your rivals.
-9. **Post-gameweek retro.** "You 61, Kevin 58, Nat 44, Hakan 67. Captaining Bruno over
+9. **Post-gameweek retro.** "You 61, rival 1 58, rival 2 44, rival 3 67. Captaining Bruno over
    Haaland cost you 8. You're 2nd, 9 behind." Concrete, personal, rivalrous — this is what
    makes you open it again.
 10. **Make the Verdict about your league.** It already has an LLM in the loop; give it the
