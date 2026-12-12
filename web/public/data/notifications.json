@@ -1,24 +1,57 @@
 {
   "notify_version": "notify-1.0",
-  "generated_at": "2026-12-12T11:57:26+00:00",
+  "generated_at": "2026-12-12T13:37:59+00:00",
   "result": {
-    "considered": 1,
-    "new": 1,
+    "considered": 4,
+    "new": 4,
     "duplicates": 0,
     "suppressed": 0,
-    "delivered": 1,
+    "delivered": 4,
     "failed": 0,
     "dry_run": true,
     "alerts": [
       {
-        "kind": "deadline",
-        "title": "GW15 deadline in under 3 hours",
-        "body": "1.5 hours left. Check your transfer, captain and bench order.",
-        "severity": "critical",
-        "event": 15,
-        "deep_link": "#/overview",
-        "dedupe_key": "deadline:f1d8f7c6c989",
-        "created_at": "2026-12-12T11:57:57+00:00",
+        "kind": "chip_window",
+        "title": "Your wildcard expires after GW19",
+        "body": "3 gameweek(s) left to use it. An unused chip is worth nothing.",
+        "severity": "important",
+        "event": 16,
+        "deep_link": "#/strategy",
+        "dedupe_key": "chip_window:2b61c43bf84f",
+        "created_at": "2026-12-12T13:39:16+00:00",
+        "state": "dry_run"
+      },
+      {
+        "kind": "chip_window",
+        "title": "Your freehit expires after GW19",
+        "body": "3 gameweek(s) left to use it. An unused chip is worth nothing.",
+        "severity": "important",
+        "event": 16,
+        "deep_link": "#/strategy",
+        "dedupe_key": "chip_window:79eef01de983",
+        "created_at": "2026-12-12T13:39:16+00:00",
+        "state": "dry_run"
+      },
+      {
+        "kind": "chip_window",
+        "title": "Your bboost expires after GW19",
+        "body": "3 gameweek(s) left to use it. An unused chip is worth nothing.",
+        "severity": "important",
+        "event": 16,
+        "deep_link": "#/strategy",
+        "dedupe_key": "chip_window:b613570a4520",
+        "created_at": "2026-12-12T13:39:16+00:00",
+        "state": "dry_run"
+      },
+      {
+        "kind": "chip_window",
+        "title": "Your 3xc expires after GW19",
+        "body": "3 gameweek(s) left to use it. An unused chip is worth nothing.",
+        "severity": "important",
+        "event": 16,
+        "deep_link": "#/strategy",
+        "dedupe_key": "chip_window:33b75f35e01d",
+        "created_at": "2026-12-12T13:39:16+00:00",
         "state": "dry_run"
       }
     ],
@@ -41,17 +74,44 @@
       "end": "07:30:00"
     },
     "by_state": {
-      "dry_run": 1
+      "dry_run": 4
     },
     "recent": [
       {
-        "kind": "deadline",
-        "severity": "critical",
-        "title": "GW15 deadline in under 3 hours",
-        "deep_link": "#/overview",
-        "created_at": "2026-12-12T11:57:57+00:00",
+        "kind": "chip_window",
+        "severity": "important",
+        "title": "Your wildcard expires after GW19",
+        "deep_link": "#/strategy",
+        "created_at": "2026-12-12T13:39:16+00:00",
         "state": "dry_run",
-        "event": 15
+        "event": 16
+      },
+      {
+        "kind": "chip_window",
+        "severity": "important",
+        "title": "Your freehit expires after GW19",
+        "deep_link": "#/strategy",
+        "created_at": "2026-12-12T13:39:16+00:00",
+        "state": "dry_run",
+        "event": 16
+      },
+      {
+        "kind": "chip_window",
+        "severity": "important",
+        "title": "Your bboost expires after GW19",
+        "deep_link": "#/strategy",
+        "created_at": "2026-12-12T13:39:16+00:00",
+        "state": "dry_run",
+        "event": 16
+      },
+      {
+        "kind": "chip_window",
+        "severity": "important",
+        "title": "Your 3xc expires after GW19",
+        "deep_link": "#/strategy",
+        "created_at": "2026-12-12T13:39:16+00:00",
+        "state": "dry_run",
+        "event": 16
       }
     ]
   },
