@@ -317,5 +317,50 @@
       }
     }
   ],
-  "scored": null
+  "scored": {
+    "scored_at": "2026-12-22T13:18:49+00:00",
+    "results": [
+      {
+        "method": "naive_ppg",
+        "label": "Last season's points per game",
+        "actual_xi_points": 101,
+        "projected_xi_points": 60.51,
+        "error": 40.49,
+        "xi_players_who_played": 10
+      },
+      {
+        "method": "gaffer",
+        "label": "Gaffer, next gameweek",
+        "actual_xi_points": 90,
+        "projected_xi_points": 74.13,
+        "error": 15.87,
+        "xi_players_who_played": 11
+      },
+      {
+        "method": "template",
+        "label": "The most-owned legal squad",
+        "actual_xi_points": 69,
+        "projected_xi_points": 60.15,
+        "error": 8.85,
+        "xi_players_who_played": 10
+      },
+      {
+        "method": "gaffer_horizon",
+        "label": "Gaffer, 5-gameweek value",
+        "actual_xi_points": 65,
+        "projected_xi_points": 66.27,
+        "error": -1.27,
+        "xi_players_who_played": 11
+      },
+      {
+        "method": "random",
+        "label": "A legal squad at random",
+        "actual_xi_points": 30,
+        "projected_xi_points": 29.68,
+        "error": 0.32,
+        "xi_players_who_played": 9
+      }
+    ],
+    "caveat": "One gameweek is one sample. This ordering is not evidence that any method is better than any other; it is one observation, and it is only worth anything accumulated over a season."
+  }
 }
